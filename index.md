@@ -13,9 +13,9 @@ title: "GitHub Trending 每日觀察"
 <section class="home-feature" aria-label="最新報告">
 <div class="latest-report">
 <span class="eyebrow">Latest report</span>
-<div class="latest-report__date">2026-11-21</div>
+<div class="latest-report__date">2026-11-23</div>
 <p class="latest-report__summary">完成 0 個專案分析，另有 16 個持續上榜。</p>
-<a class="text-link" href="reports/2026-11-21.html">閱讀完整報告</a>
+<a class="text-link" href="reports/2026-11-23.html">閱讀完整報告</a>
 <div class="metric-row">
 <div class="metric"><span class="metric__label">完成分析</span><span class="metric__value">0</span></div>
 <div class="metric"><span class="metric__label">持續上榜</span><span class="metric__value">16</span></div>
@@ -41,10 +41,22 @@ title: "GitHub Trending 每日觀察"
 <div class="section-heading">
 <div>
 <h2>每日報告</h2>
-<p>共 119 份，最新報告置頂。</p>
+<p>共 121 份，最新報告置頂。</p>
 </div>
 </div>
 <div class="report-list">
+<a class="report-row" href="reports/2026-11-23.html">
+<span class="report-row__date">2026-11-23</span>
+<span class="report-row__count">分析 0 個</span>
+<span class="report-row__top">本日推薦整理中</span>
+<span class="report-row__arrow" aria-hidden="true">→</span>
+</a>
+<a class="report-row" href="reports/2026-11-22.html">
+<span class="report-row__date">2026-11-22</span>
+<span class="report-row__count">分析 0 個</span>
+<span class="report-row__top">本日推薦整理中</span>
+<span class="report-row__arrow" aria-hidden="true">→</span>
+</a>
 <a class="report-row" href="reports/2026-11-21.html">
 <span class="report-row__date">2026-11-21</span>
 <span class="report-row__count">分析 0 個</span>
