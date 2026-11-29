@@ -1420,8 +1420,8 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 11,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 12,
     "stars_history": {
       "2026-07-26": [
         261097,
@@ -1675,6 +1675,13 @@
         2,
         "An agentic skills framework & software development methodology that works.",
         "Shell"
+      ],
+      "2026-11-29": [
+        329151,
+        819,
+        2,
+        "An agentic skills framework & software development methodology that works.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-11-18",
@@ -1714,8 +1721,8 @@
       "verdict": "若你日常使用 Claude Code、Codex 等 coding agent,這是目前成熟且支援平台廣的技能與工作流程框架,值得安裝試用,也值得參考其 skill 設計。",
       "_mode": "full"
     },
-    "total_days_on_trending": 37,
-    "consecutive_days_on_trending": 11
+    "total_days_on_trending": 38,
+    "consecutive_days_on_trending": 12
   },
   "permissionlesstech/bitchat": {
     "first_seen": "2026-07-26",
@@ -2972,8 +2979,8 @@
   },
   "mvanhorn/last30days-skill": {
     "first_seen": "2026-07-28",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 12,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 13,
     "stars_history": {
       "2026-07-28": [
         54252,
@@ -3094,6 +3101,13 @@
         10,
         "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "Python"
+      ],
+      "2026-11-29": [
+        76876,
+        513,
+        10,
+        "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "Python"
       ]
     },
     "last_analyzed": "2026-11-18",
@@ -3134,8 +3148,8 @@
       "verdict": "做研究型 agent skill 值得關注:來源整合廣、測試與 CI 完整、安全文件透明。使用前建議先讀 SECURITY.md,留意主題外送與 cookie 讀取的設定。",
       "_mode": "full"
     },
-    "total_days_on_trending": 18,
-    "consecutive_days_on_trending": 12
+    "total_days_on_trending": 19,
+    "consecutive_days_on_trending": 13
   },
   "ocornut/imgui": {
     "first_seen": "2026-07-28",
@@ -8327,10 +8341,10 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-08-11",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-08-11": [
         165074,
@@ -8398,6 +8412,13 @@
       "2026-11-28": [
         211689,
         822,
+        6,
+        "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "TypeScript"
+      ],
+      "2026-11-29": [
+        212329,
+        717,
         6,
         "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "TypeScript"
@@ -9207,10 +9228,10 @@
   },
   "cathrynlavery/diagram-design": {
     "first_seen": "2026-08-13",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 27,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 28,
     "stars_history": {
       "2026-08-13": [
         10414,
@@ -9397,6 +9418,13 @@
       "2026-11-28": [
         74465,
         725,
+        9,
+        "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "HTML"
+      ],
+      "2026-11-29": [
+        74948,
+        495,
         9,
         "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "HTML"
@@ -10467,10 +10495,10 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-08-15",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 11,
-    "consecutive_days_on_trending": 11,
-    "total_days_on_trending": 20,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 12,
+    "consecutive_days_on_trending": 12,
+    "total_days_on_trending": 21,
     "stars_history": {
       "2026-08-15": [
         2811,
@@ -10608,6 +10636,13 @@
       "2026-11-28": [
         20010,
         243,
+        5,
+        "Cursor plugin specification and official plugins",
+        "TypeScript"
+      ],
+      "2026-11-29": [
+        20203,
+        215,
         5,
         "Cursor plugin specification and official plugins",
         "TypeScript"
@@ -11079,10 +11114,10 @@
   },
   "HKUDS/CLI-Anything": {
     "first_seen": "2026-08-16",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 18,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 19,
     "stars_history": {
       "2026-08-16": [
         47355,
@@ -11206,6 +11241,13 @@
       "2026-11-28": [
         67008,
         666,
+        3,
+        "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "Python"
+      ],
+      "2026-11-29": [
+        67563,
+        561,
         3,
         "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "Python"
@@ -16941,10 +16983,10 @@
   },
   "jingyaogong/minimind": {
     "first_seen": "2026-09-01",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 12,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 13,
     "stars_history": {
       "2026-09-01": [
         56115,
@@ -17026,6 +17068,13 @@
       "2026-11-28": [
         72212,
         660,
+        4,
+        "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "Python"
+      ],
+      "2026-11-29": [
+        72575,
+        395,
         4,
         "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "Python"
@@ -23927,10 +23976,10 @@
   },
   "zhouxiaoka/autoclip": {
     "first_seen": "2026-09-22",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-09-22": [
         8235,
@@ -23998,6 +24047,13 @@
       "2026-11-28": [
         17593,
         718,
+        16,
+        "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "Python"
+      ],
+      "2026-11-29": [
+        18143,
+        513,
         16,
         "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "Python"
@@ -34139,10 +34195,10 @@
   },
   "google-labs-code/stitch-skills": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 13,
-    "consecutive_days_on_trending": 13,
-    "total_days_on_trending": 13,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 14,
+    "consecutive_days_on_trending": 14,
+    "total_days_on_trending": 14,
     "stars_history": {
       "2026-11-16": [
         9300,
@@ -34231,6 +34287,13 @@
       "2026-11-28": [
         13593,
         311,
+        11,
+        "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "TypeScript"
+      ],
+      "2026-11-29": [
+        13917,
+        293,
         11,
         "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "TypeScript"
@@ -34325,10 +34388,10 @@
   },
   "elementalsouls/Claude-BugHunter": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-11-16": [
         6448,
@@ -34403,6 +34466,13 @@
       "2026-11-28": [
         26103,
         1608,
+        1,
+        "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "Python"
+      ],
+      "2026-11-29": [
+        27347,
+        1367,
         1,
         "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "Python"
@@ -34939,10 +35009,10 @@
   },
   "openvinotoolkit/openvino": {
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-19": [
         11327,
@@ -35010,6 +35080,13 @@
       "2026-11-28": [
         12953,
         151,
+        8,
+        "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "C++"
+      ],
+      "2026-11-29": [
+        13042,
+        113,
         8,
         "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "C++"
@@ -35106,10 +35183,10 @@
   },
   "nginx/nginx": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-11-20": [
         32335,
@@ -35173,6 +35250,13 @@
         7,
         "The official NGINX Open Source repository.",
         "C"
+      ],
+      "2026-11-29": [
+        33764,
+        135,
+        7,
+        "The official NGINX Open Source repository.",
+        "C"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35210,10 +35294,10 @@
   },
   "mjmirza/app-store-compliance": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-11-20": [
         1842,
@@ -35277,6 +35361,13 @@
         12,
         "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "Shell"
+      ],
+      "2026-11-29": [
+        8624,
+        908,
+        12,
+        "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35319,10 +35410,10 @@
   },
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-11-20": [
         13125,
@@ -35386,6 +35477,13 @@
         13,
         "The open-source agent for CI/CD reliability.",
         "Python"
+      ],
+      "2026-11-29": [
+        16424,
+        272,
+        13,
+        "The open-source agent for CI/CD reliability.",
+        "Python"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35428,10 +35526,10 @@
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-11-20": [
         75170,
@@ -35495,6 +35593,13 @@
         14,
         "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "TypeScript"
+      ],
+      "2026-11-29": [
+        79913,
+        498,
+        14,
+        "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+        "TypeScript"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35536,10 +35641,10 @@
   },
   "XiaoYouChR/Ghost-Downloader-3": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
-    "days_on_trending": 9,
-    "consecutive_days_on_trending": 9,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-11-29",
+    "days_on_trending": 10,
+    "consecutive_days_on_trending": 10,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-11-20": [
         12718,
@@ -35600,6 +35705,13 @@
       "2026-11-28": [
         19851,
         836,
+        15,
+        "The only downloader you need. 下载器的集大成者。",
+        "Python"
+      ],
+      "2026-11-29": [
+        20517,
+        654,
         15,
         "The only downloader you need. 下载器的集大成者。",
         "Python"
