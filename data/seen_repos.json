@@ -1420,8 +1420,8 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 12,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 13,
     "stars_history": {
       "2026-07-26": [
         261097,
@@ -1682,6 +1682,13 @@
         2,
         "An agentic skills framework & software development methodology that works.",
         "Shell"
+      ],
+      "2026-11-30": [
+        329891,
+        826,
+        2,
+        "An agentic skills framework & software development methodology that works.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-11-18",
@@ -1721,8 +1728,8 @@
       "verdict": "若你日常使用 Claude Code、Codex 等 coding agent,這是目前成熟且支援平台廣的技能與工作流程框架,值得安裝試用,也值得參考其 skill 設計。",
       "_mode": "full"
     },
-    "total_days_on_trending": 38,
-    "consecutive_days_on_trending": 12
+    "total_days_on_trending": 39,
+    "consecutive_days_on_trending": 13
   },
   "permissionlesstech/bitchat": {
     "first_seen": "2026-07-26",
@@ -2979,8 +2986,8 @@
   },
   "mvanhorn/last30days-skill": {
     "first_seen": "2026-07-28",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 13,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 14,
     "stars_history": {
       "2026-07-28": [
         54252,
@@ -3108,6 +3115,13 @@
         10,
         "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "Python"
+      ],
+      "2026-11-30": [
+        77483,
+        552,
+        10,
+        "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "Python"
       ]
     },
     "last_analyzed": "2026-11-18",
@@ -3148,8 +3162,8 @@
       "verdict": "做研究型 agent skill 值得關注:來源整合廣、測試與 CI 完整、安全文件透明。使用前建議先讀 SECURITY.md,留意主題外送與 cookie 讀取的設定。",
       "_mode": "full"
     },
-    "total_days_on_trending": 19,
-    "consecutive_days_on_trending": 13
+    "total_days_on_trending": 20,
+    "consecutive_days_on_trending": 14
   },
   "ocornut/imgui": {
     "first_seen": "2026-07-28",
@@ -8341,10 +8355,10 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-08-11",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-08-11": [
         165074,
@@ -8419,6 +8433,13 @@
       "2026-11-29": [
         212329,
         717,
+        6,
+        "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "TypeScript"
+      ],
+      "2026-11-30": [
+        212976,
+        655,
         6,
         "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "TypeScript"
@@ -9228,10 +9249,10 @@
   },
   "cathrynlavery/diagram-design": {
     "first_seen": "2026-08-13",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 28,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 29,
     "stars_history": {
       "2026-08-13": [
         10414,
@@ -9425,6 +9446,13 @@
       "2026-11-29": [
         74948,
         495,
+        9,
+        "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "HTML"
+      ],
+      "2026-11-30": [
+        75494,
+        530,
         9,
         "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "HTML"
@@ -10495,10 +10523,10 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-08-15",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 12,
-    "consecutive_days_on_trending": 12,
-    "total_days_on_trending": 21,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 13,
+    "consecutive_days_on_trending": 13,
+    "total_days_on_trending": 22,
     "stars_history": {
       "2026-08-15": [
         2811,
@@ -10643,6 +10671,13 @@
       "2026-11-29": [
         20203,
         215,
+        5,
+        "Cursor plugin specification and official plugins",
+        "TypeScript"
+      ],
+      "2026-11-30": [
+        20383,
+        175,
         5,
         "Cursor plugin specification and official plugins",
         "TypeScript"
@@ -11114,10 +11149,10 @@
   },
   "HKUDS/CLI-Anything": {
     "first_seen": "2026-08-16",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 11,
-    "consecutive_days_on_trending": 11,
-    "total_days_on_trending": 19,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 12,
+    "consecutive_days_on_trending": 12,
+    "total_days_on_trending": 20,
     "stars_history": {
       "2026-08-16": [
         47355,
@@ -11248,6 +11283,13 @@
       "2026-11-29": [
         67563,
         561,
+        3,
+        "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "Python"
+      ],
+      "2026-11-30": [
+        68171,
+        622,
         3,
         "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "Python"
@@ -16983,10 +17025,10 @@
   },
   "jingyaogong/minimind": {
     "first_seen": "2026-09-01",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 13,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 14,
     "stars_history": {
       "2026-09-01": [
         56115,
@@ -17075,6 +17117,13 @@
       "2026-11-29": [
         72575,
         395,
+        4,
+        "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "Python"
+      ],
+      "2026-11-30": [
+        72983,
+        353,
         4,
         "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "Python"
@@ -23976,10 +24025,10 @@
   },
   "zhouxiaoka/autoclip": {
     "first_seen": "2026-09-22",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-09-22": [
         8235,
@@ -24054,6 +24103,13 @@
       "2026-11-29": [
         18143,
         513,
+        16,
+        "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "Python"
+      ],
+      "2026-11-30": [
+        18648,
+        557,
         16,
         "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "Python"
@@ -34195,10 +34251,10 @@
   },
   "google-labs-code/stitch-skills": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 14,
-    "consecutive_days_on_trending": 14,
-    "total_days_on_trending": 14,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 15,
+    "consecutive_days_on_trending": 15,
+    "total_days_on_trending": 15,
     "stars_history": {
       "2026-11-16": [
         9300,
@@ -34297,44 +34353,51 @@
         11,
         "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "TypeScript"
+      ],
+      "2026-11-30": [
+        14306,
+        332,
+        11,
+        "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-11-16",
+    "last_analyzed": "2026-11-30",
     "analysis": {
-      "one_liner": "Google Labs 官方出品的 Stitch MCP Agent Skills 集合,涵蓋設計生成、設計轉程式碼、DESIGN.md 擷取等工作流程。",
-      "summary": "這是一個遵循 Agent Skills 開放標準的技能與外掛庫,搭配 Google Stitch MCP 伺服器使用。內容分為 stitch-design、stitch-build、stitch-utilities 三個外掛,可把 Stitch 畫面轉成 React、React Native、Remotion 影片,也能把前端程式碼反向上傳成 Stitch 設計。支援 Codex、Claude Code、Cursor、Gemini CLI、OpenCode 等 coding agent。",
+      "one_liner": "Google Labs 官方出品的 Stitch 設計工具 Agent Skills 與外掛集合,讓 Claude Code、Gemini CLI、Cursor、Codex 等代理人能搭配 Stitch MCP 做 UI 設計與程式碼互轉。",
+      "summary": "這是依 Agent Skills 開放標準撰寫的技能庫,分成 stitch-design、stitch-build、stitch-utilities 三個外掛,共 16 個技能。內容涵蓋程式碼轉設計稿、設計稿轉 React / React Native、DESIGN.md 擷取、靜態 HTML 擷取、Remotion 走查影片與整站生成等。每個技能都採 SKILL.md、scripts、resources、examples 的統一結構,部分技能附驗證腳本與測試。使用前需先設定好 Stitch MCP 伺服器。",
       "category": "ai-ml",
       "highlights": [
-        "三個外掛共約 15 個技能,每個技能依 SKILL.md、scripts、resources、examples 的標準結構組織",
-        "支援雙向流程:Stitch 轉 React / React Native / Remotion,以及程式碼轉 Stitch 設計(extract-static-html、upload-to-stitch)",
-        "跨 agent 相容,提供 Codex marketplace、npx plugins、npx skills 與 OpenCode 手動安裝方式",
-        "upload_to_stitch.py 在註解中說明為何繞過模型直接送出 base64(避開輸出 token 上限),設計考量清楚",
-        "CI 會用 gold-standard 範例驗證 react-components 與 react-native 的 validate.js"
+        "Google Labs 官方維護,Apache-2.0 授權,支援 Codex、Claude Code、Cursor、Gemini CLI、Antigravity、OpenCode 等多種代理人",
+        "技能結構一致(SKILL.md、scripts、resources、examples),並提供 gold-standard 範例讓驗證器檢查產出品質",
+        "涵蓋雙向流程:前端程式碼轉 Stitch 設計稿,以及 Stitch 畫面轉 React / React Native / Vite 儀表板",
+        "react-components 與 react-native 技能附 @swc/core 驗證器及回歸測試,CI 以 npm ci 與 node --test 執行",
+        "GitHub Actions 的 action 以 commit SHA 釘選版本,權限僅設 contents: read,供應鏈衛生良好"
       ],
       "use_cases": [
-        "在 Claude Code 或 Cursor 中,把 Stitch 設計稿轉成 React 元件系統",
-        "把既有前端專案擷取成 DESIGN.md 與靜態 HTML,再上傳到 Stitch 進行改版",
-        "用 Stitch 專案自動產生 Remotion 產品導覽影片",
-        "作為撰寫自家 Agent Skills(SKILL.md 結構、驗證腳本)的參考範本"
+        "在 Claude Code 或 Cursor 中,將 Stitch 設計畫面自動轉成 React 或 React Native 元件",
+        "把既有前端專案擷取成 DESIGN.md 或靜態 HTML,上傳到 Stitch 做設計遷移",
+        "用 stitch-loop 從一句提示生成多頁網站,或用 Remotion 產出專案走查影片",
+        "作為撰寫自家 Agent Skills 的參考範本(目錄結構、驗證器與 gold-standard 範例)"
       ],
       "quality": {
         "docs": 4,
-        "tests": 2,
-        "activity": 4,
-        "comment": "README 清楚,有安裝說明、技能清單與範例提示,另附 CONTRIBUTING 與 SECURITY。未找到獨立的測試檔,CI 只對兩個技能的 gold-standard 範例跑驗證腳本。Python 上傳腳本有注入 urlopen 的可測試設計,但倉庫內未見對應測試。最近有推送、結構完整,但專案聲明非 Google 官方支援產品。"
+        "tests": 3,
+        "activity": 5,
+        "comment": "README 清楚,安裝方式、技能表格與範例提示都齊全,各技能另有 README 與 SKILL.md。測試分散在各技能內,涵蓋驗證器、fetch、HTML 序列化與 frame policy,CI 會執行;但並非每個技能都有測試。最近仍在推送,活躍度高。抽樣檢視的 TypeScript 腳本有型別、說明與參數文件,品質良好。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "react-components 的 package.json 未見 preinstall / postinstall / prepare 等生命週期腳本,僅有 validate 與 fetch 兩個需手動執行的 script",
-          "scripts/fetch-stitch.sh 會用 curl 從呼叫者提供的 URL 下載內容並寫入指定路徑,來源 URL 由使用者傳入,使用時需留意",
-          "upload_to_stitch.py 會讀取本機檔案、以 base64 編碼後連同 API key(以 --api-key 命令列參數傳入)送往 stitch.googleapis.com,API key 出現在命令列可能留在 shell 歷史紀錄中",
-          "README 的安裝方式使用 npx plugins add 與 npx skills add,會從 npm 下載並執行外部套件,屬常見做法,使用者可自行評估",
-          "技能內容(SKILL.md)會指示 agent 呼叫 MCP 與執行腳本,建議安裝前先檢閱要啟用的技能"
+          "react-components 與 react-native 的 package.json 未設定 preinstall / postinstall / prepare 等生命週期腳本,僅有 validate、fetch、test 指令,依賴為 @swc/core。",
+          "scripts/fetch-stitch.sh 會用 curl 下載呼叫端傳入的 URL 並存成檔案,不會執行下載內容。",
+          "extract_inline_html.ts 具備抓取遠端圖片的網路功能(使用 node:https / node:http),屬於功能本身所需。",
+          "技能設計上會讓代理人讀寫本機檔案、呼叫 Stitch MCP 並上傳資產,使用者應留意授權範圍與憑證設定。",
+          "README 指出本專案非 Google 官方支援產品,且不在 Google 開源漏洞獎勵計畫範圍內。"
         ]
       },
       "star_rating": 4,
-      "verdict": "想用 coding agent 串接 Stitch 設計流程的人值得關注;技能結構也可當作撰寫 Agent Skills 的參考範本。",
+      "verdict": "若你使用 Stitch 或想參考官方 Agent Skills 的寫法,值得關注並試用;結構完整、維護活躍,但需先配置 Stitch MCP,價值取決於是否採用 Stitch。",
       "_mode": "full"
     }
   },
@@ -34388,10 +34451,10 @@
   },
   "elementalsouls/Claude-BugHunter": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 12,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 13,
     "stars_history": {
       "2026-11-16": [
         6448,
@@ -34476,43 +34539,49 @@
         1,
         "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "Python"
+      ],
+      "2026-11-30": [
+        28601,
+        1221,
+        1,
+        "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-11-16",
+    "last_analyzed": "2026-11-30",
     "analysis": {
-      "one_liner": "為 Claude Code 打造的賞金獵人與外部紅隊技能包,內含 83 項技能、15 個斜線指令與 681 筆已揭露報告模式。",
-      "summary": "claude-bughunter 是一組可直接安裝的 Claude Code 技能包,涵蓋方法論、58 個 hunt-* 網頁漏洞技能、企業身分與邊界平台攻擊鏈(M365/Entra、Okta、vCenter、VPN 設備),以及報告與證據衛生。技能依主題自動載入,並提供 7 問題驗證閘門、範圍檢查、Burp MCP 整合與 engagement 腳手架。也可跨 OpenCode、Codex CLI、Hermes、AntiGravity 等 harness 使用。",
-      "category": "security",
+      "one_liner": "供 Claude Code 使用的資安技能包,聚焦於授權範圍內的 bug bounty 與外部滲透測試流程。",
+      "summary": "依 README 所述,這是一套 Agent Skills 格式的技能與斜線指令集合,內容涵蓋偵察、漏洞類別檢查清單、提交前驗證閘門與報告撰寫。README 明確表示僅限用於自有資產或有書面授權的目標,並把內網 AD 攻擊、C2、持久化與規避技術列為範圍外。以下評估僅依 README,未檢視原始碼。",
+      "category": "ai-ml",
       "highlights": [
-        "83 項技能依主題自動觸發,無須手動指定名稱,涵蓋 XSS、SQLi、SSRF、IDOR 等 24 類核心漏洞",
-        "681 筆 HackerOne 已揭露報告模式,其中 433 筆有個別引用可稽核",
-        "含企業邊界攻擊鏈(M365/Entra、Okta、vCenter、SSL VPN)與雲端 IAM 後續升級",
-        "7 問題驗證閘門、VRT 嚴重度對應、OOS 反駁與 PII 遮蔽,涵蓋從偵察到報告的完整流程",
-        "支援 Claude Code 外掛市集安裝,技能亦可移植到 5 種 agent harness,另有 cbh CLI 與 Burp MCP"
+        "宣稱含 85 個技能與 16 個斜線指令,依主題自動載入",
+        "提供 7-Question Gate 等提交前驗證與報告衛生流程",
+        "同一套 SKILL.md 可用於 Claude Code、OpenCode、Codex CLI、Hermes、AntiGravity",
+        "支援 plugin marketplace 安裝,也可複製安裝",
+        "README 明列範圍內外,並要求有授權才使用"
       ],
       "use_cases": [
-        "在已授權的 bug bounty 專案中,讓 Claude 輔助偵察、排序攻擊面與撰寫報告",
-        "外部紅隊演練中針對企業邊界設備與身分系統做初始存取研究",
-        "研究如何將資安領域知識封裝為 Claude Skills,作為 AI 資安應用的參考",
-        "在 DVWA、Juice Shop 等訓練平台上練習滲透測試流程"
+        "在已授權的 bug bounty 專案中輔助偵察與報告撰寫",
+        "為自有或已獲授權的系統整理 Web 應用滲透測試流程",
+        "研究如何把資安方法論封裝成 Claude skills"
       ],
       "quality": {
         "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構清楚,範圍與不涵蓋項目交代明確,並附安裝、使用、架構等延伸文件連結。僅依 README 評估,未檢視程式碼與測試。最近推送為 2026-11-15,趨勢熱度高。README 內技能數字(描述 82 與內文 83)略有不一致。"
+        "comment": "README 結構完整,有安裝、範圍與授權說明,但部分內容偏行銷。評估僅依 README,未見程式碼與測試。最近仍在推送,趨勢熱度高。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 提供 install.sh / install.ps1 腳本,會將技能與指令複製到 ~/.claude/ 等目錄,並可選擇設定 Burp MCP;建議執行前先閱讀腳本內容。",
-          "另提供 pipx 直接從 GitHub 安裝 cbh CLI 的方式。",
-          "本工具屬攻擊性資安用途,README 聲明僅限已授權目標。",
+          "README 提供 install.sh / install.ps1 腳本,會把技能複製到使用者家目錄下的各 agent 設定資料夾,執行前建議先閱讀腳本。",
+          "安裝時可選填 HackerOne API 帳號與 token,README 說明可留空。",
+          "可選擇串接 Burp MCP;此為攻擊性資安工具,請只對已授權目標使用。",
           "本評估僅依 README,未進行原始碼層級審查。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "對從事授權滲透或 bug bounty 的工程師而言,是內容完整、值得關注的 Claude Skills 資安合集;安裝前建議先審閱腳本。",
+      "star_rating": 3,
+      "verdict": "對從事授權資安測試、想了解 Claude skills 封裝方式的人有參考價值;安裝前請先自行檢視腳本與內容。",
       "_mode": "light"
     }
   },
@@ -35009,10 +35078,10 @@
   },
   "openvinotoolkit/openvino": {
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 11,
-    "consecutive_days_on_trending": 11,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 12,
+    "consecutive_days_on_trending": 12,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-11-19": [
         11327,
@@ -35087,6 +35156,13 @@
       "2026-11-29": [
         13042,
         113,
+        8,
+        "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "C++"
+      ],
+      "2026-11-30": [
+        13164,
+        101,
         8,
         "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "C++"
@@ -35183,10 +35259,10 @@
   },
   "nginx/nginx": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-20": [
         32335,
@@ -35257,6 +35333,13 @@
         7,
         "The official NGINX Open Source repository.",
         "C"
+      ],
+      "2026-11-30": [
+        33872,
+        94,
+        7,
+        "The official NGINX Open Source repository.",
+        "C"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35294,10 +35377,10 @@
   },
   "mjmirza/app-store-compliance": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-20": [
         1842,
@@ -35368,6 +35451,13 @@
         12,
         "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "Shell"
+      ],
+      "2026-11-30": [
+        9188,
+        715,
+        12,
+        "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35410,10 +35500,10 @@
   },
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-20": [
         13125,
@@ -35484,6 +35574,13 @@
         13,
         "The open-source agent for CI/CD reliability.",
         "Python"
+      ],
+      "2026-11-30": [
+        16713,
+        309,
+        13,
+        "The open-source agent for CI/CD reliability.",
+        "Python"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35526,10 +35623,10 @@
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-20": [
         75170,
@@ -35600,6 +35697,13 @@
         14,
         "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "TypeScript"
+      ],
+      "2026-11-30": [
+        80360,
+        458,
+        14,
+        "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+        "TypeScript"
       ]
     },
     "last_analyzed": "2026-11-20",
@@ -35641,10 +35745,10 @@
   },
   "XiaoYouChR/Ghost-Downloader-3": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "days_on_trending": 10,
-    "consecutive_days_on_trending": 10,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-11-30",
+    "days_on_trending": 11,
+    "consecutive_days_on_trending": 11,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-11-20": [
         12718,
@@ -35712,6 +35816,13 @@
       "2026-11-29": [
         20517,
         654,
+        15,
+        "The only downloader you need. 下载器的集大成者。",
+        "Python"
+      ],
+      "2026-11-30": [
+        21116,
+        614,
         15,
         "The only downloader you need. 下载器的集大成者。",
         "Python"
