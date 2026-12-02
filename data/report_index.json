@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-02",
+    "analyzed": 4,
+    "cached": 12,
+    "deferred": 0,
+    "top_name": "obra/superpowers",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-01",
     "analyzed": 0,
     "cached": 16,
