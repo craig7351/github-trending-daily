@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-04",
+    "analyzed": 8,
+    "cached": 8,
+    "deferred": 0,
+    "top_name": "firecrawl/firecrawl",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-03",
     "analyzed": 2,
     "cached": 14,
