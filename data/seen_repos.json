@@ -795,7 +795,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-05",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
@@ -1015,6 +1015,13 @@
         12,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-05": [
+        339540,
+        694,
+        1,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-10-31",
@@ -1056,7 +1063,7 @@
       "verdict": "想讓 coding agent 更有紀律的工程師值得關注並挑選採用;內容是提示而非程式碼,風險低,最大價值在於工作流設計與可改造性。",
       "_mode": "full"
     },
-    "total_days_on_trending": 32,
+    "total_days_on_trending": 33,
     "consecutive_days_on_trending": 1
   },
   "Lordog/dive-into-llms": {
@@ -4226,8 +4233,8 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-11-17",
-    "days_on_trending": 4,
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-30": [
         47885,
@@ -4281,10 +4288,17 @@
         12,
         "Chrome DevTools for coding agents",
         "TypeScript"
+      ],
+      "2026-12-05": [
+        60601,
+        158,
+        10,
+        "Chrome DevTools for coding agents",
+        "TypeScript"
       ]
     },
-    "total_days_on_trending": 8,
-    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 9,
+    "consecutive_days_on_trending": 1,
     "last_analyzed": "2026-11-14",
     "analysis": {
       "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式碼代理能控制並檢視真實的 Chrome 瀏覽器,進行除錯、自動化與效能分析。",
@@ -7356,10 +7370,10 @@
   },
   "TauricResearch/TradingAgents": {
     "first_seen": "2026-08-09",
-    "last_seen": "2026-10-27",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 8,
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 9,
     "stars_history": {
       "2026-08-09": [
         96733,
@@ -7416,6 +7430,13 @@
         2,
         "TradingAgents: Multi-Agents LLM Financial Trading Framework",
         "Python"
+      ],
+      "2026-12-05": [
+        125111,
+        215,
+        11,
+        "TradingAgents: Towards Agentic Finance Research",
+        "TypeScript"
       ]
     },
     "last_analyzed": "2026-10-26",
@@ -10632,10 +10653,10 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-08-15",
-    "last_seen": "2026-12-04",
-    "days_on_trending": 17,
-    "consecutive_days_on_trending": 17,
-    "total_days_on_trending": 26,
+    "last_seen": "2026-12-05",
+    "days_on_trending": 18,
+    "consecutive_days_on_trending": 18,
+    "total_days_on_trending": 27,
     "stars_history": {
       "2026-08-15": [
         2811,
@@ -10816,6 +10837,13 @@
         21375,
         290,
         5,
+        "Cursor plugin specification and official plugins",
+        "TypeScript"
+      ],
+      "2026-12-05": [
+        21649,
+        279,
+        9,
         "Cursor plugin specification and official plugins",
         "TypeScript"
       ]
@@ -36311,6 +36339,118 @@
       "star_rating": 4,
       "verdict": "功能完整、測試與 CI 紮實且維護活躍的多協定下載器,值得下載試用,也可作為大型 PySide6 專案的參考。",
       "_mode": "full"
+    }
+  },
+  "bitcoin/bitcoin": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        91030,
+        49,
+        2,
+        "Bitcoin Core integration/staging tree",
+        "C++"
+      ]
+    }
+  },
+  "thesysdev/openui": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        17192,
+        231,
+        3,
+        "The Open Standard for Generative UI",
+        "TypeScript"
+      ]
+    }
+  },
+  "andrewyng/openworker": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        20414,
+        297,
+        4,
+        "",
+        "Python"
+      ]
+    }
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        21312,
+        59,
+        5,
+        "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        ""
+      ]
+    }
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        3079,
+        135,
+        6,
+        "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "Kotlin"
+      ]
+    }
+  },
+  "BitterSecurity/Decepticon": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        7187,
+        28,
+        7,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ]
+    }
+  },
+  "Infisical/infisical": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-05": [
+        31358,
+        66,
+        8,
+        "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "TypeScript"
+      ]
     }
   }
 }

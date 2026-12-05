@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-05",
+    "analyzed": 0,
+    "cached": 1,
+    "deferred": 0,
+    "top_name": "",
+    "top_rating": 0
+  },
+  {
     "date": "2026-12-04",
     "analyzed": 8,
     "cached": 8,
