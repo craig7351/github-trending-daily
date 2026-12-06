@@ -795,8 +795,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1022,49 +1022,55 @@
         1,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-06": [
+        340494,
+        1125,
+        4,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
-    "last_analyzed": "2026-10-31",
+    "last_analyzed": "2026-12-06",
     "analysis": {
-      "one_liner": "Matt Pocock 每天使用的 agent skills 合集,以 Markdown 技能檔實踐 grill 需求對齊、TDD、規格拆票等工程流程,支援 Claude Code、Codex、Copilot、Gemini CLI 等。",
-      "summary": "這是一組小而可組合的 agent skills(SKILL.md),把「對齊需求(grilling)、共用語彙(GLOSSARY/ADR)、TDD、除錯、架構改善、規格轉票、平行實作」等工程實務寫成可重複使用的提示流程。專案主張「真工程而非 vibe coding」,不像 GSD、BMAD、Spec-Kit 接管整個流程,而是讓使用者保有控制權並可自行修改。可透過 Claude Code plugin、Codex/Copilot marketplace、Gemini CLI 或 npx skills 安裝。",
+      "one_liner": "Matt Pocock 的日常 AI 編碼代理技能集(grill-me、tdd、to-spec 等),以 Markdown SKILL 形式提供,可裝為 Claude Code、Codex、Copilot 外掛。",
+      "summary": "這是一組小而可組合的 agent skills,針對「代理沒做對事、太囉唆、程式碼不能跑、架構變爛泥」四大失敗模式,提供 grilling 訪談、領域詞彙表(GLOSSARY.md)與 ADR、TDD、除錯迴圈、規格轉 ticket、實作與 code review 等流程。內容以 SKILL.md 為主,可作為外掛或透過 npx skills 安裝,適用任何模型與多種代理工具。",
       "category": "ai-ml",
       "highlights": [
-        "grill-me / grill-with-docs 是對齊需求的核心技能,並透過 GLOSSARY.md 與 ADR 建立專案共用語彙,減少 agent 贅述與誤解",
-        "明確區分「使用者呼叫」與「模型呼叫」技能,且禁止使用者呼叫型技能互相呼叫,架構清楚、可組合",
-        "tdd 技能強調事先約定測試 seam、垂直切片 red→green,並列出實作耦合、同義反覆等反模式",
-        "涵蓋完整工程鏈:to-spec → to-tickets → implement / implement-spec(平行子代理)→ code-review,另有 wayfinder、retro、triage 等",
-        "跨 agent 相容:提供 Claude plugin、Codex/Copilot marketplace、Gemini CLI 與 npx skills 安裝方式,每個技能附 openai.yaml",
-        "附 .out-of-scope、SCOPE.md、ADR、changeset 等文件,維護紀律佳"
+        "以 grill-me / grill-with-docs 先對齊需求,再建立共用語言(GLOSSARY.md)與 ADR,降低代理冗長與誤解",
+        "tdd、diagnosing-bugs、code-review 等技能把紅綠迴圈、除錯與雙軸審查寫成可重用紀律",
+        "支援 Claude Code、Codex、Copilot、Gemini CLI 與 npx skills 多種安裝方式",
+        "用 changesets 管理版本,並有 frontmatter 檢查 CI,維護流程規範",
+        "區分使用者觸發與模型觸發技能,設計邊界清楚、可自行改造"
       ],
       "use_cases": [
-        "在 Claude Code / Codex 等 coding agent 中建立標準化的需求釐清與規格撰寫流程",
-        "團隊以 TDD、code-review、架構檢視等紀律約束 agent 產出品質",
-        "作為撰寫自家 SKILL.md、AGENTS.md 的參考範本(writing-for-agents)",
-        "用 triage、wayfinder、to-tickets 把大型工作拆成議題追蹤器上的任務圖"
+        "為團隊的 Claude Code / Codex 工作流導入需求訪談與 TDD 規範",
+        "參考其寫法學習如何撰寫高品質 SKILL.md 與 agent 指引文件",
+        "將大型規格拆成 tracer-bullet tickets 並讓子代理平行實作",
+        "在既有程式碼庫定期執行架構改善掃描"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 完整,分章說明動機、安裝與技能參考;另有 CONTRIBUTING、SCOPE、GLOSSARY、ADR 與 docs/ 逐技能說明。內容以 Markdown 提示為主,沒有傳統單元測試,僅有 changeset 發佈、issue triage 與版本同步檢查等 CI。推送頻繁(每日更新),版本管理與範圍界定嚴謹。"
+        "comment": "文件完整,README 動機清楚、技能分類明確,另有 CONTRIBUTING、SCOPE、ADR、out-of-scope 紀錄。專案本質是提示詞內容,沒有傳統單元測試,僅以 CI 檢查 SKILL.md frontmatter;更新頻繁(changesets 多筆待發佈)。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "package.json 沒有 preinstall / postinstall / prepare 等安裝期生命週期腳本,僅有 changeset 相關的 devDependencies 與維護用指令",
-          "README 的安裝方式為 claude plugin install、codex plugin add、npx skills@latest add mattpocock/skills,會從外部來源取得並載入技能檔;技能內容是會影響 agent 行為的提示指令,安裝前建議先閱讀",
-          "scripts/link-skills.sh 為維護者開發用腳本,會在 ~/.claude/skills 與 ~/.agents/skills 建立符號連結;若目標路徑已存在非符號連結的同名項目,會以 rm -rf 刪除,檔案內已註明並非正式安裝器",
-          "skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh 是防護性 hook,會攔截 git push、reset --hard 等指令,依賴 jq",
-          "未發現 curl|bash、混淆程式碼、內嵌 base64 載荷、寫死 IP 或已提交的二進位檔;GitHub Actions 的 release.yml 使用官方 actions 與 changesets/action,權限為 contents / pull-requests write"
+          "scripts/link-skills.sh 為維護者用的開發腳本,會在 ~/.claude/skills 與 ~/.agents/skills 建立符號連結,並會刪除同名的既有非連結目錄(rm -rf),執行前請留意",
+          "package.json 沒有 preinstall / postinstall / prepare 等生命週期腳本,相依套件僅有 changesets 與 yaml",
+          "技能內含 block-dangerous-git.sh 等 shell 範本,屬於技能內容,使用者需自行審視其行為",
+          "技能會指示代理執行 git、issue tracker 操作與 bash wizard,安裝後的實際影響取決於代理的權限設定",
+          "未發現 curl | bash、混淆程式碼、內嵌大段 base64 或已提交的二進位檔"
         ]
       },
       "star_rating": 4,
-      "verdict": "想讓 coding agent 更有紀律的工程師值得關注並挑選採用;內容是提示而非程式碼,風險低,最大價值在於工作流設計與可改造性。",
+      "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
       "_mode": "full"
     },
-    "total_days_on_trending": 33,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 34,
+    "consecutive_days_on_trending": 2
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -4233,8 +4239,8 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-30": [
         47885,
@@ -4295,10 +4301,17 @@
         10,
         "Chrome DevTools for coding agents",
         "TypeScript"
+      ],
+      "2026-12-06": [
+        60984,
+        345,
+        12,
+        "Chrome DevTools for coding agents",
+        "TypeScript"
       ]
     },
-    "total_days_on_trending": 9,
-    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 10,
+    "consecutive_days_on_trending": 2,
     "last_analyzed": "2026-11-14",
     "analysis": {
       "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式碼代理能控制並檢視真實的 Chrome 瀏覽器,進行除錯、自動化與效能分析。",
@@ -5797,10 +5810,10 @@
   },
   "Alishahryar1/free-claude-code": {
     "first_seen": "2026-08-04",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-06",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 6,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-08-04": [
         44046,
@@ -5843,43 +5856,52 @@
         12,
         "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
         "Python"
+      ],
+      "2026-12-06": [
+        77285,
+        397,
+        10,
+        "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-10-13",
+    "last_analyzed": "2026-12-06",
     "analysis": {
-      "one_liner": "本機代理伺服器,讓 Claude Code、Codex、OpenCode 等 11 種編碼代理透過統一模型目錄接上 61 家供應商的免費或付費模型。",
-      "summary": "Free Claude Code(FCC)是以 Python/FastAPI 寫成的本機代理,把各家編碼代理(Claude Code、Codex、Pi、OpenCode、Cline、Hermes、Aider 等)的請求轉接到 NVIDIA NIM 等 OpenAI 相容供應商。它提供 Admin 網頁介面管理金鑰、模型與備援模型,並支援瀏覽器原生 Codex 會話、Discord/Telegram 遠端操作與語音轉文字。專案要解決的是沒有官方訂閱時,仍能用熟悉的代理工具搭配免費額度模型的問題。",
-      "category": "ai-ml",
+      "one_liner": "本機 Python 代理伺服器,讓 Claude Code、Codex、Pi、OpenCode 等 12 種 coding agent 透過 61 個模型供應商(含免費額度)運作。",
+      "summary": "Free Claude Code(FCC)是以 FastAPI 實作的本機代理,對外提供 Anthropic Messages、OpenAI Chat/Responses 與 Gemini 四種 API。它把各種 coding agent 的請求轉送到 NVIDIA NIM 等 61 個供應商,並提供 Admin 網頁介面、自動重試、模型與金鑰 fallback、Discord/Telegram 手機操作與語音輸入。目標是讓使用者用免費或較低成本的模型驅動既有的 agent 工具。",
+      "category": "devtool",
       "highlights": [
-        "一個模型目錄對應 11 種編碼代理,並提供 fcc-claude、fcc-codex 等啟動器",
-        "支援多把 API 金鑰排序,以及供應商故障時自動切換到下一個備援模型",
-        "Admin UI 可設定供應商、自訂 OpenAI 相容端點,也能在瀏覽器中執行 Codex 會話",
-        "可選用 RTK 與 Headroom 壓縮指令輸出與工具結果,以降低 token 用量",
-        "支援 Discord/Telegram 遠端操作,以及本機 Whisper 或 NVIDIA NIM 語音輸入"
+        "支援 12 種 harness(Claude Code、Codex、Pi、OpenCode、Cline、Hermes、Aider、Antigravity 等),各自有 fcc-* 啟動指令",
+        "同一代理可對外提供 4 種 API 格式,並保留原生串流、tool use 與 interleaved thinking",
+        "可靠性機制完整:自動重試、速率與並發控制、模型/供應商 fallback、多組 API key 輪替",
+        "Admin UI 有僅限 loopback 的存取檢查(驗證 client、Host、Origin),預設不對外開放",
+        "工程規範嚴格:pyrefly strict 型別檢查、ruff、禁用 type: ignore,並有 Playwright e2e 與跨平台分片 CI"
       ],
       "use_cases": [
-        "沒有付費訂閱時,以免費額度模型驅動 Claude Code 或 Codex 做日常開發",
-        "在單一入口切換多家模型供應商,並設定備援以避免服務中斷",
-        "透過手機或 Discord/Telegram 遠端指揮本機的編碼代理",
-        "自架相容 Anthropic/OpenAI 協定的閘道,統一管理團隊的金鑰與模型"
+        "想用免費或低成本的模型額度跑 Claude Code、Codex 等 agent",
+        "在多個 coding agent 與多個模型供應商之間統一切換,並設定 fallback",
+        "透過 Discord/Telegram 在手機上遠端操作 coding agent,並使用語音輸入",
+        "把任一 OpenAI 相容供應商包成 Anthropic/Gemini 相容端點,供自家工具呼叫"
       ],
       "quality": {
         "docs": 4,
         "tests": 5,
         "activity": 5,
-        "comment": "README 結構完整,含安裝、供應商設定與截圖。專案同時有 tests/ 單元測試與 e2e/ Playwright 端對端測試,CI 在 Linux、Windows、macOS 執行 ruff、ty 與 pytest。CI 還禁止 type: ignore 並使用 dependabot,工程紀律不錯。最近有每日提交,維護活躍。依賴很多(torch 為選配),要求 Python 嚴格釘在 3.14.7,安裝門檻較高。"
+        "comment": "README 涵蓋安裝、供應商設定、API 用法與截圖,另有 CONTRIBUTING、MAINTAINERS 與 issue 範本。專案有大量 pytest 與 e2e(Playwright)測試,CI 在 Linux、Windows、macOS 分片執行,並檢查型別、格式與版本政策。程式採分層架構(api、application、config、cli),型別嚴格。最後推送為 2026-12-06,更新頻繁。需注意:要求 Python 固定為 3.14.10,依賴很多(torch 為選配)。我只讀了部分原始碼,沒有逐一審查。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 的安裝方式為 curl 取得 install.sh 後以 sh 執行(macOS/Linux),Windows 則以 irm 取得 install.ps1 並執行;文件有提醒可先檢視腳本,建議使用者先行閱讀再執行。",
-          "install.sh 會再從外部網址下載並執行其他工具的安裝腳本,例如 claude.ai、chatgpt.com/codex、pi.dev、opencode.ai、x.ai、dev.meta.ai、astral.sh/uv 等,並可選擇安裝 RTK 與 headroom-ai;DeepSeek Harness 套件則使用 @latest 版本,未固定版本。",
-          "程式為本機代理,會保管多家供應商的 API 金鑰與 OAuth 登入資訊,並以 subprocess 啟動 Codex 等外部程式;建議啟用 Admin 的 Proxy Authentication,且不要將服務暴露到公開網路。",
-          "原始碼中未發現混淆程式碼、內嵌長 base64 負載或 eval/exec 動態執行;pyproject.toml 未見安裝時執行任意程式的設定,依賴名稱看起來屬正常套件。"
+          "README 建議的安裝方式是 `curl -fsSL .../scripts/install.sh | sh`(macOS/Linux)與 PowerShell 的 `irm ... | scriptblock` 腳本;這是常見做法,但建議先檢視腳本再執行。",
+          "install.sh 與 install.ps1 在你選取各 agent 時,會從外部網址下載並執行官方安裝腳本,例如 claude.ai/install.sh、chatgpt.com/codex/install.sh、x.ai/cli/install.sh、dev.meta.ai/install.sh、antigravity.google/cli/install.sh、astral.sh/uv/install.sh。另有從 GitHub releases 下載 RTK 執行檔。這些腳本的內容由各供應商控制,不在本 repo 內。",
+          "scripts/update/fcc-update 會從 raw.githubusercontent.com 的 main 分支下載最新 install.sh 並執行,因此更新時執行的是當時 main 分支的內容。",
+          "代理會保存各供應商的 API key 與 OAuth 憑證。Admin UI 有限制僅允許本機 loopback 存取,但使用者仍應保護本機設定檔,並依 README 啟用 Proxy Authentication。",
+          "授權為 AGPL-3.0-only(pyproject 與 README 標示),若修改後以網路服務形式提供,需留意其授權義務。",
+          "本次檢視中,pyproject.toml 沒有 npm 生命週期腳本或 setup.py 任意程式碼,也未發現混淆程式碼或嵌入的長 base64 內容;但我並未逐一檢查全部 1249 個檔案。"
         ]
       },
       "star_rating": 4,
-      "verdict": "功能完整、測試與 CI 紮實且維護活躍,值得關注;安裝前請先檢視安裝腳本,並留意金鑰保管與供應商服務條款。",
+      "verdict": "功能完整、測試與 CI 紮實,適合想用免費模型額度驅動各種 coding agent 的人關注。安裝時請先檢視 curl | sh 腳本,並留意免費額度與供應商 ToS 可能隨時變動。",
       "_mode": "full"
     }
   },
@@ -10276,10 +10298,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-08-17",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10308,42 +10330,51 @@
         3,
         "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
         "Python"
+      ],
+      "2026-12-06": [
+        81220,
+        181,
+        3,
+        "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-08-14",
+    "last_analyzed": "2026-12-06",
     "analysis": {
+      "one_liner": "Unsloth 是首款能在桌面端本地執行與訓練 LLM 及擴散模型的 App,同時提供 Web UI 與程式庫版本。",
+      "summary": "Unsloth 提供桌面應用(Desktop)、Web UI(Studio)與程式碼庫(Core)三種使用方式,讓使用者在本機執行、微調與匯出 LLM、擴散、TTS、嵌入等模型,支援 GGUF、MLX、NVFP4、FP8 等格式。README 宣稱微調速度快 2 倍、VRAM 少 70%,並支援 LoRA、QLoRA、GRPO、DPO 等訓練方式。另提供 OpenAI 相容 API,以及 `unsloth start` 指令把 Claude Code、Codex 等 agent 接上本地模型。",
       "category": "ai-ml",
-      "one_liner": "Unsloth 是一套讓 LLM/擴散模型微調與推論速度大幅提升、VRAM 用量大幅降低的框架,現已擴展為包含桌面應用與本地 Web UI(Unsloth Studio)的完整本地 AI 開發平台。",
-      "summary": "Unsloth 最初是以自訂 Triton kernel 加速 LLM LoRA/QLoRA 微調的 Python 函式庫,號稱 2-5 倍訓練加速與最多 70% VRAM 節省;此次更新新增了 Unsloth Desktop(Tauri 桌面應用)與 Unsloth Studio(本地 Web UI),讓使用者能在本機下載、聊天、微調並匯出各式 LLM、擴散、嵌入與語音模型,並提供 OpenAI/Anthropic 相容 API 與 MCP 端點供 Claude Code、Codex 等 Agent 直接呼叫本地模型。專案同時維持 Apache-2.0(核心函式庫)與 AGPL-3.0(Studio UI)雙授權。",
       "highlights": [
-        "核心訓練程式碼(save.py、_gpu_init.py 等)註解詳實,清楚說明各種相容性修補的原因與踩雷紀錄,顯示長期維運的成熟度",
-        "測試涵蓋範圍極廣,tests/ 下有 400 多個檔案,涵蓋 GGUF 匯出、QLoRA 訓練、Windows/macOS 安裝流程、shell injection 防護等情境",
-        "CI 工作流程超過 40 個 workflow,涵蓋 lint、supply-chain audit(lockfile_supply_chain_audit.py)、跨平台安裝煙霧測試等,工程紀律高",
-        "新增 Unsloth Studio 提供 --secure 預設僅透過 Cloudflare Tunnel 對外開放、admin 密碼強制輪替等安全預設,並在 README 中明確揭露對外連線與第三方查詢(ifconfig.me、check-host.net)行為"
+        "桌面 App 支援 Windows、macOS、Linux,硬體涵蓋 NVIDIA、AMD、Intel GPU、CPU 與 Vulkan,也支援多 GPU",
+        "微調號稱 2 倍速、省 70% VRAM,涵蓋 LoRA、QLoRA、全參數微調、預訓練、GRPO、DPO、FP8",
+        "`unsloth start claude/codex/vscode/opencode` 一行指令讓 coding agent 使用本地模型",
+        "內建 OpenAI 相容 API、MCP、工具呼叫、RAG、網路搜尋,並可匯出 GGUF、NVFP4、FP8",
+        "支援 LAN 與 Cloudflare HTTPS 遠端存取,另有沙箱限制檔案存取,提供 Docker、Homebrew、winget 等多種安裝方式"
       ],
       "use_cases": [
-        "本地端微調開源 LLM(LoRA/QLoRA/全量微調)並節省 GPU VRAM",
-        "免寫程式碼、透過桌面應用或 Web UI 下載、聊天、微調並匯出模型為 GGUF 等格式",
-        "將本地模型接入 Claude Code / Codex / MCP 等 Agent 工具作為子代理或推論後端",
-        "在無網路或內網環境自建可對外(經 Cloudflare Tunnel)服務的本地 LLM 推論伺服器"
+        "在個人電腦或工作站上本地微調小型 LLM,降低 VRAM 需求與成本",
+        "用本地模型取代雲端 API,搭配 Claude Code、Codex 等 agent 做開發",
+        "建立資料集並訓練、匯出 GGUF 模型,部署到 llama.cpp 類環境",
+        "在內網或遠端以 OpenAI 相容 API 提供團隊使用的私有模型服務"
       ],
       "quality": {
-        "docs": 5,
-        "tests": 5,
+        "docs": 4,
+        "tests": 2,
         "activity": 5,
-        "comment": "文件與 README 相當完整,涵蓋安裝、進階設定與解除安裝說明;測試案例數量龐大且針對邊角案例(如 shell injection、TLS、Windows 安裝並行鎖)撰寫,顯示嚴謹的品質把關;CI workflow 數量多且分工精細,加上近日仍持續推送更新,活躍度高。"
+        "comment": "README 結構清楚,安裝方式、功能與遠端存取設定都有說明,並連結完整官方文件。本次僅依 README 評估,無法檢視程式碼與測試,故測試分數為保守估計。專案累積 8 萬以上星標,今日仍在推送且登上 trending,維護活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 提供 curl https://unsloth.ai/install.sh | sh 與 irm https://unsloth.ai/install.ps1 | iex 的一鍵安裝方式,屬於桌面應用/CLI 常見的安裝模式,且倉庫內大量 CI 與測試已針對安裝流程做把關",
-          "install.sh 本身有安全考量的設計說明(如避免管線讀取中斷),註解中提及此檔案会作為安裝器附帶於桌面版之中",
-          "Studio 服務預設僅綁定 localhost,對外公開時(--secure/--cloudflare)會強制要求更換預設密碼並有逾時保護機制,且會呼叫 ifconfig.me、check-host.net 兩個第三方服務偵測公網可達性(README 已明確揭露,可用環境變數關閉)"
+          "README 提供 `curl ... | sh` 與 `irm ... | iex` 一行式安裝指令,執行前建議先檢視腳本內容;README 本身也建議在受管電腦上改用 winget。",
+          "README 說明伺服器端工具預設開啟,對外開放(--secure、LAN、非 loopback 主機)時應設定強密碼,或以 `--disable-tools` 關閉工具功能。",
+          "功能包含讓本地模型操作桌面、執行命令與讀寫檔案,README 提供沙箱選項以限制檔案存取。",
+          "本次僅審閱 README,未進行原始碼層級的安全檢查。"
         ]
       },
       "star_rating": 5,
-      "verdict": "高星數並非曇花一現的炒作,而是建立在成熟的工程紀律(完整測試、多層 CI、詳實文件)之上,對從事 LLM 微調或想要本地部署 AI 工具鏈的工程師都非常值得關注。",
-      "_mode": "full"
+      "verdict": "本地 LLM 執行與微調的代表性專案,功能完整且持續活躍,從事 AI 研發值得優先關注與試用。",
+      "_mode": "light"
     }
   },
   "megadose/holehe": {
@@ -10653,10 +10684,10 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-08-15",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 18,
-    "consecutive_days_on_trending": 18,
-    "total_days_on_trending": 27,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 19,
+    "consecutive_days_on_trending": 19,
+    "total_days_on_trending": 28,
     "stars_history": {
       "2026-08-15": [
         2811,
@@ -10844,6 +10875,13 @@
         21649,
         279,
         9,
+        "Cursor plugin specification and official plugins",
+        "TypeScript"
+      ],
+      "2026-12-06": [
+        21898,
+        274,
+        8,
         "Cursor plugin specification and official plugins",
         "TypeScript"
       ]
@@ -12110,10 +12148,10 @@
   },
   "jundot/omlx": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-08-20",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-08-18": [
         18990,
@@ -12135,41 +12173,51 @@
         8,
         "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "Python"
+      ],
+      "2026-12-06": [
+        24484,
+        81,
+        2,
+        "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-08-18",
+    "last_analyzed": "2026-12-06",
     "analysis": {
+      "one_liner": "專為 Apple Silicon 打造的 LLM 推論伺服器,支援 continuous batching 與 SSD 分層 KV 快取,可從 macOS 選單列管理。",
+      "summary": "oMLX 是以 MLX 為基礎的本地 LLM 推論伺服器,提供 OpenAI 相容 API,也有 Anthropic 相容層。它用熱記憶體加冷 SSD 的兩層 KV 快取,讓長上下文在多次請求間可重複使用,適合搭配 Claude Code 等工具做本地開發。專案附有 macOS 選單列 App、Homebrew 套件、網頁管理後台與內建聊天介面。",
       "category": "ai-ml",
-      "one_liner": "在 Mac 選單列管理、支援連續批次處理與 SSD 分層 KV 快取的 Apple Silicon 專用 LLM 推論伺服器。",
-      "summary": "oMLX 是專為 Apple Silicon(M 系列晶片)打造的 LLM 推論伺服器,提供 OpenAI/Anthropic 相容 API,並以原生 SwiftUI 選單列 App 管理伺服器生命週期。核心賣點是仿 vLLM 的分頁式 KV 快取,搭配記憶體(熱)與 SSD(冷)兩層快取,讓上下文即使跨請求、跨伺服器重啟仍可重複利用,同時支援多模型(LLM/VLM/OCR/Embedding/Reranker)常駐與連續批次處理。",
       "highlights": [
-        "熱/冷兩層 KV 快取:記憶體滿了自動以 safetensors 格式落地 SSD,重啟後仍可命中前綴快取",
-        "原生 Swift/SwiftUI 選單列 App(非 Electron),搭配 Homebrew service 與 CLI 提供完整生命週期管理",
-        "支援多模型同時服務(LLM/VLM/OCR/Embedding/Reranker),具 LRU 驅逐、TTL、釘選與 per-model 設定檔",
-        "實驗性多 Mac 分散式推論,可透過 Thunderbolt/Ring RDMA 將單一模型切分到多台記憶體不對等的 Mac",
-        "測試覆蓋面廣(tests/ 下有 300 多個測試檔,含 integration 子目錄),CI 於 macOS 上跑 Python 3.11–3.13 三版矩陣"
+        "熱記憶體加冷 SSD 的分層 KV 快取,對話上下文改變時過往快取仍可重用",
+        "Continuous batching,並能自動探索 LLM、VLM、embedding 與 reranker 模型",
+        "OpenAI 與 Anthropic 相容 API,另有 MCP、音訊與 web search 路由",
+        "提供 macOS 選單列 App(含自動更新)、Homebrew 與原始碼安裝,以及網頁管理後台",
+        "測試檔約 465 個,CI 在 macOS 上每日跑 Python 3.11 至 3.13,並有 Xcode 的 App 建置與測試"
       ],
       "use_cases": [
-        "在 Mac Studio/MacBook 上用 Claude Code、Codex 等工具接本地 LLM,享受 OpenAI/Anthropic API 相容且具上下文快取加速的體驗",
-        "需要在單機記憶體有限情況下常駐多個模型(對話 LLM + 嵌入 + 重排模型)的本地推論場景",
-        "研究/實驗 Apple Silicon 上的分頁 KV 快取與跨 Mac 分散式推論架構"
+        "在 Mac 上本地執行 LLM,作為 Claude Code、OpenCode、Codex 等工具的後端",
+        "需要常駐常用模型、依需求換入大型模型的個人或小型團隊推論服務",
+        "多台 Mac 組成叢集做分散式推論(程式碼含 cluster 模組)",
+        "研究 MLX 上的 KV 快取、量化與自訂 Metal kernel 實作"
       ],
       "quality": {
-        "docs": 5,
-        "tests": 4,
+        "docs": 4,
+        "tests": 5,
         "activity": 5,
-        "comment": "README 與程式碼內註解詳盡,大量記錄了版本相容性、平台特有的連結器/簽章問題等踩坑細節,顯示維護者對邊界情況掌握度高;pyproject.toml 與 Homebrew Formula 對第三方套件(mlx-lm、mlx-vlm、xgrammar 等)版本衝突有精確的註解說明。tests/ 目錄有 300 多個測試檔並分 integration 子目錄,CI 於 macOS 上以 3 個 Python 版本矩陣跑單元測試(排除 slow/integration),GitHub Actions 步驟皆以 commit SHA 鎖定版本,是良好實踐。專案更新頻繁(當日仍有 push),issue 追蹤與版本迭代活躍。"
+        "comment": "README 涵蓋安裝、快速上手與功能,並有多語系版本,另有 AGENTS.md、SECURITY.md 與 issue/PR 範本。測試很完整,涵蓋 admin、cache、cluster、audio 等模組,CI 還會驗證沒有 apps 目錄時 API-only 伺服器仍能啟動。最後推送為 2026-12-05,有每日排程 CI 與 dependabot,維護相當活躍。我只抽樣檢視 README、CI 與目錄結構,沒有深入閱讀核心原始碼。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "核心依賴(mlx-lm、mlx-vlm、mlx-embeddings、dflash-mlx)以 git commit SHA 直接從 GitHub 安裝而非透過 PyPI 版本號,使用者應留意這類依賴的信任鏈與更新來源",
-          "admin 後台採用 itsdangerous 簽名 session token 與可選 API key 驗證,預設在未設定 OMLX_SECRET_KEY 時會用隨機金鑰(伺服器重啟後既有 session 失效),屬正常設計而非漏洞",
-          "未發現 curl|bash、混淆程式碼、內嵌 base64 payload 或可疑網域等惡意安裝模式"
+          "README 的安裝方式是下載 .dmg、Homebrew 或 make install 從原始碼建置,沒有看到 curl|bash 形式的安裝指令。",
+          "make install 會建置原生自訂 Metal kernel,需要完整 Xcode;使用者執行前可先檢視 Makefile。",
+          "程式內 mx.eval 為 MLX 的計算求值呼叫,並非動態執行任意程式碼。我在非 Markdown 檔案中沒有搜尋到 eval/exec 型的動態執行、base64 解碼載荷或可疑的 curl|sh。",
+          "伺服器預設監聽 localhost:8000,並支援 API key 與管理後台認證;若要對外開放,使用者應自行設定金鑰與網路存取限制。",
+          "此次未逐一檢視 apps/ 下的 CUDA helper、patch 與建置腳本,也未檢視相依套件清單,建議使用者自行確認。"
         ]
       },
       "star_rating": 4,
-      "verdict": "功能扎實、文件與測試品質高的 Apple Silicon 專用推論伺服器,若你在 Mac 上跑本地 LLM 且在意上下文快取效能,值得一試;安全面除依賴 git-pinned 第三方套件外未見明顯疑慮。",
+      "verdict": "想在 Mac 上跑本地 LLM 的人值得關注:功能完整、測試與 CI 紮實、維護活躍。安裝原生 kernel 前建議先看一下建置腳本。",
       "_mode": "full"
     }
   },
@@ -17519,15 +17567,22 @@
   },
   "VoltAgent/awesome-design-md": {
     "first_seen": "2026-09-02",
-    "last_seen": "2026-09-02",
+    "last_seen": "2026-12-06",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-09-02": [
         112756,
         323,
         11,
+        "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        ""
+      ],
+      "2026-12-06": [
+        134823,
+        1600,
+        13,
         "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         ""
       ]
@@ -34011,10 +34066,10 @@
   },
   "ggml-org/llama.cpp": {
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-06",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-11-13": [
         134557,
@@ -34022,7 +34077,50 @@
         13,
         "LLM inference in C/C++",
         "C++"
+      ],
+      "2026-12-06": [
+        137640,
+        173,
+        7,
+        "LLM inference in C/C++",
+        "C++"
       ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "以 C/C++ 實作的高效能 LLM 推論引擎,可在各種硬體上本地或雲端執行,並提供相容 OpenAI 的 API 伺服器。",
+      "summary": "llama.cpp 建構於 ggml 函式庫之上,目標是以最少的設定,在各類硬體上達到先進的 LLM 與多模態模型推論效能。它提供 CLI、OpenAI 相容的 server、內建聊天介面、GBNF 文法約束與 TTS 等工具,並可直接從 Hugging Face 下載 GGUF 模型執行。",
+      "category": "ai-ml",
+      "highlights": [
+        "純 C/C++ 實作,依賴少,支援多種硬體後端與多 GPU 使用",
+        "提供 llama cli 與 llama serve,一行指令即可從 Hugging Face 下載並執行模型",
+        "內建 OpenAI 相容 REST API 與 Llama Chat 網頁聊天應用",
+        "支援多模態(VLM)、TTS 與 GBNF 文法約束輸出",
+        "提供 Docker、預編譯二進位、Winget、Android、XCFramework 等多種部署方式"
+      ],
+      "use_cases": [
+        "在筆電或邊緣裝置上本地執行量化後的開源 LLM",
+        "自架 OpenAI 相容的推論伺服器,取代雲端 API",
+        "在 Android、iOS 等行動平台嵌入 LLM 推論",
+        "研究 ggml 與各硬體後端的推論最佳化"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清晰,安裝、建置、Docker、Android、多 GPU 與效能調校文件齊全,並有 API 與維護者 PR 連結。測試僅憑 README 評估,可見 Server、Docker 等 CI 徽章,但未檢視程式碼。最後推送時間為 2026-12-05,專案極為活躍,星數超過 13.7 萬。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的快速安裝提供 `curl -LsSf https://llama.app/install.sh | sh` 與 `irm https://llama.app/install.ps1 | iex`,屬於直接執行遠端腳本的安裝方式,建議先檢視腳本內容,或改用 releases 預編譯檔或原始碼建置。",
+          "README 亦列出 Docker、GitHub Releases 與原始碼建置等替代安裝方式。",
+          "本次僅依 README 評估,未進行原始碼層級審查。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "本地 LLM 推論的事實標準,生態完整且維護活躍,AI 研發工程師應長期關注並熟悉。",
+      "_mode": "light"
     }
   },
   "backnotprop/plannotator": {
@@ -36343,10 +36441,10 @@
   },
   "bitcoin/bitcoin": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-05": [
         91030,
@@ -36354,15 +36452,58 @@
         2,
         "Bitcoin Core integration/staging tree",
         "C++"
+      ],
+      "2026-12-06": [
+        91312,
+        307,
+        5,
+        "Bitcoin Core integration/staging tree",
+        "C++"
       ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "比特幣核心(Bitcoin Core)的官方整合/暫存樹,是比特幣 P2P 網路全節點與錢包的參考實作。",
+      "summary": "Bitcoin Core 連接比特幣點對點網路,下載並完整驗證區塊與交易,並內建可選的錢包與圖形介面。此倉庫為 C++ 撰寫的整合/暫存樹,是比特幣網路最核心的參考實作,強調嚴格的程式碼審查與測試,因為任何錯誤都可能造成資金損失。",
+      "category": "infra",
+      "highlights": [
+        "比特幣網路的參考實作,可作為全節點完整驗證區塊與交易",
+        "內建可選的錢包與 GUI,並提供 doc 資料夾完整文件",
+        "測試體系完整:C++ 單元測試(ctest)加上 Python 功能/整合測試",
+        "CI 於 Windows、Linux、macOS 三平台驗證每個 PR,合併前必須通過",
+        "MIT 授權,貢獻流程(CONTRIBUTING.md)與開發者筆記完善"
+      ],
+      "use_cases": [
+        "架設比特幣全節點以獨立驗證區塊鏈",
+        "研究 P2P 網路、共識與密碼學的 C++ 工程實作",
+        "學習大型安全關鍵開源專案的程式碼審查與測試流程",
+        "作為區塊鏈錢包或相關應用開發的參考基礎"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 簡潔但清楚指向 doc、CONTRIBUTING 與測試說明,翻譯與開發流程交代明確。僅依 README 評估,README 描述有單元測試與 Python 功能測試及三平台 CI,但未檢視實際程式碼。最近仍持續推送,維護極為活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 未提供 curl | bash 等安裝指令,僅指引至官方網站下載二進位檔或依 doc/build-*.md 自行編譯",
+          "README 提醒 master 分支不保證完全穩定,且此為處理資金的安全關鍵專案,建議使用正式 tag 發行版",
+          "本評估僅基於 README,未進行原始碼層級審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "對 AI 研發工程師而言非日常必備,但作為史上最重要的 C++ 開源專案之一,想了解區塊鏈底層或高品質工程實踐值得一讀。",
+      "_mode": "light"
     }
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -36370,7 +36511,50 @@
         3,
         "The Open Standard for Generative UI",
         "TypeScript"
+      ],
+      "2026-12-06": [
+        18221,
+        964,
+        9,
+        "The Open Standard for Generative UI",
+        "TypeScript"
       ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "OpenUI 是一套開放標準的 Generative UI 框架,以精簡、串流優先的 OpenUI Lang 讓 LLM 直接生成可渲染的介面。",
+      "summary": "OpenUI 是全端、與框架無關的 Generative UI 框架,核心為 OpenUI Lang,一種為串流設計的精簡語言。開發者定義元件庫後可自動產生系統提示詞,並在 React、Vue、Svelte、Angular 中隨 token 漸進渲染。README 聲稱比 JSON 格式最多省 67% token,並附基準測試。",
+      "category": "framework",
+      "highlights": [
+        "OpenUI Lang 為串流優先的精簡語言,README 的基準測試顯示總 token 數比 Vercel JSON-Render 少約 52.8%、比 Thesys C1 JSON 少約 51.7%",
+        "核心與框架無關,提供 React、Vue、Svelte、Angular 執行環境,並有內建圖表、表單、表格等元件庫與聊天介面",
+        "可從允許的元件庫自動產生提示詞,並以 Zod 定義型別化元件契約,限制模型只能輸出已註冊元件",
+        "整合生態完整:LangChain/LangGraph(AG-UI)、assistant-ui、React Email、A2UI、CLI 腳手架與瀏覽器 bundle",
+        "MIT 授權,一行 npx 指令即可建立可運行的範例應用"
+      ],
+      "use_cases": [
+        "打造能依對話即時生成圖表、表單與儀表板的 AI 助理或 Copilot",
+        "在 LangChain/LangGraph agent 中以 AG-UI 串流輸出結構化介面",
+        "降低 Generative UI 場景的 token 成本與首屏延遲",
+        "用 LLM 生成電子郵件或嵌入式小工具(CDN/iframe)"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有快速開始、流程圖、套件對照表與基準測試,並連到完整文件與 Playground。測試品質僅依 README 評估,未檢視原始碼(有 build CI 徽章)。最近才推送且今日趨勢明顯成長,專案活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式為 npx @openuidev/cli@latest 與 npm install,屬一般套件管理流程,未出現 curl | bash 之類的做法",
+          "使用 @latest 會執行最新版 CLI,建議先確認套件來源與版本",
+          "僅依 README 評估,未進行原始碼層級審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "若你在做 Generative UI 或 agent 前端,這是值得優先試玩的框架,token 效率與多框架支援是亮點,但標準與生態仍待時間驗證。",
+      "_mode": "light"
     }
   },
   "andrewyng/openworker": {
@@ -36439,16 +36623,183 @@
   },
   "Infisical/infisical": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-06",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-05": [
         31358,
         66,
         8,
         "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "TypeScript"
+      ],
+      "2026-12-06": [
+        31974,
+        499,
+        1,
+        "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "開源的安全基礎設施平台,把機密、憑證、金鑰、特權存取與 AI Agent 存取整合在同一處管理。",
+      "summary": "Infisical 是以 TypeScript 開發的開源安全平台,涵蓋機密管理(同步、輪替、動態機密、掃描)、憑證/PKI 管理、KMS、特權存取管理(PAM)與 Agent Vault。它想解決的問題是:機密、憑證與存取權限散落各處,管理分散。它同時提供自架與雲端兩種部署方式。",
+      "category": "security",
+      "highlights": [
+        "機密管理功能完整:版本控制、時間點還原、自動輪替、動態機密,以及 K8s Operator 與 Agent 無侵入注入",
+        "PKI 支援內部 CA 與外部 CA(Let's Encrypt、DigiCert、AD CS),可用 ACME/EST/SCEP 註冊,並含探索與程式碼簽章",
+        "PAM 提供 JIT 存取、工作階段錄製、存取審批與瀏覽器 SSH/RDP/資料庫連線",
+        "Agent Vault 透過代理在網路邊界注入真實憑證,讓被提示注入的 AI Agent 手上沒有可外洩的密鑰",
+        "KMS 支援 KMIP、加解密、簽章,並整合 K8s 靜態加密與 Cosign"
+      ],
+      "use_cases": [
+        "團隊集中管理多環境應用機密並同步到 GitHub、Vercel、AWS 等平台",
+        "企業自建私有 CA 或統一管理憑證的簽發、續期與到期告警",
+        "為資料庫與伺服器建立 SSO 加 JIT 的特權存取與稽核錄影",
+        "讓 Claude Code、Codex 等 AI Agent 呼叫 API 時不直接持有真實憑證"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,每項功能都連到對應文件,並有自架與雲端入口。專案約 32k 星,今日位居趨勢榜第 1,且最近才有推送,活躍度很高。測試僅從 README 評估,未看原始碼,無法判斷測試覆蓋。授權標示不一致:README 徽章寫 MIT,GitHub 中繼資料卻是 Other,採用前應確認。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 截斷前的內容沒有看到 curl|bash 之類的安裝指令,僅提供文件連結。",
+          "這是處理機密、憑證與特權存取的核心安全元件,自架時應審慎處理部署、金鑰保管與權限設定。",
+          "本評估僅依據 README,未做原始碼層級審查。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "功能涵蓋面廣、社群活躍的開源安全平台,正在處理機密與 AI Agent 存取的團隊很值得關注。",
+      "_mode": "light"
+    }
+  },
+  "Niko1221/Strata": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-06": [
+        51999,
+        804,
+        6,
+        "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "讓大型 AI 模型在一般消費級硬體上一鍵安裝執行的本機推論引擎與桌面 App,支援 Intel、AMD、Nvidia 與 Apple 硬體。",
+      "summary": "Strata 是一套本機 LLM 推論方案,包含 Tauri 桌面 App、終端機 CLI(strata launch)與自家推論引擎,提供針對 Qwen、Hy4-Flash、Inkling 等模型預先量化的 Strata 模型包(Compact/Balanced/Ultra 等)。目標是讓只有 6 GiB 顯卡或 16 GiB Mac 的使用者也能跑大型 MoE 模型,免帳號、MIT 授權。",
+      "category": "ai-ml",
+      "highlights": [
+        "提供 Windows / Linux / Mac 桌面安裝檔與 Terminal 版,首次啟動自動下載對應顯卡的引擎",
+        "針對不同顯存(6/12/24/32 GiB)與 RAM 提供預先量化的模型包,並相容 Unsloth、ISTA-DASLab 等 GGUF",
+        "支援 Nvidia、AMD、Intel、Apple Metal 多後端,CI 含 Intel runner、Metal build、Docker 映像等工作流程",
+        "terminal/serve 內含 OpenAI/Anthropic 相容服務、MCP、影像與工具呼叫等功能,並附多語系 README",
+        "專案規模龐大(數千個檔案),有 Hugging Face 模型包與完整文件(MODELS、INSTALL 等)"
+      ],
+      "use_cases": [
+        "在中階消費級 GPU 或 Apple Silicon Mac 上本機執行大型 MoE 模型",
+        "作為本機 coding agent / 聊天工具的後端(相容 OpenAI/Anthropic API)",
+        "評估不同量化模型在各家硬體的速度與記憶體需求",
+        "需要離線、免帳號的私有 AI 部署"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 清楚,含模型選擇表與多語系版本,另有 docs 目錄、CONTRIBUTING、SECURITY 與 issue 範本。terminal/serve 下有大量 test_*.py(含 e2e),.github 下有 13 個工作流程與 item-check.test.js,並有 b70 等硬體 CI 腳本。最後推送時間為 2026-12-05,版本迭代頻繁。本次僅抽樣檢視,未深入核心 C++ 引擎原始碼,引擎品質與各硬體效能宣稱未驗證。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供 `irm .../install.ps1 | iex`(Windows)以及下載 install.sh 後以 sh 執行(Linux/Mac)的安裝方式,內容來自 GitHub Releases,使用前建議先檢視腳本",
+          "START-HERE.bat 在找不到 Python 時,會透過 winget 或從 python.org 下載安裝程式並以靜默模式安裝(使用者層級),並使用 `-ExecutionPolicy Bypass` 執行 PowerShell 下載指令",
+          "桌面 App 首次啟動會自動下載對應顯卡的引擎,另會從 Hugging Face 下載模型檔,屬於執行期的外部下載行為",
+          "app/desktop/package.json 僅含 build/dev 腳本,未見 preinstall/postinstall 等生命週期腳本",
+          "程式碼中的 base64 字串比對多出現於影像/API 處理與測試檔,抽樣未見嵌入式長 payload"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "對想在消費級硬體上本機跑大型模型的人很值得關注,工程化程度高且更新活躍;安裝前建議先看過安裝腳本,並自行驗證效能宣稱。",
+      "_mode": "full"
+    }
+  },
+  "figma/mcp-server-guide": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-06": [
+        2396,
+        14,
+        11,
+        "A guide on how to use the Figma MCP server",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-06",
+    "analysis": {
+      "one_liner": "Figma 官方的 MCP 伺服器使用指南,附各 AI 編輯器的外掛設定與一整套 Agent Skills。",
+      "summary": "這個倉庫是 Figma 官方維護的 MCP 伺服器指南。內容有 VS Code、Cursor、Claude Code 等客戶端的連線設定,也有 Claude、Cursor、Gemini、Antigravity、Copilot 的外掛設定檔。另外附上大量 Agent Skills(以 Markdown 為主,加少量 JS 腳本),涵蓋設計轉程式碼、Code Connect、設計系統生成、圖表、動態與 shader。GitHub 標示的主要語言是 Python,但我在檔案清單中沒有看到 Python 原始碼,內容以文件和設定為主。",
+      "category": "learning-resource",
+      "highlights": [
+        "官方出品:涵蓋 VS Code、Cursor、Claude Code、Gemini、Copilot 等多種客戶端的連線與外掛設定",
+        "附有大量 Agent Skills,例如 figma-design-to-code、figma-code-connect、figma-generate-library、figma-generate-diagram",
+        "支援寫入畫布(use_figma)、Code Connect 對應、設計變數擷取與 FigJam 圖表生成",
+        "figma-generate-library 內含 Figma Plugin API 的 JS 腳本,用來建立變數集合、元件變體、驗證與清理",
+        "提供 server.json,格式符合 MCP 官方 registry schema,遠端端點為 streamable-http"
+      ],
+      "use_cases": [
+        "在 Cursor 或 Claude Code 中接上 Figma MCP,讓 AI 依設計稿產生前端程式碼",
+        "把設計系統規則和 Code Connect 對應交給 Agent 維護",
+        "參考這些 Skills 的寫法,設計自家 MCP 或 Agent 的工作流程",
+        "用 Agent 從程式碼庫反向建立 Figma 設計系統與文件頁面"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 1,
+        "activity": 4,
+        "comment": "README 清楚,涵蓋多種客戶端的設定與速率限制說明,Skills 文件結構完整(SKILL.md 加 references)。倉庫內沒有測試,也沒有 CI 工作流程,.github 下只有 plugin.json。最後推送為 2026-12-03,仍在更新。因為它是文件與設定集,缺少測試可以理解。倉庫未標示授權條款,README 只提到 Figma Developer Terms。我只讀了 README、.mcp.json、server.json 和一支 JS 腳本的前 60 行,其餘 Skills 內容沒有逐一檢查。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "在檔案清單中沒有看到 package.json、setup.py、install.sh 等安裝時會執行的腳本(清單只列出前 100 筆,共 276 筆,未涵蓋全部);README 前 120 行也沒有 curl | bash 之類的安裝指令。",
+          "README 的 Claude Code 安裝方式是 claude plugin install figma@claude-plugins-official,從 Anthropic 官方外掛市集安裝。",
+          "根目錄 .mcp.json 與 server.json 都指向遠端端點 https://mcp.figma.com/mcp。使用時設計資料會經由 Figma 的遠端服務傳輸。.mcp.json 另外會送出標頭 X-Figma-Plugin-Bundle。",
+          "支援寫入畫布(use_figma),Agent 可透過 Figma Plugin API 修改檔案。skills 內的 cleanupOrphans.js 會依傳入 ID 刪除節點與變數,執行前建議先確認目標檔案並備份版本。",
+          "我讀過的 cleanupOrphans.js 前 60 行是可讀的原始碼,沒有看到混淆程式碼。我沒有逐一檢查所有 JS 腳本,也沒有搜尋 base64 或硬編碼 IP。倉庫未標示授權條款。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "想用 AI 搭配 Figma 做設計轉程式碼或設計系統的人值得收藏。它是官方的文件與 Skills 集合,不是可執行的程式專案,而且 GitHub 標示的 Python 與實際內容不符。",
+      "_mode": "full"
+    }
+  },
+  "ArnasDon/wacrm": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-06": [
+        3272,
+        167,
+        14,
+        "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
         "TypeScript"
       ]
     }
