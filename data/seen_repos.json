@@ -4239,8 +4239,8 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 3,
     "stars_history": {
       "2026-07-30": [
         47885,
@@ -4308,47 +4308,53 @@
         12,
         "Chrome DevTools for coding agents",
         "TypeScript"
+      ],
+      "2026-12-07": [
+        61347,
+        405,
+        7,
+        "Chrome DevTools for coding agents",
+        "TypeScript"
       ]
     },
-    "total_days_on_trending": 10,
-    "consecutive_days_on_trending": 2,
-    "last_analyzed": "2026-11-14",
+    "total_days_on_trending": 11,
+    "consecutive_days_on_trending": 3,
+    "last_analyzed": "2026-12-07",
     "analysis": {
-      "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式碼代理能控制並檢視真實的 Chrome 瀏覽器,進行除錯、自動化與效能分析。",
-      "summary": "chrome-devtools-mcp 以 TypeScript 撰寫,結合 Puppeteer 與 Chrome DevTools 前端(trace engine、Lighthouse),把效能追蹤、網路請求、主控台訊息(含 source map 堆疊)、截圖、輸入操作等能力透過 MCP 工具暴露給 Claude、Cursor、Copilot 等代理。同時提供 chrome-devtools CLI 與一組 skills,解決代理無法「看見」瀏覽器實際執行狀態而難以除錯前端的問題。",
+      "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式代理能控制並檢視真實的 Chrome 瀏覽器,具備完整 DevTools 能力。",
+      "summary": "chrome-devtools-mcp 以 TypeScript 撰寫,結合 Puppeteer 與 Chrome DevTools 前端,提供效能追蹤、網路與主控台除錯、截圖、自動化操作、Lighthouse、記憶體分析等工具。除了 MCP 伺服器,也附帶 chrome-devtools CLI 與多套 skills(無障礙、LCP、記憶體洩漏等),並提供 Claude Code、Codex、Gemini CLI、Copilot 的 plugin 安裝方式。",
       "category": "devtool",
       "highlights": [
-        "Google 官方維護,Apache-2.0 授權,已發佈 npm(v1.13.0),並提供多種代理外掛設定(Claude、Cursor、Gemini 等)與 MCP registry 發佈流程",
-        "功能完整:效能 trace 與洞察、網路/主控台除錯、Lighthouse、記憶體 heap snapshot、WebAuthn、logpoints、網路覆寫等",
-        "同時提供 MCP 伺服器與獨立 CLI(chrome-devtools),並附 skills 教代理如何使用",
-        "測試覆蓋廣,含 tools、formatters、daemon、e2e、telemetry 等約百個測試檔,另有記憶體洩漏測試工作流程",
-        "CI/CD 完整:presubmit、release-please、自動發佈至 npm 與 MCP registry"
+        "Google/ChromeDevTools 官方維護,Apache-2.0 授權,已有 npm 與 MCP Registry 發布流程",
+        "工具涵蓋效能追蹤(含 CrUX 現場資料)、網路、主控台(含 source map 堆疊)、Lighthouse、heap snapshot、WebAuthn、PWA、logpoints 等",
+        "同時提供 MCP 與獨立 CLI(chrome-devtools),並附 skills 與多平台 plugin(Claude/Codex/Cursor/Gemini/Copilot)",
+        "測試完整:單元、e2e、記憶體洩漏測試,並有自訂 ESLint 規則強制程式風格",
+        "文件齊全:工具參考、設計原則、疑難排解、Android 除錯、client 設定指南"
       ],
       "use_cases": [
-        "讓 AI 編碼代理自動開啟頁面、重現前端 bug 並讀取主控台與網路錯誤",
-        "請代理錄製效能 trace 並依 DevTools 洞察提出 LCP/CLS 等優化建議",
-        "以 CLI 在終端機或腳本中操控瀏覽器、截圖與自動化測試",
-        "代理輔助的 Lighthouse 稽核、記憶體洩漏與 PWA 檢查"
+        "讓 Claude Code、Cursor 等程式代理直接開瀏覽器重現並除錯前端問題",
+        "自動化分析網頁效能(LCP、trace)並取得可行動的優化建議",
+        "用 CLI 腳本化操作瀏覽器、截圖與網路檢查",
+        "稽核無障礙、Cookie/登入狀態與記憶體洩漏問題"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件齊全(README、工具參考、CLI、設定、疑難排解、設計原則、AGENTS.md),測試涵蓋面廣,自訂 ESLint 規則與嚴格型別檢查,最近一次推送為 2026-11-13,維護非常活躍。建置使用 GN/ninja 與 devtools-frontend submodule,對貢獻者有一定門檻,但一般使用者以 npx 即可使用。"
+        "comment": "專案由 Google 維護,最後推送為 2026-12-03,版本 1.15.0。有 8 個 GitHub Actions 工作流程(presubmit、測試、記憶體洩漏測試、release-please、npm/MCP registry 發布)。tests 目錄約 117 個以上測試檔,涵蓋工具、格式化器、telemetry、daemon、e2e。建置使用 GN/Ninja,門檻稍高,但程式結構清楚且有一致的規範。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 說明預設會收集使用統計(工具呼叫成功率、延遲、環境資訊)並傳送給 Google,可用 --no-usage-statistics 旗標,或設定 CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS 或 CI 環境變數關閉。",
-          "效能工具可能將 trace 的 URL 傳送至 Google CrUX API 取得真實使用者資料,可用 --no-performance-crux 停用。",
-          "伺服器預設會定期檢查 npm registry 是否有新版本,可用 CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS 停用。",
-          "package.json 含 prepare 生命週期腳本(scripts/prepare.ts),會以 git 從 github.com/ChromeDevTools/devtools-frontend 複製 sparse checkout 的 submodule,並修改 node_modules 內一個型別宣告檔;此腳本在開發者安裝本倉庫時執行。npm 發佈套件的 files 僅包含編譯後輸出、LICENSE 與 skills。",
-          "README 揭露:此工具會把瀏覽器內容暴露給 MCP 用戶端,允許檢視、除錯與修改瀏覽器或 DevTools 中的任何資料,使用時應避免讓代理接觸敏感或個人資訊。",
-          "package.json 的 allowScripts 僅允許 puppeteer 執行安裝腳本(用於下載瀏覽器),其餘相依套件的安裝腳本皆關閉。"
+          "README 說明 Google 預設會收集使用統計(工具呼叫成功率、延遲、環境資訊),可用 --no-usage-statistics 或環境變數 CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS 關閉;CI 環境下會自動停用。",
+          "效能工具可能把追蹤的 URL 送到 Google CrUX API,可用 --no-performance-crux 停用;伺服器也會定期向 npm registry 檢查更新,可用 CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS 關閉。",
+          "README 的免責聲明指出,此工具會把瀏覽器內容暴露給 MCP client,允許檢視與修改瀏覽器及 DevTools 中的任何資料,使用時應避免讓代理接觸敏感或個人資訊。",
+          "package.json 有 prepare 腳本(scripts/prepare.ts),內容僅是修補 node_modules 內 @paulirish/trace_engine 的型別宣告檔,未見下載或執行外部內容;allowScripts 中僅 puppeteer 被允許執行安裝腳本(puppeteer 通常會下載 Chrome)。",
+          "建議的設定方式為 npx -y chrome-devtools-mcp@latest,會在每次啟動時拉取最新版本;需要固定版本的使用者可自行指定版號。"
         ]
       },
       "star_rating": 5,
-      "verdict": "Google 官方、功能完整且維護活躍,是讓 AI 代理做前端除錯與效能分析的首選工具之一,值得立即關注並試用;使用前請留意預設開啟的使用統計與 CrUX 查詢設定。",
+      "verdict": "Google 官方、品質高、對程式代理的前端除錯與效能分析非常實用,AI 研發工程師值得立即關注並試用,建議留意預設的遙測設定。",
       "_mode": "full"
     }
   },
@@ -10298,10 +10304,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10335,6 +10341,13 @@
         81220,
         181,
         3,
+        "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "Python"
+      ],
+      "2026-12-07": [
+        81669,
+        476,
+        9,
         "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "Python"
       ]
@@ -12148,10 +12161,10 @@
   },
   "jundot/omlx": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-08-18": [
         18990,
@@ -12178,6 +12191,13 @@
         24484,
         81,
         2,
+        "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "Python"
+      ],
+      "2026-12-07": [
+        24759,
+        306,
+        4,
         "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "Python"
       ]
@@ -36441,10 +36461,10 @@
   },
   "bitcoin/bitcoin": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-05": [
         91030,
@@ -36457,6 +36477,13 @@
         91312,
         307,
         5,
+        "Bitcoin Core integration/staging tree",
+        "C++"
+      ],
+      "2026-12-07": [
+        91695,
+        276,
+        2,
         "Bitcoin Core integration/staging tree",
         "C++"
       ]
@@ -36500,10 +36527,10 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -36516,6 +36543,13 @@
         18221,
         964,
         9,
+        "The Open Standard for Generative UI",
+        "TypeScript"
+      ],
+      "2026-12-07": [
+        19312,
+        1056,
+        10,
         "The Open Standard for Generative UI",
         "TypeScript"
       ]
@@ -36559,10 +36593,10 @@
   },
   "andrewyng/openworker": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-07",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-05": [
         20414,
@@ -36570,7 +36604,52 @@
         4,
         "",
         "Python"
+      ],
+      "2026-12-07": [
+        21369,
+        427,
+        3,
+        "",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-07",
+    "analysis": {
+      "one_liner": "吳恩達(Andrew Ng)團隊推出的 OpenWorker:桌面 AI 同事 App,加上可嵌入自家應用的 Harness SDK(Rust 引擎/TypeScript),強調核准機制與沙箱。",
+      "summary": "OpenWorker 包含兩部分:一是供日常工作使用的桌面 App(Python 本機 agent 伺服器,以 aisuite 為基礎),可串接 GitHub、Slack、Gmail、行事曆與 MCP;二是 Harness SDK,讓開發者在自己的桌面或網頁應用中嵌入 agent 迴圈、工具呼叫、核准流程與持久 session。它支援雲端與本地模型(Ollama、vLLM 等),並提供分層核准、稽核紀錄,以及 NVIDIA OpenShell/macOS/Windows 沙箱。",
+      "category": "ai-ml",
+      "highlights": [
+        "治理設計完整:硬性底線、逐步累積的自動核准階梯、工具呼叫稽核紀錄,以及敏感欄位遮蔽",
+        "沙箱選項多元:OpenShell 容器、macOS 內建沙箱、Windows 隱藏本機帳號,模型金鑰與連接器留在沙箱之外",
+        "同時提供桌面 App 與 Harness SDK(npm 套件 @openworkerai/harness-sdk、Rust 引擎),可自行嵌入",
+        "支援 OpenAI、Anthropic、Gemini、OpenRouter 與本地模型,自帶金鑰、以本機為主",
+        "測試規模大(tests/ 下約 278 個測試檔),並有 6 個 CI 工作流程"
+      ],
+      "use_cases": [
+        "在本機以核准機制委派研究、寫作、程式碼審查與資安掃描任務",
+        "排程自動化每日簡報、週報,或從 Slack 提及 @OpenWorker 派工",
+        "用 Harness SDK 為自家桌面或網頁產品加入 agent 能力",
+        "研究 agent 治理、核准與沙箱隔離的設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚,另有大量 docs/、SECURITY.md、CONTRIBUTING.md。測試檔約 278 個,涵蓋核准、稽核、連接器、壓縮等模組,並有 CI/發佈/映像/SDK 多條工作流程。程式碼註解詳盡、結構清楚。專案規模龐大且處於公開 beta,近期仍有推送。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "packaging/install.sh 與文件提供 `curl -fsSL https://openworker.com/install.sh | sh` 的安裝方式;腳本會從 GitHub release 下載程式並驗證 SHA-256,整個腳本包在單一函式內,避免下載中斷時執行半截內容",
+          "install.sh 的 Python 路線在沒有 uv 時,會執行 `curl -LsSf https://astral.sh/uv/install.sh | sh` 安裝 uv,使用者宜留意",
+          "README 註明 Windows 版安裝檔目前尚未程式碼簽署,SmartScreen 會出現警告",
+          "本專案本身是會執行 shell 指令、存取檔案與外部服務的 agent,建議啟用核准機制與沙箱,並謹慎授予連接器權限",
+          "tests/ 與 scripts/ 內含 curl|sh、postinstall 等字串,經查為危險指令判斷與提示注入的測試語料,並非實際執行的安裝流程;未發現 npm 生命週期腳本"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "工程完整、測試與文件都紮實,又重視核准與沙箱,值得 AI 工程師關注 agent 治理設計與 Harness SDK;安裝時留意 curl|sh 方式即可。",
+      "_mode": "full"
     }
   },
   "Universidade-Livre/ciencia-da-computacao": {
@@ -36607,10 +36686,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-07",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -36618,15 +36697,59 @@
         7,
         "Autonomous Hacking Agent for Red Team",
         "Python"
+      ],
+      "2026-12-07": [
+        7824,
+        73,
+        12,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-07",
+    "analysis": {
+      "one_liner": "以 LangGraph 打造、含 16 個專業代理的開源自主紅隊滲透代理,在 Kali 沙箱中執行完整攻擊鏈。",
+      "summary": "Decepticon 是針對紅隊演練設計的自主式 AI 駭客代理,依 OPPLAN 與交戰規則(RoE)執行偵察、利用、提權、橫向移動與 C2 等完整攻擊鏈。它透過 Docker Compose 啟動 LiteLLM、Neo4j、LangGraph 與 Kali 沙箱,並提供 CLI/TUI、MCP 伺服器與 pip SDK。README 宣稱在 XBOW 驗證基準上通過 102/104,專案目前正在移植至 Rust,並準備推出桌面應用。",
+      "category": "security",
+      "highlights": [
+        "16 個依殺傷鏈階段劃分的專業代理,每個目標使用全新的上下文視窗",
+        "README 宣稱 XBOW 基準通過率 102/104(98.08%),並附與 Strix、PentestGPT 等工具的比較文件",
+        "在持久 tmux 會話中執行互動式工具(msfconsole、sliver-client、evil-winrm)",
+        "Kali 沙箱位於獨立網路,與管理平面隔離;BloodHound、Sliver、Ghidra 等按需啟動",
+        "支援多家模型供應商與訂閱 OAuth,可作為 MCP 伺服器供 Claude Code / Codex 使用,也提供 pip SDK"
+      ],
+      "use_cases": [
+        "經授權的紅隊演練與自動化滲透測試研究",
+        "評測與比較 AI 滲透代理在 XBOW 等基準上的表現",
+        "研究多代理 LangGraph 架構與攻擊鏈知識圖譜",
+        "在 Claude Code 或 Codex 中以 MCP 整合攻擊性安全工具"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構完整,涵蓋安裝、CLI 指令、架構、模型設定與基準測試,並連到詳細文件與 ADR。此評估僅依 README,未檢視程式碼與測試。最後推送時間為 2026-12-07,更新活躍;但專案正在移植到 Rust,後續方向可能有變。基準結果為作者自行公布,尚未獨立驗證。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "README 的安裝方式為 `curl -fsSL https://decepticon.red/install | bash`,Windows 為 `irm ... | iex`,會直接執行遠端腳本;建議先檢視腳本內容。",
+          "README 說明 LangGraph 透過 Docker socket 驅動沙箱,這類權限較高,建議在隔離的主機或虛擬機中運行。",
+          "此工具屬攻擊性安全工具,僅應用於已取得明確授權的目標與範圍。",
+          "本評估僅依 README,未進行原始碼層級審查。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "想研究自主式 AI 紅隊代理的人值得關注,文件完整且更新頻繁。請先檢視安裝腳本,並在隔離環境中,只對已授權的目標使用。",
+      "_mode": "light"
     }
   },
   "Infisical/infisical": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-05": [
         31358,
@@ -36639,6 +36762,13 @@
         31974,
         499,
         1,
+        "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "TypeScript"
+      ],
+      "2026-12-07": [
+        32589,
+        702,
+        6,
         "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "TypeScript"
       ]
@@ -36682,15 +36812,22 @@
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-06": [
         51999,
         804,
         6,
+        "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "C++"
+      ],
+      "2026-12-07": [
+        53867,
+        1170,
+        1,
         "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
         "C++"
       ]
@@ -36790,10 +36927,10 @@
   },
   "ArnasDon/wacrm": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-07",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-06": [
         3272,
@@ -36801,7 +36938,160 @@
         14,
         "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
         "TypeScript"
+      ],
+      "2026-12-07": [
+        3584,
+        357,
+        11,
+        "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "TypeScript"
       ]
+    },
+    "last_analyzed": "2026-12-07",
+    "analysis": {
+      "one_liner": "以 Next.js + Supabase 打造、可自行架設的 WhatsApp CRM 範本,含共用收件匣、銷售管線、群發、無程式碼自動化、AI 回覆與 MCP 伺服器。",
+      "summary": "wacrm 是 MIT 授權的開源 WhatsApp CRM,建立在官方 WhatsApp Business Cloud API 之上,資料存放於使用者自己的 Supabase 專案。提供共用收件匣、聯絡人、Kanban 銷售管線、模板群發、視覺化自動化與 Flow 編輯器,並內建 AI 回覆助理(自帶 OpenAI/Anthropic 金鑰)與知識庫檢索,另有公開 REST API 與 MCP 伺服器,可讓 Claude、Cursor 等 AI 助理操作 CRM。定位是 fork 後改成自己品牌的範本,而非 SDK。",
+      "category": "app",
+      "highlights": [
+        "功能完整:共用收件匣、聯絡人/標籤/自訂欄位、銷售管線、群發廣播、視覺化自動化與 Flow 編輯器、儀表板",
+        "內建 AI 回覆助理:自帶 OpenAI/Anthropic 金鑰,支援知識庫(Postgres 全文檢索或 pgvector 語意檢索)與人工交接",
+        "附 MCP 伺服器(mcp-server/)與有範圍限制、可撤銷 API 金鑰的公開 REST API v1,MCP 預設唯讀、寫入需主動開啟",
+        "安全機制具體:AES-256-GCM 權杖加密、RLS、HMAC 驗證 webhook、請求本文大小上限",
+        "測試涵蓋廣:約 160 個 vitest 測試檔涵蓋 API 路由、自動化引擎、Flow、AI、i18n;CI 執行 lint/typecheck/test/build",
+        "支援 Docker 多階段建置(非 root 執行)與四種語系(en/ko/pt/es)"
+      ],
+      "use_cases": [
+        "中小企業或團隊想自架 WhatsApp 客服/銷售收件匣,避免 Kommo、Trengo 等 SaaS 的按席位計費",
+        "代理商或開發者 fork 後客製品牌,為客戶部署 WhatsApp CRM",
+        "透過 MCP 讓 Claude/Cursor 查詢或操作 CRM 資料,研究 AI 代理與 CRM 整合",
+        "學習 Next.js 16 + Supabase 的多租戶、RLS、Meta webhook 處理實作"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 詳盡,另有 docs/ 下 Docker、MCP、公開 API、多 WABA、疑難排解等文件,並備有 CONTRIBUTING、SECURITY、CHANGELOG、Dependabot。程式碼為嚴謹的 TypeScript,webhook 路由有簽章驗證與詳細註解。約 160 個測試檔,CI 涵蓋 lint、型別檢查、測試與建置,另有 migrations 工作流程。最近推送為 2026-12-04,維護活躍;專案較新(版本 0.8.0),成熟度仍待時間驗證。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "package.json 與 mcp-server/package.json 未定義 preinstall/postinstall/prepare 等安裝期腳本;mcp-server 僅有 prepublishOnly(執行 tsc 建置)。",
+          "README 的 Quick start 為標準 git clone、npm install 流程,未發現 curl | bash 之類的安裝方式。",
+          "Dockerfile 為多階段建置,執行階段使用非 root 使用者,並註明伺服器端機密不應寫入映像。",
+          "README 內含 Hostinger 推薦連結(附 referral code),屬推廣內容,使用者閱讀時可留意。",
+          "public/opus/encoderWorker.min.js 為語音錄製用的壓縮檔(opus-recorder 相關),屬第三方前端資源;本次未逐行檢視其內容。",
+          "專案需使用 SUPABASE_SERVICE_ROLE_KEY、Meta 憑證與 AI 金鑰等高權限機密,部署時應妥善保管並限制存取。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "功能完整、測試與文件紮實的 WhatsApp CRM 自架範本,另有 MCP 整合,對需要自架 WhatsApp 客服/銷售系統或研究 AI 代理整合的人值得關注;專案較新,正式上線前宜自行評估成熟度。",
+      "_mode": "full"
+    }
+  },
+  "jesdga95/basalt": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-07": [
+        3411,
+        304,
+        5,
+        "Local inference engine optimized for NVIDIA Blackwell",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-07",
+    "analysis": {
+      "one_liner": "針對 NVIDIA Blackwell (sm_120) 優化的本機 LLM 推論引擎,內建 OpenAI/Anthropic 相容伺服器,並支援 MoE 專家卸載到系統記憶體。",
+      "summary": "Basalt 是以 C++/CUDA 撰寫的本機大型語言模型推論引擎,fork 自 Strata,並改寫部分 Infernix、NInfer 的 kernel。它支援 Qwen3.8、DeepSeek-V4.1、Gemma 4、GLM-5.3 等十款模型,把放不進 VRAM 的 MoE 專家放到系統 RAM,支援多 GPU、投機解碼(drafter)、圖像與影片輸入,並提供 OpenAI 與 Anthropic 相容 API 與網頁 UI。",
+      "category": "ai-ml",
+      "highlights": [
+        "專為 Blackwell(RTX 50 系列 sm_120、DGX Spark GB10 Arm64)優化,支援 NVFP4 等低精度量化",
+        "MoE 專家可放系統 RAM,讓大模型能在有限 VRAM 上執行,並支援多 GPU peer 模式",
+        "內建 MTP、DFlash、DSpark 等投機解碼 drafter,預設開啟",
+        "伺服器相容 OpenAI 與 Anthropic API,並支援圖像、影片與 PDF 文件輸入",
+        "提供 Linux/Windows/Arm64 預建封裝與 Docker 映像,文件涵蓋設定、精度評估與新增模型"
+      ],
+      "use_cases": [
+        "在 RTX 50 系列或 DGX Spark 上本機執行大型 MoE 模型",
+        "自架相容 OpenAI/Anthropic API 的本地推論服務",
+        "研究 Blackwell 上 NVFP4、專家快取與投機解碼的實作",
+        "評測不同模型的量化精度與吞吐量"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件相當完整,README 附需求、快速開始、模型表與大量 docs/ 子文件。測試數量龐大,tests/ 與各模型目錄下有超過 200 個 C++ 測試,Python 工具也有對應測試。CI 在無 GPU 環境只跑 cpu 標籤測試,GPU 路徑無法在 CI 驗證。推送頻繁,另有程式碼分層與平台邊界檢查腳本。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "快速開始需從原始碼編譯,並執行 pip install -r requirements.txt 與從 Hugging Face 下載模型檔,使用者應自行確認相依套件與模型來源",
+          "專案提供預建的 Linux/Windows 執行檔封裝於 GitHub Release,執行前建議自行核對來源",
+          "Dockerfile 在建置階段安裝 apt 套件與 pip 相依,未發現 curl|bash 之類的安裝模式",
+          "在檢視的檔案中未發現混淆程式碼、內嵌長 base64 載荷或可疑的硬編碼 IP"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "若你擁有 Blackwell GPU 並想本機跑最新 MoE 模型,這是工程紮實、文件與測試完整的專案,值得關注;缺少相應硬體則僅供研究參考。",
+      "_mode": "full"
+    }
+  },
+  "RinDig/icm-architect": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-07": [
+        7316,
+        2723,
+        8,
+        "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-07",
+    "analysis": {
+      "one_liner": "一個 Agent Skill:把任何流程、想法或既有資料夾,轉成「資料夾結構即 agent 架構」的 ICM 工作區。",
+      "summary": "icm-architect 是依 Agent Skills 開放格式撰寫的技能包,核心是 SKILL.md、references 與 templates,另附幾支只用標準函式庫的 Python 輔助腳本。它依 ICM(Interpretable Context Methodology)論文的方法,用編號資料夾表達順序、階層表達情境範圍、純 markdown 檔表達狀態,取代多 agent 編排程式碼。支援 Build 與 Restructure 兩種模式,並以「walk test」驗證產出。",
+      "category": "ai-ml",
+      "highlights": [
+        "跨 agent 通用:遵循 Agent Skills 格式,Codex、Gemini CLI、Claude Code、Cursor、Copilot 都能載入",
+        "以 sequence、shelf、catalog 三個基本單元組成 Pipeline、Record library、Knowledge bundle、Context map、System map 五種形式",
+        "十條設計不變量明確,例如入口檔 AGENTS.md 控制在約 60 行內、每步驟需有 check、依需求載入少量情境",
+        "附 links.py、index.py、viz.py、quotes.py 等純標準函式庫腳本,可檢查連結、產生索引、繪製互動圖、核對引文",
+        "Restructure 模式會先盤點、分類檔案角色、提出遷移對照表,經核准後才執行"
+      ],
+      "use_cases": [
+        "為重複性的內容製作或報告流程建立 agent 可讀的 Pipeline 工作區",
+        "把雜亂的 repo、Obsidian vault 或資料夾整理成 AGENTS.md 加 CONTEXT.md 的結構",
+        "用逐字稿與研究資料建立附引文核對的知識包",
+        "為團隊或組織建立 context map,供多個 agent 或人員共用"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 1,
+        "activity": 3,
+        "comment": "README 與 SKILL.md 結構清楚,方法論有論文佐證,範本與參考文件齊全。倉庫內沒有自動化測試,也沒有 CI 設定。腳本不長,以標準函式庫寫成,註解與用法說明完整。最後推送為 2026-10-24,今日才登上 trending,星數成長很快。專案主要由文件構成,Python 只是輔助。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "倉庫沒有 package.json、setup.py、安裝腳本或 Dockerfile,沒有安裝時會自動執行的程式碼",
+          "scripts/ 下的 Python 腳本只用標準函式庫,在抽樣與關鍵字搜尋中未見 subprocess、eval、exec 或網路請求呼叫",
+          "scripts/viz.py 產生的 HTML 會從 cdn.jsdelivr.net 載入 cytoscape@3.28.1 與 marked@12.0.0,開啟該 HTML 時瀏覽器會連線外部 CDN",
+          "這是會被 agent 讀取並依其指示行動的技能包,使用者安裝前宜自行檢視 SKILL.md 與 references 的內容"
+        ]
+      },
+      "star_rating": 3,
+      "verdict": "想用資料夾加 markdown 組織 agent 工作流程的人值得一看,不過它主要是方法論文件,沒有測試。",
+      "_mode": "full"
     }
   }
 }

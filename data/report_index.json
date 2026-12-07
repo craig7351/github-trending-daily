@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-07",
+    "analyzed": 6,
+    "cached": 6,
+    "deferred": 0,
+    "top_name": "ChromeDevTools/chrome-devtools-mcp",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-06",
     "analyzed": 10,
     "cached": 1,
