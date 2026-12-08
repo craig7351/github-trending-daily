@@ -4239,8 +4239,8 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 3,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 4,
     "stars_history": {
       "2026-07-30": [
         47885,
@@ -4315,10 +4315,17 @@
         7,
         "Chrome DevTools for coding agents",
         "TypeScript"
+      ],
+      "2026-12-08": [
+        61766,
+        432,
+        13,
+        "Chrome DevTools for coding agents",
+        "TypeScript"
       ]
     },
-    "total_days_on_trending": 11,
-    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 12,
+    "consecutive_days_on_trending": 4,
     "last_analyzed": "2026-12-07",
     "analysis": {
       "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式代理能控制並檢視真實的 Chrome 瀏覽器,具備完整 DevTools 能力。",
@@ -10304,10 +10311,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10348,6 +10355,13 @@
         81669,
         476,
         9,
+        "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "Python"
+      ],
+      "2026-12-08": [
+        82123,
+        483,
+        8,
         "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "Python"
       ]
@@ -12161,10 +12175,10 @@
   },
   "jundot/omlx": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-08-18": [
         18990,
@@ -12198,6 +12212,13 @@
         24759,
         306,
         4,
+        "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "Python"
+      ],
+      "2026-12-08": [
+        25017,
+        305,
+        9,
         "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "Python"
       ]
@@ -15133,10 +15154,10 @@
   },
   "tt-a1i/archify": {
     "first_seen": "2026-08-27",
-    "last_seen": "2026-09-01",
-    "days_on_trending": 6,
-    "consecutive_days_on_trending": 6,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-08-27": [
         17946,
@@ -15179,38 +15200,50 @@
         2,
         "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.",
         "JavaScript"
+      ],
+      "2026-12-08": [
+        105448,
+        712,
+        15,
+        "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-08-27",
+    "last_analyzed": "2026-12-08",
     "analysis": {
+      "one_liner": "一個 Agent Skill,讓 Claude Code、Codex、Cursor 等 AI 代理把想法、計畫或程式碼轉成可互動的 HTML 圖表與單頁解答。",
+      "summary": "Archify 是以 JavaScript 撰寫的開源 Agent Skill(Apache-2.0),支援 10 種圖表類型、四種風格的單頁 Explainer、架構診斷、Story 1080p 影片與 PR/MR 導覽。使用者只要用自然語言描述需求,或讓代理讀取 repo,即可產出單一 HTML 檔,方便探索、客製與分享。",
       "category": "devtool",
-      "one_liner": "讓 AI coding agent(Claude Code、Cursor、Codex 等)把系統描述或程式碼庫轉換成可互動、可驗證的架構圖 HTML 檔案。",
-      "summary": "Archify 是一個 Agent Skill,讓 LLM agent 根據使用者的文字描述或既有程式碼,產生 architecture、workflow、sequence、data-flow、lifecycle 五種類型的圖表,輸出為自帶互動性(縮放、搜尋、路徑追蹤、簡報模式)的單一 HTML 檔案,並可匯出 PNG/SVG/WebM。核心賣點是以型別化 JSON IR 搭配一整套原子化驗證器(schema、layout、路由碰撞、標籤遮蔽等檢查),確保產出的圖表不會有重疊、越界或失真的視覺瑕疵,取代人工手繪或 Mermaid 這類「畫完就算」的方案。",
       "highlights": [
-        "型別化 JSON IR + 多達 9 項 showcase 級驗證檢查(schema、佈局、路由、標籤遮蔽等),生成前必須全部通過才會落地",
-        "支援 Architecture Delta(Before/Delta/After 比對)與 Evidence-backed 節點,可連結回實際 commit 的原始碼行號",
-        "零執行期依賴,產出為單一自包含 HTML,無需額外前端框架或雲端服務",
-        "CLI 提供 doctor/validate/preview/deliver 完整流程,preview 伺服器僅綁定 127.0.0.1,不對外開放",
-        "同時支援 Claude Code、Cursor、Codex CLI、opencode、Raven 等多種 agent 平台的 skill 安裝方式"
+        "10 種互動圖表類型,可從描述或實際程式碼產生有原始碼依據的架構圖",
+        "Explainer 單頁解答:結論先行、引用來源、可匯出長圖或 PDF",
+        "具備架構診斷、PR/MR 導覽及可匯出 1080p 的 Story 影片",
+        "跨代理相容:Claude Code、Codex、Cursor、OpenCode、Copilot,可用 llms.txt 讓代理自行安裝",
+        "社群活躍,多語 README,並提供線上 Gallery 與情境指南"
       ],
       "use_cases": [
-        "讓 coding agent 在分析完 repo 後自動產出可分享的系統架構圖,取代手畫或截圖 Mermaid",
-        "PR/設計審查時用 Architecture Delta 產生精確的變更前後對照圖",
-        "技術簡報或文件中需要一致視覺風格、支援深/淺色主題與匯出高解析度分享卡片的圖表"
+        "快速為既有 repo 產生架構圖與架構診斷報告",
+        "把 PR 變成可互動的導覽或影片,輔助 code review",
+        "將技術問題(如延遲排查)整理成可分享的單頁解答",
+        "為新人或團隊製作系統設計說明與學習地圖"
       ],
       "quality": {
         "docs": 5,
-        "tests": 5,
+        "tests": 2,
         "activity": 5,
-        "comment": "文件極為詳盡(README、SKILL.md、多份 references 規格),測試涵蓋面廣(80+ 個測試檔,含 golden file、i18n、視覺 containment、WebM 解碼等),CI 涵蓋多 Node 版本、跨平台 smoke test 及 release 一致性檢查,原始碼模組化清晰、註解精簡且多解釋『為何』而非『做什麼』,整體工程成熟度在 GitHub trending 專案中屬上乘。"
+        "comment": "README 完整,含安裝、範例、線上 demo 與多語版本,版本號與 CHANGELOG 俱全。僅憑 README 評估,無法確認測試狀況。最近推送為 2026-12-07,趨勢動能強勁。"
       },
       "security": {
-        "risk_level": "none",
-        "findings": []
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式是請 AI 代理讀取遠端 llms.txt 並自行安裝,等於執行遠端指示,安裝前建議先檢視該檔內容",
+          "README 含贊助商與推薦連結,屬於商業推廣內容",
+          "僅根據 README 評估,未進行原始碼層級審查"
+        ]
       },
       "star_rating": 4,
-      "verdict": "工程品質與文件完整度都相當紮實,適合重度使用 coding agent 且需要產出高品質架構圖文件的團隊評估導入。",
-      "_mode": "full"
+      "verdict": "若常用 AI 程式代理並需要快速產出架構圖或 PR 導覽,這個專案值得試用;安裝前先檢視 llms.txt 內容。",
+      "_mode": "light"
     }
   },
   "ConardLi/garden-skills": {
@@ -18383,10 +18416,10 @@
   },
   "magnitudedev/magnitude": {
     "first_seen": "2026-09-04",
-    "last_seen": "2026-09-07",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-09-04": [
         1950,
@@ -18415,42 +18448,49 @@
         11,
         "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
         "TypeScript"
+      ],
+      "2026-12-08": [
+        11780,
+        1026,
+        7,
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "Rust"
       ]
     },
-    "last_analyzed": "2026-09-04",
+    "last_analyzed": "2026-12-08",
     "analysis": {
-      "one_liner": "一鍵幫你的 AI coding agent 接上本機最佳化模型的推論伺服器,免 API key、離線可用。",
-      "summary": "Magnitude 是開源推論伺服器,會偵測使用者硬體規格,推薦合適的本地模型,自動下載、調校(speculative decoding、併發設定等)並串接到使用者已在用的 agent 工具(如 Claude Code、Codex、Cline、OpenCode 等)。目標是讓開發者免費、私密、離線跑 agent 工作流,不用自己摸索 Ollama 該裝什麼模型、量化方式。",
+      "one_liner": "開源推論引擎,把大型 MoE 模型分層放在 GPU、RAM 與 SSD,讓一般 Mac/PC 也能跑大模型。",
+      "summary": "Magnitude 是以 Rust 為主的本地推論引擎。它把稀疏 MoE 模型的專家分到 VRAM、RAM 與 NVMe SSD 三層,並預測、預取下一步要用的專家。它會針對使用者的晶片自動調校 kernel,支援 Apple Silicon、NVIDIA、AMD、Intel 與純 CPU。它提供桌面 App、CLI 與 Docker,也提供 OpenAI 相容 API,一鍵串接 Codex、OpenCode、Claude Code 等代理工具。",
       "category": "ai-ml",
       "highlights": [
-        "TypeScript CLI/TUI + Rust(Cargo)推論引擎並存的大型 monorepo,架構分層清楚(cli/inference/packages/*)",
-        "核心 agent 邏輯採用 Effect-TS 做事件溯源(event-core、projections、workers)架構,型別安全且模組化程度高",
-        "硬體感知的模型推薦與調校流程(icn-catalog、benchmark、parity 測試皆有獨立套件與 CI job)",
-        "官方發行流程嚴謹:changesets 版本控管、release-build/release-checks 多層 GitHub Actions,npm 發佈後有 public-smoke 驗證與 integrity 檢查",
-        "單元測試覆蓋面很廣,數百支 *.test.ts 分布在 cli、web、desktop、inference 各子專案"
+        "分層串流:VRAM、RAM、SSD 三層放置 MoE 專家,並預取下一步所需的專家,可跑超過記憶體容量的模型",
+        "下載模型時依實際硬體自動調校 kernel,並為每個模型配對推測解碼 drafter",
+        "跨平台支援 Apple/NVIDIA/AMD/Intel/CPU,可用桌面 App、CLI 或 Docker,並提供 OpenAI 相容 API",
+        "一鍵串接 Pi、OpenCode、Hermes、Codex、Claude Code、Cline 等代理",
+        "Apache-2.0 授權;CI/CD 完整,含 release、docker、整合與更新驗證流程"
       ],
       "use_cases": [
-        "想在本機免費、離線跑 AI coding agent(Claude Code、Cline、OpenCode 等)又不想手動挑模型/量化參數的開發者",
-        "需要在無網路或高隱私要求環境下處理程式碼、文件的团队",
-        "對 Effect-TS 事件驅動架構或 Rust 推論引擎設計有興趣的工程師,可參考其專案結構"
+        "在單張消費級 GPU 或 Mac mini 上本地執行大型 MoE 開放模型",
+        "為本機 coding agent 提供免 token 費用、資料不外流的推論後端",
+        "在伺服器或 Docker 內部署私有的 OpenAI 相容推論服務",
+        "研究記憶體分層與專家預取等推論最佳化技術"
       ],
       "quality": {
-        "docs": 4,
+        "docs": 3,
         "tests": 4,
         "activity": 5,
-        "comment": "README 對一般使用者友善且附 FAQ,但深入的架構文件較少,需靠程式碼與 AGENTS.md 自行理解;測試檔案數量龐大且分散在各子套件,顯示團隊重視回歸測試;發布與 CI pipeline(release.yml、release-build.yml 等)設計嚴謹,近期(2026-09-03)仍持續有提交與版本發佈,活躍度高。"
+        "comment": "README 簡潔清楚,另有 hardware 說明文件與 CONTRIBUTING、AGENTS.md。倉庫龐大,約 6400 個檔案。Rust 推論引擎各模組有大量單元測試與整合測試(grep 到 800 多個測試標記),並有 17 個 GitHub Actions 工作流程涵蓋發佈、Docker 與更新驗收。最後推送時間為今日,活躍度很高。基準測試主要以圖片呈現,未親自驗證。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "未在任何 package.json 中發現 preinstall/postinstall/prepare 之類會在安裝時自動執行的可疑腳本(僅根目錄 package.json 有標準的 prepare 腳本,內容為產生版本號與套用 language-service patch,屬正常開發流程)",
-          "專案透過 git submodule 引用 inference/native/llama-cpp-rs,來源為 magnitudedev 自己維護的 fork(非第三方不明網域)",
-          "README 建議使用者複製一段指令請 agent 執行 `npm i -g @magnitudedev/cli` 後再跑 `magnitude docs onboarding`,屬於一般 npm 全域安裝流程,未發現 curl|bash 或不明網址下載執行的模式",
-          "本次抽樣未發現混淆或壓縮過的原始碼、長 base64/hex 字串、硬編碼 IP 或已提交的執行檔案"
+          "README 提供 `curl -fsSL https://magnitude.dev/install.sh | sh` 與 `irm https://magnitude.dev/install.ps1 | iex` 作為僅安裝 CLI 的方式,會從外部網址下載並執行腳本。這是常見的安裝方式,使用前建議先檢視腳本內容。",
+          "packages/release/resources/install.sh 是範本,origin、Apple team 與 publisher key 由發佈流程在產生時填入。腳本在 umask 077 的暫存目錄中運作,並檢查 HTTPS 來源、版本格式與頻道,升級時可能需要 sudo 並重啟 systemd 服務。",
+          "README 的桌面安裝程式連結指向 magnitude.dev/api/installer,為第三方網域的下載端點。本次未執行安裝腳本,也未逐一檢查所有相依套件與 npm 生命週期腳本。"
         ]
       },
       "star_rating": 4,
-      "verdict": "工程品質與發布流程都相當扎實,若你想在本機免費跑 agent 又懶得自己挑模型,值得一試;但目前僅支援 macOS/Linux(Windows 需透過 WSL),且是新上榜專案,建議先觀察社群回饋再導入正式工作流。",
+      "verdict": "在一般硬體上跑大型 MoE 模型的實用推論引擎,技術方向紮實、工程化程度高,值得本地 LLM 與推論最佳化的工程師關注;安裝時請先檢視 curl|sh 腳本。",
       "_mode": "full"
     }
   },
@@ -36461,10 +36501,10 @@
   },
   "bitcoin/bitcoin": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-05": [
         91030,
@@ -36484,6 +36524,13 @@
         91695,
         276,
         2,
+        "Bitcoin Core integration/staging tree",
+        "C++"
+      ],
+      "2026-12-08": [
+        92065,
+        573,
+        3,
         "Bitcoin Core integration/staging tree",
         "C++"
       ]
@@ -36527,10 +36574,10 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -36550,6 +36597,13 @@
         19312,
         1056,
         10,
+        "The Open Standard for Generative UI",
+        "TypeScript"
+      ],
+      "2026-12-08": [
+        20600,
+        1306,
+        4,
         "The Open Standard for Generative UI",
         "TypeScript"
       ]
@@ -36686,10 +36740,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -36702,6 +36756,13 @@
         7824,
         73,
         12,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-08": [
+        8532,
+        684,
+        16,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -36746,10 +36807,10 @@
   },
   "Infisical/infisical": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-05": [
         31358,
@@ -36769,6 +36830,13 @@
         32589,
         702,
         6,
+        "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "TypeScript"
+      ],
+      "2026-12-08": [
+        33078,
+        582,
+        5,
         "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "TypeScript"
       ]
@@ -36812,10 +36880,10 @@
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-06": [
         51999,
@@ -36828,6 +36896,13 @@
         53867,
         1170,
         1,
+        "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "C++"
+      ],
+      "2026-12-08": [
+        56222,
+        2852,
+        2,
         "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
         "C++"
       ]
@@ -36990,15 +37065,22 @@
   },
   "jesdga95/basalt": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-07": [
         3411,
         304,
         5,
+        "Local inference engine optimized for NVIDIA Blackwell",
+        "C++"
+      ],
+      "2026-12-08": [
+        4027,
+        523,
+        6,
         "Local inference engine optimized for NVIDIA Blackwell",
         "C++"
       ]
@@ -37043,15 +37125,22 @@
   },
   "RinDig/icm-architect": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-08",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-07": [
         7316,
         2723,
         8,
+        "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "Python"
+      ],
+      "2026-12-08": [
+        8825,
+        1293,
+        1,
         "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "Python"
       ]
@@ -37092,6 +37181,208 @@
       "star_rating": 3,
       "verdict": "想用資料夾加 markdown 組織 agent 工作流程的人值得一看,不過它主要是方法論文件,沒有測試。",
       "_mode": "full"
+    }
+  },
+  "lukasz-madon/awesome-remote-job": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-08": [
+        54274,
+        1780,
+        10,
+        "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+        ""
+      ]
+    },
+    "last_analyzed": "2026-12-08",
+    "analysis": {
+      "one_liner": "精選遠端工作資源的 awesome 清單,涵蓋文章、書籍、職缺平台、社群與工具,並提供多語系版本。",
+      "summary": "awesome-remote-job 是一份由社群維護的遠端工作資源彙整,內容包含文章、影片、書籍、遠端職缺網站、職缺聚合器、住宿、面試、活動、電子報、Podcast、遠端原生公司、社群、研討會與工具等分類。它協助想找遠端工作或建立遠端團隊的人快速找到可靠的參考資料。專案提供英、西、法、簡中、日文版本。",
+      "category": "learning-resource",
+      "highlights": [
+        "分類完整:從職缺平台、面試、社群到 HR 與專案管理工具皆有收錄",
+        "提供 5 種語言版本(英/西/法/簡中/日)",
+        "收錄 GitLab、37signals、Zapier 等遠端先驅公司的經典文章與書籍",
+        "遵循 awesome 清單規範並接入 Track Awesome List,方便追蹤更新",
+        "累計逾 5 萬顆星,今日上榜單日新增約 1,780 顆星"
+      ],
+      "use_cases": [
+        "想轉職遠端工作的工程師尋找職缺平台與面試資源",
+        "團隊主管學習分散式團隊管理與溝通實務",
+        "建立遠端公司時挑選協作與 HR 工具",
+        "研究遠端工作趨勢與文化的參考閱讀"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 1,
+        "activity": 3,
+        "comment": "資源彙整類,測試不適用。README 結構清楚、有目錄與貢獻指引,但部分早期文章年代較久,連結可能失效;目錄中夾雜一則工具廣告條目,格式略不一致。最後推送為 2026-09,更新頻率中等,但今日趨勢熱度高。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 3,
+      "verdict": "經典且穩定的遠端工作資源清單,想找遠端職缺或學習遠端文化時值得收藏,但非 AI 技術重點,內容部分偏舊。",
+      "_mode": "light"
+    }
+  },
+  "flectar/mail": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-08": [
+        3006,
+        270,
+        11,
+        "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "Rust"
+      ]
+    },
+    "last_analyzed": "2026-12-08",
+    "analysis": {
+      "one_liner": "以 Rust 與 Slint 打造的原生輕量郵件用戶端,閒置僅約 20 MB 私有記憶體,整合郵件、行事曆與聯絡人。",
+      "summary": "Flectar Mail 是跨平台(Windows、macOS、Linux、Android、iOS)的原生郵件、行事曆與聯絡人應用,不使用 WebView,改以 Rust 的 Blitz 渲染器處理郵件 HTML/CSS。README 提供與 Geary、Thunderbird、Mailspring 等的記憶體比較,主打啟動快、資源省,並支援 IMAP、POP3、SMTP、JMAP、CalDAV、CardDAV。",
+      "category": "app",
+      "highlights": [
+        "閒置私有記憶體約 19.6 MiB,README 的測試中比 Thunderbird 低約 12 倍",
+        "不使用 WebView,以 Rust 原生的 Blitz 渲染郵件,可降低內嵌瀏覽器的攻擊面",
+        "協定支援完整:IMAP、POP3、SMTP、JMAP、CalDAV、CardDAV,另支援 Gmail 與 Microsoft 365",
+        "本地優先、可離線使用,預設封鎖遠端圖片以防追蹤像素",
+        "支援 OpenPGP/MIME,可匯入 Thunderbird、K-9、mbox 等資料,提供 9 種語言 README"
+      ],
+      "use_cases": [
+        "取代 Thunderbird 或 Electron 類郵件用戶端,節省低規格機器的記憶體",
+        "需要在單一應用中整合郵件、行事曆與聯絡人的桌面使用者",
+        "研究 Rust 與 Slint 開發跨平台原生 GUI 的參考範例",
+        "重視隱私、希望郵件不經瀏覽器引擎渲染的使用者"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有效能對比表、測量方法說明、功能文件連結與多語系版本,並坦承渲染器仍屬實驗性。測試部分僅依 README 判斷,未檢視程式碼。最近推送為 2026-12-08,趨勢單日新增 270 星,活躍度高。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 擷取內容中未見 curl | bash 之類的安裝指令,安裝方式為 GitHub Releases 下載;未進行原始碼層級審查",
+          "README 說明 iOS 版需自行側載(sideloaded),使用者應自行評估來源與簽署方式",
+          "作為處理電子郵件帳號憑證的應用,建議僅從官方 Releases 取得,並留意 README 自述的實驗性 Rust 渲染器可能有相容性問題"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "以 Rust 原生打造、資源占用極低的跨平台郵件用戶端,方向明確且活躍,值得關注與試用,但渲染器仍屬實驗性,成熟度需實測。",
+      "_mode": "light"
+    }
+  },
+  "jackwener/OpenCLI": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-08": [
+        32198,
+        124,
+        12,
+        "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "JavaScript"
+      ]
+    },
+    "last_analyzed": "2026-12-08",
+    "analysis": {
+      "one_liner": "把任何網站變成 CLI,並讓 AI agent 透過你已登入的 Chrome 進行瀏覽器自動化的工具。",
+      "summary": "OpenCLI 是以 TypeScript 編寫、發佈為 npm 套件的瀏覽器自動化 CLI,透過 Chrome 擴充功能加上本機 daemon(127.0.0.1:19825)橋接,重用使用者已登入的瀏覽器工作階段。內建大量網站 adapter(Bilibili、知乎、小紅書、Reddit、HackerNews、Twitter/X 等),並提供 `opencli browser` 原語與 agent skills,讓 AI agent 能操作任意網頁,也能撰寫新 adapter。指令預設輸出 JSON,適合 agent 呼叫。",
+      "category": "ai-ml",
+      "highlights": [
+        "重用已登入的 Chrome 工作階段,不需另外處理帳密與登入流程",
+        "內建數十個網站 adapter,輸出確定性 JSON({ok,data} 或 {ok:false,error}),便於 agent 解析",
+        "提供 opencli-browser 與 opencli-adapter-author 等 agent skills,可用於 Claude Code、Cursor",
+        "daemon 具備 Origin 檢查、自訂標頭、1MB 本文限制、WebSocket verifyClient 等防 CSRF 措施",
+        "具備 ci、security、e2e、release(含 npm provenance)等多個 CI workflow,以及 vitest 單元/adapter/e2e 測試"
+      ],
+      "use_cases": [
+        "讓 AI agent 以既有登入狀態操作需要登入的網站(查詢、填表、擷取資料)",
+        "將常用網站(社群、論文、新聞)轉成可腳本化的 CLI,做每日監控與資料蒐集",
+        "作為 agent-browser 類工具的替代方案,成為 Claude Code 等 agent 的瀏覽器操作層",
+        "為新網站開發並測試可重用的 adapter"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "文件完整(中英文 README、docs、CONTRIBUTING、TESTING、PRIVACY、CHANGELOG、cases),原始碼註解清楚、架構分層明確。測試涵蓋 unit、extension、adapter 與 e2e,並有多個 CI workflow 與自訂 lint 檢查。最近仍持續推送,維護活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "package.json 含 postinstall 腳本(scripts/postinstall.js 與 scripts/fetch-adapters.js),僅在全域安裝(npm install -g)時才執行主要動作:寫入 shell 補全檔、清理 ~/.opencli 下過時的 adapter 檔案與舊版殘留檔;fetch-adapters.js 內文說明不進行網路呼叫。CI 環境會跳過。",
+          "preuninstall 腳本會對本機 127.0.0.1:19825 的 daemon 送出 shutdown 請求。",
+          "本工具設計上會透過本機 daemon 與 Chrome 擴充功能操作使用者已登入的瀏覽器,具備存取登入後頁面內容的能力,使用者應留意授權範圍與搭配的 AI agent 權限。",
+          "daemon 僅監聽本機位址,並實作 Origin 檢查、X-OpenCLI 自訂標頭與請求大小限制。",
+          "README 含贊助商廣告區塊,屬一般專案推廣內容;未發現 curl|bash 安裝方式、混淆程式碼或內嵌大型編碼 payload。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "架構成熟、文件與測試完整且維護活躍,對需要讓 AI agent 操作已登入網站的工程師很值得關注;使用時請留意瀏覽器登入狀態被 agent 存取的權限風險。",
+      "_mode": "full"
+    }
+  },
+  "avelino/awesome-go": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-08": [
+        198205,
+        219,
+        14,
+        "A curated list of awesome Go frameworks, libraries and software",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-08",
+    "analysis": {
+      "category": "learning-resource",
+      "one_liner": "社群維護的 Go 語言框架、函式庫與軟體精選清單,涵蓋上百個分類。",
+      "summary": "awesome-go 是最知名的 Go 生態系精選清單,依主題分類收錄框架、函式庫與工具,並附簡短說明。它解決「在龐大的 Go 生態中快速找到合適套件」的問題,也設有貢獻準則與 CI 檢查來維持品質。近期新增許多 AI、MCP、LLM Gateway 與 Agent 相關項目,與 AI 研發工作相關。",
+      "highlights": [
+        "分類細緻:從 Actor Model、資料庫、Web 框架到 WebAssembly、Zero Trust,涵蓋 Go 生態各面向",
+        "「Artificial Intelligence」分類收錄 LLM 閘道、Agent 框架、MCP 伺服器、向量資料庫(如 chromem-go)等新興項目",
+        "附 Resources 章節:電子書、教學、研討會、風格指南,適合學習 Go",
+        "有 CI 測試、貢獻準則與 Slack 社群,由社群持續維護清單品質",
+        "約 19.8 萬顆星,為 GitHub 上最受歡迎的 awesome 清單之一"
+      ],
+      "use_cases": [
+        "選型時快速查找 Go 的 Web 框架、ORM、日誌、測試等函式庫",
+        "尋找以 Go 實作的 LLM 閘道、Agent 執行環境與 MCP 工具",
+        "Go 新手按分類與 Resources 章節自學",
+        "在 Go 專案中探索不熟悉領域的候選套件"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 1,
+        "activity": 5,
+        "comment": "資源彙整類,測試不適用。README 目錄完整、分類清楚,並有貢獻指南;最近一次推送為 2026-12-06,更新活躍,今日仍有 +219 星的熱度。收錄項目品質依賴社群審核,各套件成熟度不一,仍需自行評估。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "Go 開發者必備的書籤級資源清單,尤其新增的 AI/MCP 分類值得 AI 研發工程師瀏覽。",
+      "_mode": "light"
     }
   }
 }
