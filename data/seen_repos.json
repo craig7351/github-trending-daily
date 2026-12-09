@@ -2326,7 +2326,7 @@
   },
   "nodejs/node": {
     "first_seen": "2026-07-27",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-09",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-27": [
@@ -2346,45 +2346,50 @@
         8,
         "Node.js JavaScript runtime ✨🐢🚀✨",
         "JavaScript"
+      ],
+      "2026-12-09": [
+        123745,
+        45,
+        10,
+        "Node.js JavaScript runtime ✨🐢🚀✨",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-10-24",
+    "last_analyzed": "2026-12-09",
     "analysis": {
-      "one_liner": "Node.js 官方原始碼庫,開源跨平台的 JavaScript 執行環境,由 OpenJS 基金會支持。",
-      "summary": "nodejs/node 是 Node.js 的主要儲存庫,提供以 V8 為基礎的跨平台 JavaScript 執行環境。README 說明發行類型(Alpha、Current、LTS、Nightly)、下載與二進位驗證方式、建置、安全通報及治理架構。專案採開放治理模式,由 TSC 負責技術方向。",
+      "one_liner": "Node.js 官方儲存庫:跨平台開源 JavaScript 執行環境,以 V8 為基礎,是後端與工具鏈的核心基礎設施。",
+      "summary": "nodejs/node 是 Node.js 執行環境的主儲存庫,由 OpenJS Foundation 支援並採開放治理模式。README 主要涵蓋發行類型(Alpha、Current、LTS、Nightly)、下載與二進位驗證方式、建置、安全通報與 TSC/協作者名單,實際使用說明則導向官方網站。",
       "category": "framework",
       "highlights": [
-        "README 說明新的發行時程:每年 10 月從 main 分出新版本線並發布 Alpha,隔年 4 月升為 Current,再於 10 月轉為 LTS",
-        "LTS 提供 30 個月支援,從首次 Current 發行起共 36 個月",
-        "提供 SHASUMS256.txt.asc 與 PGP 簽章,可用 release-keys 驗證下載的二進位檔",
-        "開放治理模式,由 OpenJS 基金會支持,並有明確的 TSC、Collaborators、Triagers 架構",
-        "支援 Linux、macOS、Windows,每日產出 Nightly 建置"
+        "明確的發行節奏:每年 10 月自 main 分支出新版本線並先發 Alpha,隔年 4 月升為 Current,再於 10 月轉為 LTS,共 36 個月支援期",
+        "提供 SHASUMS256.txt.asc 與 PGP 簽章驗證流程,並有獨立的 release-keys 儲存庫提供受信任金鑰環",
+        "開放治理(TSC、協作者、Triager)與行為準則,貢獻流程透明",
+        "提供 Nightly 每日建置與依版本區分的 API 文件,便於測試前瞻功能",
+        "Alpha 版本以 CITGM 測試,適合函式庫作者與 CI 管線提前驗證相容性"
       ],
       "use_cases": [
-        "作為後端服務、CLI 工具與 AI 應用(如 LLM API 整合)的 JavaScript 執行環境",
-        "追蹤新發行版本線與 LTS 時程,規劃升級",
-        "了解 Node.js 內部實作並參與核心貢獻",
-        "在 CI 中用 Alpha 或 Current 版測試函式庫的相容性"
+        "作為後端服務、API 與微服務的執行環境,以及 AI 應用的 JavaScript/TypeScript 工具鏈基礎",
+        "在 CI 中以 Alpha/Current 版本提前驗證函式庫相容性",
+        "研究 V8 嵌入、事件迴圈與原生模組實作,或參與開源貢獻",
+        "正式環境依 LTS 版本規劃升級與長期維護"
       ],
       "quality": {
-        "docs": 5,
+        "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,涵蓋發行、驗證、建置、安全與治理並附目錄。測試僅依 README 評估,未檢視程式碼。最近一次推送是 2026-10-24,維護非常活躍,今日也在 trending 上。"
+        "comment": "README 結構完整,涵蓋發行、驗證、建置與治理,但使用教學導向外部網站;測試僅能從 README 推斷,未檢視程式碼。最近推送為 2026-12-09,專案長期高度活躍。"
       },
       "security": {
         "risk_level": "none",
         "findings": [
-          "README 的安裝說明是從官方網站下載二進位檔,並用 PGP 簽章與 SHA256 校驗檔驗證,沒有 curl | bash 式的安裝指令。",
-          "README 中的 curl 指令僅用於下載金鑰環與校驗檔。",
-          "本次僅檢視 README,未進行原始碼層級的審查。"
+          "README 僅說明從官方網站下載並以 PGP/SHA256 驗證二進位檔,未出現 curl | bash 等安裝模式;本評估僅依 README,未進行原始碼層級審查。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "Node.js 是基礎設施級專案,對 JS/AI 工程師而言是必備工具。它是長期值得追蹤的核心專案,但今日上榜只是熱度現象,不代表有新功能。",
+      "star_rating": 5,
+      "verdict": "全球 JavaScript 後端的基石,雖屬成熟專案、無新功能話題,但 Alpha/LTS 發行模式變更值得工程師留意與追蹤。",
       "_mode": "light"
     },
-    "total_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "consecutive_days_on_trending": 1
   },
   "pbakaus/impeccable": {
@@ -4239,8 +4244,8 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 4,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 5,
     "stars_history": {
       "2026-07-30": [
         47885,
@@ -4322,10 +4327,17 @@
         13,
         "Chrome DevTools for coding agents",
         "TypeScript"
+      ],
+      "2026-12-09": [
+        62246,
+        398,
+        1,
+        "Chrome DevTools for coding agents",
+        "TypeScript"
       ]
     },
-    "total_days_on_trending": 12,
-    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 13,
+    "consecutive_days_on_trending": 5,
     "last_analyzed": "2026-12-07",
     "analysis": {
       "one_liner": "Google 官方出品的 MCP 伺服器與 CLI,讓 AI 程式代理能控制並檢視真實的 Chrome 瀏覽器,具備完整 DevTools 能力。",
@@ -10311,10 +10323,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 7,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 8,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10362,6 +10374,13 @@
         82123,
         483,
         8,
+        "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "Python"
+      ],
+      "2026-12-09": [
+        82544,
+        465,
+        13,
         "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "Python"
       ]
@@ -13310,10 +13329,10 @@
   },
   "ruvnet/ruflo": {
     "first_seen": "2026-08-22",
-    "last_seen": "2026-10-21",
-    "days_on_trending": 6,
-    "consecutive_days_on_trending": 6,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-08-22": [
         68646,
@@ -13391,43 +13410,50 @@
         6,
         "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
         "TypeScript"
+      ],
+      "2026-12-09": [
+        83407,
+        129,
+        4,
+        "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-10-16",
+    "last_analyzed": "2026-12-09",
     "analysis": {
-      "one_liner": "為 Claude Code 與 Codex 打造的 agent 元框架(meta-harness),提供多代理群集、自學記憶、聯邦通訊與 MCP 工具。",
-      "summary": "Ruflo(前身 Claude Flow)是包在 Claude Code / Codex 外層的執行層,提供 100+ 專業 agent、swarm 協調、向量記憶、跨機器聯邦通訊與安全護欄。可透過 Claude Code 外掛市集安裝,或用 npx 初始化並以 MCP server 連接其他客戶端,另附視覺化 console 與終端 TUI。",
+      "one_liner": "Ruflo(前身 Claude Flow)是為 Claude Code 與 Codex 打造的 agent 元框架,提供多代理群集協作、記憶、MCP 伺服器與 Mission Control 監控主控台。",
+      "summary": "Ruflo 以 `npx ruflo init` 一行指令為專案加入 agent、hooks、記憶與 MCP server,讓 Claude Code、Codex 及其他 MCP 客戶端能進行 swarm 式多代理協作。另提供 Claude Code 外掛、終端 TUI 與 Mission Control 主控台,可監控工作流、token 用量與成本並重播執行紀錄。",
       "category": "ai-ml",
       "highlights": [
-        "以 Claude Code 外掛(core/console/mods)或 npx ruflo init 兩種路徑安裝,亦可作為 MCP server 供 Codex 等客戶端使用",
-        "Console 儀表板可追蹤工作流、agent、token 與成本,並支援 Claude 控制權限分級(read/write/manage/full)與 ask/auto 核准",
-        "自學記憶與向量檢索(RuVector),README 稱本地檢索與對比更新可不需 LLM",
-        "支援 swarm 多代理協作與跨機器聯邦通訊",
-        "附 14 章 RuFlo Explained 指南、使用者手冊與 ADR 文件,文件相當完整"
+        "一行 `npx ruflo@latest init` 即可導入 98 個 agent、60+ 指令、30 個 skills、MCP server 與 hooks",
+        "支援 Claude Code 外掛、Codex、Grok Build、Google Antigravity 等多種宿主",
+        "Mission Control 主控台可監控 agent、模型、token 與成本,並能搜尋日誌、重播與比較執行結果",
+        "主控台設有 read/write/manage/full 權限層級與 ask/auto 核准模式,網路、花費與破壞性操作仍需確認",
+        "具備自適應記憶、向量搜尋(HNSW/RVF)與 federation 等能力"
       ],
       "use_cases": [
-        "在 Claude Code 中協調多個 agent 處理大型開發任務",
-        "為 Codex 或其他 MCP 客戶端加入持久記憶與工具",
-        "監看 agent 執行成本、日誌並回放除錯",
-        "研究 agent harness 與 swarm 架構設計"
+        "在 Claude Code 中以 swarm 方式協作完成程式碼審查、補測試等任務",
+        "為 Codex 或其他 MCP 客戶端快速接上多代理與記憶能力",
+        "觀察與稽核多代理工作流的成本、日誌與結果",
+        "研究 agent 編排、群集智慧與向量記憶的實作"
       ],
       "quality": {
         "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 內容豐富,有動畫、指南與 ADR,但行銷色彩偏重、功能宣稱繁多(如 314 個 MCP 工具),需實測驗證。最近才推送,維護活躍。測試僅依 README 評估,未檢視程式碼。"
+        "comment": "README 結構清楚,有快速上手、多種安裝路徑比較與驗證結果的引導,但含大量行銷素材與商業產品(ruPro、ruOS)導流,內容偏雜。僅依 README 判斷,未檢視程式碼與測試。推送日期為 2026-12-08,更新活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 說明 mods 以帳號權限執行、未沙箱化,建議安裝前先檢視程式碼",
-          "安裝使用 npx ruflo@latest(取最新版本),建議考慮鎖定版本",
-          "Claude 控制 console 預設為 read + ask;提升權限等級需使用者自行決定",
-          "僅依 README 評估,未進行原始碼層級審查"
+          "README 提供 `curl ... | bash` 一鍵安裝(來自 jsDelivr CDN),並說明僅限 POSIX shell,建議先檢視腳本再執行",
+          "`npx ruflo@latest init` 會在專案中寫入 `.claude/`、hooks、`CLAUDE.md` 等檔案並註冊 MCP server,使用前應審視變更",
+          "README 提醒 mods 以使用者帳號權限執行,安裝前應檢視其程式碼",
+          "本次僅依 README 評估,未進行原始碼層級審查"
         ]
       },
       "star_rating": 4,
-      "verdict": "生態完整、活躍度高的 Claude Code/Codex agent harness,值得關注並試用;宣稱較多,導入前宜小範圍實測並鎖定版本。",
+      "verdict": "生態完整且更新活躍,適合 Claude Code / Codex 重度使用者評估多代理編排;導入前建議先在隔離專案試用並審視其寫入的檔案與 hooks。",
       "_mode": "light"
     }
   },
@@ -14502,10 +14528,10 @@
   },
   "rohitg00/ai-engineering-from-scratch": {
     "first_seen": "2026-08-25",
-    "last_seen": "2026-09-30",
+    "last_seen": "2026-12-09",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 11,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-08-25": [
         48282,
@@ -14583,38 +14609,49 @@
         10,
         "Learn it. Build it. Ship it for others.",
         "Python"
+      ],
+      "2026-12-09": [
+        82391,
+        219,
+        7,
+        "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-09-25",
+    "last_analyzed": "2026-12-09",
     "analysis": {
-      "one_liner": "一套從數學基礎打底、手刻到 LLM 與多智能體系統的超大型 AI 工程教學課程,共 20 個階段、523 堂課。",
-      "summary": "此專案是一套結構完整的自學課程,涵蓋線性代數、機器學習、深度學習、電腦視覺、NLP、Transformer、生成式 AI、LLM 從零打造、多模態、工具協定(MCP)、智能體工程、多智能體/群體系統到生產維運與倫理安全,共 20 個階段、523 堂課,提供 Python、TypeScript、Rust、Julia 四種語言實作。每堂課採「先手刻演算法、再用正式框架」的固定架構,並產出可直接使用的 prompt、skill、agent 或 MCP server 作為成果物。",
+      "one_liner": "涵蓋 20 個階段、542 堂課的 AI 工程「從零打造」完整開源課程,從數學基礎、Transformer 一路到 Agent 與 MCP。",
+      "summary": "這是一套免費、MIT 授權的 AI 工程課程,每堂課先以純 Python 或標準函式庫手寫最小版本(優化器、RAG、ReAct Agent 迴圈等),再對照生產環境工具的做法,最後產出可保留使用的成品(skill、prompt 等)。內容涵蓋 Python、TypeScript、Rust、Julia、Go,並提供網站、互動實驗室、專案挑戰、面試準備,以及 30 多種語言的翻譯(含繁體中文)。",
       "category": "learning-resource",
       "highlights": [
-        "規模驚人:523 堂課涵蓋從線性代數到多智能體群體系統的完整 AI 工程學習路徑,並附六冊電子書(EPUB/PDF)由 CI 自動建置",
-        "「Build It / Use It」教學骨架清晰:每課先用純 Python 手刻演算法(如 Agent Loop、Backprop、Attention),再對照 PyTorch/sklearn 等正式框架實作,教學設計扎實",
-        "CI 流程相當完整:包含課程內容一致性稽核、多語系翻譯同步、測驗去偏、SEO 路由測試、技能包裝驗證等十幾項自動化檢查,並有機器人自動同步 README 統計與網站資料",
-        "支援作為 AI 教學助理直接安裝(npx skills add),可整合進 Claude Code、Codex 等具技能系統的 Coding Agent 中互動式教學",
-        "抽樣程式碼品質良好:型別註記完整、使用 dataclass、錯誤處理清楚,且多數課程(尤其 Phase 13/14/19)附有對應單元測試"
+        "542 堂課、20 個階段,從數學基礎、深度學習到 Agent 工程與 capstone 專案,結構完整",
+        "「先手寫再對照生產工具」的教學設計,例如 optimizers.py 以純 Python 實作 GD、Momentum、Adam",
+        "可用 `npx skills add` 把 coding agent 變成家教,並附 .claude/skills 下多個學習用 skill",
+        "提供互動網站、Pyodide 瀏覽器內執行、專案 starter/solution 與分階段測試",
+        "多語系支援(含繁體中文),並有 15 個以上 GitHub Actions 工作流自動產生速查表、面試題與翻譯"
       ],
       "use_cases": [
-        "想系統性地從數學與經典 ML 打底,一路學到 LLM、Agent、MCP 協定與多智能體架構的自學者或團隊教育訓練",
-        "希望搭配 Claude Code / Codex 等 Coding Agent,以互動式技能(skill)模式邊做邊學的工程師",
-        "準備 Claude 官方認證考試(Associate/Developer/Architect Foundations 等)的考生,可用內建的認證學習路徑",
-        "需要快速查找特定主題(如 attention、agent loop、RAG、量化)可運行範例程式碼作為參考實作的開發者"
+        "想系統性補齊 LLM、Agent、MCP 底層原理的 AI 工程師自學",
+        "團隊內部 AI 教育訓練或讀書會教材",
+        "準備 AI 工程面試,搭配 interview-prep skill 練習",
+        "參考 capstone 專案(coding agent、RAG、MCP server)作為實作起點"
       ],
       "quality": {
         "docs": 5,
-        "tests": 4,
+        "tests": 3,
         "activity": 5,
-        "comment": "文件極為完整,README 提供 12 種語言版本,每堂課皆有 docs/en.md 教學文本、code 範例與 outputs 產出物。測試涵蓋率高但非百分之百,Phase 13(MCP)、Phase 14 後段與 Phase 19(Capstone)幾乎每課都有 tests/,CI 亦會針對 stdlib 課程實際執行測試;抽樣的 agent_loop.py 程式碼風格乾淨、型別完整。專案活躍度極高,最後推送為今日,CI 內含十餘項自動化稽核與機器人自我修復流程(README 統計同步、網站資料重建)。"
+        "comment": "文件極為完整,README、課程文件、quiz、多語系俱全;抽樣的程式碼風格清楚易讀,適合教學。專案規模龐大,有 15 個以上 GitHub Actions 工作流,部分專案附有測試,但各課程程式碼的測試覆蓋度不一。最近一次推送為 2026-12-08,維護非常活躍。"
       },
       "security": {
         "risk_level": "none",
-        "findings": []
+        "findings": [
+          "根目錄 package.json 僅含 devDependencies(esbuild、pagefind、pyodide、shiki 等),版本皆已固定,未見 preinstall/postinstall 等生命週期腳本。",
+          "phases/14 下的 install.sh 只是將本地 pack 內檔案複製到目前目錄,未發現下載外部內容並執行的行為。",
+          "README 建議的 `npx skills add rohitg00/ai-engineering-from-scratch` 會從 npm 取得並執行第三方工具,使用前可自行確認。"
+        ]
       },
-      "star_rating": 5,
-      "verdict": "內容扎實、結構嚴謹且持續高頻更新的 AI 工程百科全書式教材,值得收藏並實際跟著動手做。",
+      "star_rating": 4,
+      "verdict": "內容完整、維護活躍、教學設計紮實的 AI 工程學習資源,值得收藏並依需求挑選階段學習。",
       "_mode": "full"
     }
   },
@@ -18416,10 +18453,10 @@
   },
   "magnitudedev/magnitude": {
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-09-04": [
         1950,
@@ -18453,6 +18490,13 @@
         11780,
         1026,
         7,
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "Rust"
+      ],
+      "2026-12-09": [
+        13090,
+        1409,
+        11,
         "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "Rust"
       ]
@@ -32821,10 +32865,10 @@
   },
   "prometheus/prometheus": {
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-08",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-11-07": [
         67183,
@@ -32837,6 +32881,13 @@
         67449,
         322,
         7,
+        "The Prometheus monitoring system and time series database.",
+        "Go"
+      ],
+      "2026-12-09": [
+        68404,
+        43,
+        18,
         "The Prometheus monitoring system and time series database.",
         "Go"
       ]
@@ -36574,10 +36625,10 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -36604,6 +36655,13 @@
         20600,
         1306,
         4,
+        "The Open Standard for Generative UI",
+        "TypeScript"
+      ],
+      "2026-12-09": [
+        21550,
+        1187,
+        8,
         "The Open Standard for Generative UI",
         "TypeScript"
       ]
@@ -36647,10 +36705,10 @@
   },
   "andrewyng/openworker": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-05": [
         20414,
@@ -36663,6 +36721,13 @@
         21369,
         427,
         3,
+        "",
+        "Python"
+      ],
+      "2026-12-09": [
+        22184,
+        247,
+        21,
         "",
         "Python"
       ]
@@ -36740,10 +36805,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -36763,6 +36828,13 @@
         8532,
         684,
         16,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-09": [
+        9217,
+        714,
+        12,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -37065,10 +37137,10 @@
   },
   "jesdga95/basalt": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-07": [
         3411,
@@ -37081,6 +37153,13 @@
         4027,
         523,
         6,
+        "Local inference engine optimized for NVIDIA Blackwell",
+        "C++"
+      ],
+      "2026-12-09": [
+        4601,
+        618,
+        17,
         "Local inference engine optimized for NVIDIA Blackwell",
         "C++"
       ]
@@ -37125,10 +37204,10 @@
   },
   "RinDig/icm-architect": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-07": [
         7316,
@@ -37141,6 +37220,13 @@
         8825,
         1293,
         1,
+        "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "Python"
+      ],
+      "2026-12-09": [
+        10037,
+        1709,
+        3,
         "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "Python"
       ]
@@ -37285,16 +37371,23 @@
   },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-09",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-08": [
         32198,
         124,
         12,
         "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "JavaScript"
+      ],
+      "2026-12-09": [
+        32770,
+        575,
+        20,
+        "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
         "JavaScript"
       ]
     },
@@ -37383,6 +37476,372 @@
       "star_rating": 4,
       "verdict": "Go 開發者必備的書籤級資源清單,尤其新增的 AI/MCP 分類值得 AI 研發工程師瀏覽。",
       "_mode": "light"
+    }
+  },
+  "helm/helm": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        30729,
+        23,
+        2,
+        "The Kubernetes Package Manager",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "Kubernetes 的套件管理員,以 Chart 打包、安裝與管理應用程式的 CNCF 專案。",
+      "summary": "Helm 是以 Go 撰寫的 Kubernetes 套件管理工具,將預先設定好的 Kubernetes 資源打包成 Chart,透過範本渲染後與 Kubernetes API 溝通,提供安裝、升級、回滾與版本管理。目前 v4 為穩定版,在 main 分支開發,v3 於 dev-v3 分支維護。",
+      "category": "infra",
+      "highlights": [
+        "類似 apt/yum/homebrew 的 Kubernetes 套件管理概念,Chart 可存於本機或遠端倉庫",
+        "v4 為穩定版,v3 進入維護模式並有明確的支援期限",
+        "CI 完整:build-test、e2e、golangci-lint、govulncheck、CodeQL、OpenSSF Scorecard",
+        "內建 chart lint、依賴管理等功能,各套件皆有單元測試與 testdata,另有 fuzz 測試",
+        "CNCF 專案,具備 ADOPTERS、SECURITY、CONTRIBUTING 等治理文件"
+      ],
+      "use_cases": [
+        "在 Kubernetes 叢集部署並管理第三方軟體(如資料庫、監控堆疊)",
+        "將自家應用打包為 Chart,於多環境重複部署",
+        "在 CI/CD 中以範本與 values 管理 Kubernetes 設定與版本發佈",
+        "以 Helm 部署 AI/ML 服務(推論、向量資料庫)到叢集"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "成熟的 CNCF 專案,README 清楚、治理文件齊全,各套件皆有單元測試與 testdata,並有 fuzz 與 e2e 工作流程;最近仍持續推送,維護活躍。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "Kubernetes 生態系的基礎工具,品質與維護皆屬頂級;若工作涉及 K8s 部署就值得熟悉,但對一般趨勢追蹤而言屬已知的成熟專案。",
+      "_mode": "full"
+    }
+  },
+  "prettier/prettier": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        52673,
+        19,
+        5,
+        "Prettier is an opinionated code formatter.",
+        "JavaScript"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "Prettier 是主流的「有主見」程式碼格式化工具,支援 JS/TS、CSS、HTML、Markdown、YAML、GraphQL 等多種語言。",
+      "summary": "Prettier 透過將程式碼解析成 AST,再以統一規則重新輸出,消除團隊在程式碼風格上的爭論。支援 JavaScript、TypeScript、Flow、JSX、Vue、Angular、CSS/SCSS/Less、JSON、Markdown、YAML、GraphQL、Handlebars 等,可透過 CLI、編輯器整合與 API(含瀏覽器 standalone 版)使用。",
+      "category": "devtool",
+      "highlights": [
+        "支援語言極廣,內建多套解析器(babel、typescript-estree、oxc、meriyah、flow、postcss、angular-html-parser 等)",
+        "以 Doc 中介表示法加 printer 的架構,可由外掛擴充新語言",
+        "提供 standalone 瀏覽器版與 CJS/ESM 雙入口,要求 Node >=22",
+        "CI 工作流程完整:dev/prod 測試、瀏覽器測試、lint、型別檢查、bundle 大小檢查、相依性審查",
+        "大量以 fixture 與 snapshot 為主的格式化測試,並整合多個外部測試套件"
+      ],
+      "use_cases": [
+        "團隊在 CI 或 pre-commit 統一前端與全端專案的程式碼風格",
+        "編輯器儲存時自動格式化",
+        "在網頁工具或線上 playground 以 standalone 版內嵌格式化功能",
+        "為自訂語言撰寫 Prettier 外掛"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "成熟且維護活躍的大型專案:文件與 CONTRIBUTING 完整,changelog_unreleased 依 PR 管理,測試與 CI 覆蓋廣泛(jest、瀏覽器、生產版、lint、spellcheck、knip),最近仍持續推送。本次僅檢視 package.json、目錄結構與 CI 清單,未逐一抽讀核心原始碼。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "前端與全端開發幾乎必備的格式化工具,成熟穩定、維護活躍,值得持續關注其版本更新與新語言支援。",
+      "_mode": "full"
+    }
+  },
+  "fluxcd/flux2": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        8701,
+        13,
+        6,
+        "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "CNCF 畢業的 Kubernetes GitOps 持續交付工具 Flux v2,以 GitOps Toolkit 控制器組成,可從 Git/OCI/Helm/Bucket 同步叢集設定。",
+      "summary": "Flux v2 是以 Kubernetes API 擴充機制打造的 GitOps 工具,透過 Source、Kustomize、Helm、Notification、Image Automation 等控制器,讓叢集狀態自動與 Git 或 OCI 等來源保持一致。本倉庫主要是 flux CLI(Go + cobra),提供 bootstrap、reconcile、build、diff、create 等指令,並附有 GitHub Action 與大量單元/e2e 測試。",
+      "category": "infra",
+      "highlights": [
+        "CNCF 畢業專案,具 OpenSSF Scorecard、CII Best Practices、SLSA 3 等供應鏈安全標章",
+        "以 GitOps Toolkit 組成可組合的控制器與 CRD,支援多租戶與多來源同步",
+        "CLI 涵蓋 bootstrap(GitHub/GitLab/Gitea/Bitbucket Server)、reconcile、diff、tree、debug 等完整指令",
+        "cmd/flux 下有數十個單元測試檔,搭配 envtest 與 kind e2e,另有 Azure、GCP 雲端 e2e 工作流程",
+        "CI 工作流程完整:release、scan、conformance、dependabot、AUR 套件發佈等"
+      ],
+      "use_cases": [
+        "在 Kubernetes 叢集上實作 GitOps 持續交付流程",
+        "以 Helm/Kustomize 管理多環境、多租戶的叢集設定",
+        "用 GitHub Action 在 CI 中安裝 flux CLI 並驗證 manifests",
+        "自動更新容器映像並回寫到 Git(Image Automation)"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 5,
+        "activity": 5,
+        "comment": "程式碼結構清晰、授權標頭與 cobra 指令範例齊全;README 較簡短,但完整文件託管於 fluxcd.io。測試涵蓋面廣、CI 完整,最近推送為 2026-12-07,維護非常活躍。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "成熟且被廣泛採用的 GitOps 標準工具,若有使用 Kubernetes 值得熟悉;今日上榜屬常態性關注而非新興專案。",
+      "_mode": "full"
+    }
+  },
+  "elastic/elasticsearch": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        79095,
+        18,
+        9,
+        "Free and Open Source, Distributed, RESTful Search Engine",
+        "Java"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "Elastic 出品的開源分散式搜尋與分析引擎,兼具向量資料庫能力,是 RAG 與全文檢索的基礎設施。",
+      "summary": "Elasticsearch 是以 Java 撰寫的分散式、RESTful 搜尋與分析引擎,支援近即時全文檢索、日誌與指標分析、APM、安全日誌,以及向量搜尋與生成式 AI(RAG)整合。README 提供 start-local 腳本快速在 Docker 啟動 Elasticsearch 與 Kibana、REST/curl/Python 客戶端範例、Gradle 建置與貢獻指引。",
+      "category": "infra",
+      "highlights": [
+        "同時支援全文檢索、向量搜尋與混合搜尋,適合 RAG 與生成式 AI 應用",
+        "RESTful API 與多語言客戶端,索引、批次寫入、搜尋範例簡單易上手",
+        "start-local 腳本一行指令即可用 Docker 啟動 ES + Kibana 供本機試用",
+        "含 Kibana 的 Discover、Dev Tools 等探索與視覺化生態",
+        "活躍維護的成熟專案,另有 elasticsearch-labs 提供 Python notebook 與範例應用"
+      ],
+      "use_cases": [
+        "為 RAG 應用建立向量與關鍵字混合檢索後端",
+        "集中式日誌、指標與 APM 分析平台",
+        "網站或企業內部全文搜尋服務",
+        "安全事件日誌的搜尋與分析"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構完整,涵蓋快速開始、API 範例、建置、升級與社群資源,並連結官方文件。測試部分僅依 README 評估(提及 TESTING 文件),未檢視程式碼。最近推送時間為今日,專案維護非常活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的本機快速啟動建議使用 `curl -fsSL https://elastic.co/start-local | sh`,屬於下載後直接執行腳本的模式,建議先檢視腳本內容再執行",
+          "README 明確警告 start-local 設定僅供本機開發測試,停用 HTTPS 且使用 Basic 驗證,不可用於正式環境",
+          "本評估僅根據 README,未進行原始碼層級的審查"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "搜尋與向量檢索領域的基礎級專案,做 RAG 或日誌分析的工程師都值得熟悉。",
+      "_mode": "light"
+    }
+  },
+  "rancher/rancher": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        26216,
+        14,
+        14,
+        "Complete container management platform",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "SUSE 維護的開源 Kubernetes 多叢集容器管理平台,以 Go 撰寫,可統一管理各處的 K8s 叢集。",
+      "summary": "Rancher 是成熟的容器管理平台,提供多叢集管理、驗證授權(AD/LDAP/OIDC/SAML 等)、佈建、監控與稽核。此 repo 為 meta-repo,包含 Rancher 主要程式碼,並負責打包發佈(映像、Helm chart)。解決企業在多環境運行 Kubernetes 時集中管理與合規的問題。",
+      "category": "infra",
+      "highlights": [
+        "支援多種驗證提供者:AD、LDAP、OIDC、SAML、GitHub、Azure、Cognito、Keycloak 等",
+        "一行 docker run 即可快速試用,亦提供 Helm 正式安裝",
+        "CI 完整:單元、整合、佈建、夜間佈建測試,另有 zizmor 工作流程安全掃描與 FOSSA 授權檢查",
+        "大量 Go 單元測試,僅 pkg/auth 就有 140 個測試檔",
+        "Apache-2.0 授權,由 SUSE 持續維護,版本與發佈流程成熟"
+      ],
+      "use_cases": [
+        "企業統一管理多個 Kubernetes 叢集(地端、雲端、邊緣)",
+        "建立具 SSO 與稽核紀錄的內部 K8s 平台",
+        "研究大型 Go 控制器 / Kubernetes operator 架構的參考",
+        "DevOps 團隊快速建立叢集佈建與權限管理環境"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 精簡但導向完整的官方文件,另有 docs/build.md;測試覆蓋廣,CI 工作流程超過 30 個,最後推送為今日,維護極為活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 快速入門使用 `docker run --privileged`,以特權模式執行容器,屬於官方文件的試用方式,正式環境建議依官方安裝文件以 Helm 部署",
+          "於 package 目錄中未發現 curl|bash 類型的安裝腳本;本次檢查範圍內未發現混淆程式碼或內嵌的大型編碼酬載",
+          "此 repo 為 Go 專案,未使用 npm 生命週期腳本"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "成熟且被廣泛使用的 K8s 管理平台,雖非新專案,但對從事容器/雲原生工作者值得持續關注與參考。",
+      "_mode": "full"
+    }
+  },
+  "goharbor/harbor": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        30037,
+        24,
+        15,
+        "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "CNCF 畢業等級的開源容器映像檔倉庫,提供 RBAC、漏洞掃描、簽章與複寫等企業級功能。",
+      "summary": "Harbor 是以 Go 撰寫的 OCI 製品(容器映像、Helm chart、SBOM、AI 模型等)倉庫,在 Docker Distribution 之上加入政策管理、角色權限控管、漏洞掃描、cosign/notation 簽章驗證、跨倉庫複寫與稽核日誌。已是 CNCF 畢業專案,被大量企業採用,用於自建私有映像檔倉庫。",
+      "category": "infra",
+      "highlights": [
+        "CNCF 畢業專案,社群成熟、採用者眾多(ADOPTERS.md)",
+        "支援 RBAC、專案配額、不可變標籤、保留與垃圾回收政策",
+        "整合漏洞掃描、SBOM,以及 cosign / notation 簽章驗證",
+        "跨 registry 複寫、Proxy Cache、Webhook 與完整 REST API(swagger)",
+        "完整 CI:CodeQL、Trivy 夜間掃描、conformance 測試與 API schema 檢查"
+      ],
+      "use_cases": [
+        "企業內部自建私有容器映像檔倉庫",
+        "Kubernetes 環境中管控映像來源、簽章與漏洞合規",
+        "多資料中心或多雲間映像複寫與代理快取",
+        "集中管理 Helm chart、SBOM 及 AI 模型等 OCI 製品"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件齊全(README、CONTRIBUTING、ROADMAP、RELEASES、SECURITY、威脅模型、OpenAPI)。原始碼含大量 *_test.go 單元測試,另有 tests/ 整合測試與 11 個 GitHub Actions 工作流程。最近仍持續推送,治理與發布流程成熟。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": [
+          "Makefile 與 tests/ci/ut_install.sh 中有以 curl 下載 golangci-lint 官方 install.sh 並以 sh 執行的指令,僅用於開發/CI 環境安裝 lint 工具,屬常見做法,使用者執行前可留意。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "成熟且穩定的雲原生基礎設施專案,若有自建映像倉庫或供應鏈安全需求值得持續關注;今日上榜屬長期熱門而非新興亮點。",
+      "_mode": "full"
+    }
+  },
+  "zeux/meshoptimizer": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        9313,
+        27,
+        16,
+        "Mesh optimization library that makes meshes smaller and faster to render",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-09",
+    "analysis": {
+      "one_liner": "業界廣泛採用的 C/C++ 網格最佳化函式庫,可讓 3D 網格更小、渲染更快,並附帶 gltfpack 工具。",
+      "summary": "meshoptimizer 提供頂點快取、overdraw、頂點擷取最佳化、網格簡化、量化與壓縮編碼等演算法,以優化 GPU 渲染效率與儲存大小。同時提供 gltfpack(glTF 最佳化命令列工具)、JS/WASM 介面與 clusterlod.h(叢集式連續 LOD 單檔函式庫)。",
+      "category": "library",
+      "highlights": [
+        "完整的網格最佳化管線:索引化、vertex cache、overdraw、vertex fetch、量化",
+        "高品質網格簡化與 meshlet/叢集化,支援 Nanite 風格的 LOD 流程",
+        "頂點/索引壓縮編碼,支援 glTF EXT_meshopt_compression",
+        "附 gltfpack 命令列工具與 npm/WASM 版本,可直接最佳化 glTF",
+        "C 相容標頭、單純的建置方式,並被多個 Linux 發行版、vcpkg、Conan 收錄"
+      ],
+      "use_cases": [
+        "遊戲或即時 3D 應用的網格資源離線最佳化",
+        "Web 3D 專案以 gltfpack 壓縮 glTF 模型以縮短載入時間",
+        "GPU 驅動渲染管線中的 meshlet 生成與 LOD 簡化",
+        "在 Rust、JS 等語言中透過綁定使用網格壓縮與簡化"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 詳盡且附程式範例;含 demo 測試、fuzz(cifuzz)、codecov 覆蓋率與多平台 CI;最近仍持續推送,維護積極,程式碼風格一致。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "CI 工作流程(build.yml)中有 `bash <(curl -s https://codecov.io/bash)` 以及從 GitHub 下載 wasi-sdk 的 curl 指令,屬一般 CI 做法,僅在 CI 環境執行,不影響使用者安裝。",
+          "gltf/package.json 僅有 prepublishOnly 腳本(執行 node cli.js -v),無 preinstall/postinstall 等安裝期腳本。",
+          "extern/ 內含 cgltf.h、fast_obj.h 等第三方單檔標頭,以及 demo 內的 pirate.glb 等範例資源,屬測試/示範用途。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "3D 圖形/遊戲與 glTF 工作流程的基礎工具,品質高、維護活躍,非常值得關注與收藏。",
+      "_mode": "full"
+    }
+  },
+  "grafana/loki": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-09": [
+        29526,
+        29,
+        19,
+        "Like Prometheus, but for logs.",
+        "Go"
+      ]
     }
   }
 }

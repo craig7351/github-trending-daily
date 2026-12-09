@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "analyzed": 10,
+    "cached": 9,
+    "deferred": 2,
+    "top_name": "elastic/elasticsearch",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-08",
     "analyzed": 6,
     "cached": 10,
