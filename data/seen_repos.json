@@ -10323,10 +10323,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 8,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 9,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10381,6 +10381,13 @@
         82544,
         465,
         13,
+        "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "Python"
+      ],
+      "2026-12-10": [
+        82874,
+        344,
+        3,
         "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "Python"
       ]
@@ -13329,10 +13336,10 @@
   },
   "ruvnet/ruflo": {
     "first_seen": "2026-08-22",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 12,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 13,
     "stars_history": {
       "2026-08-22": [
         68646,
@@ -13415,6 +13422,13 @@
         83407,
         129,
         4,
+        "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "TypeScript"
+      ],
+      "2026-12-10": [
+        83811,
+        465,
+        5,
         "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
         "TypeScript"
       ]
@@ -18453,10 +18467,10 @@
   },
   "magnitudedev/magnitude": {
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-09-04": [
         1950,
@@ -18497,6 +18511,13 @@
         13090,
         1409,
         11,
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "Rust"
+      ],
+      "2026-12-10": [
+        14823,
+        1598,
+        1,
         "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "Rust"
       ]
@@ -19558,10 +19579,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-10-17",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 12,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 13,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19646,45 +19667,52 @@
         5,
         "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
         "TypeScript"
+      ],
+      "2026-12-10": [
+        35400,
+        114,
+        6,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-10-15",
+    "last_analyzed": "2026-12-10",
     "analysis": {
-      "one_liner": "為 17 種 AI coding agent 提供的 MCP 外掛,將工具輸出沙盒化、以 SQLite FTS5 保存工作階段記憶,號稱省下 98% context。",
-      "summary": "context-mode 是 MCP server 加 hooks 的組合,把 Playwright 快照、GitHub issue、log 等大量原始輸出留在沙盒內,只回傳摘要或查詢結果。它也把檔案編輯、git 操作、任務等事件記進 SQLite,在對話 compact 後用 FTS5/BM25 取回相關內容,並透過 hooks 強制路由,鼓勵「用程式碼分析」而非把資料讀進 context。",
+      "one_liner": "為 11 種程式碼代理(Claude Code、Codex、Gemini CLI 等)把工具輸出隔離在沙箱與本機 SQLite FTS5 索引中,宣稱可減少 99% 進入 context 的位元組。",
+      "summary": "Context Mode 是免費、在本機執行的外掛。它在本機沙箱執行程式碼、讀檔與抓取網頁,完整輸出存入 `~/.context-mode` 的 SQLite 索引,只把代理所需的片段回傳給 context window。它同時提供 hooks、MCP 工具與 skills,並透過 session 延續機制,緩解長對話中 context 被工具輸出佔滿的問題。",
       "category": "ai-ml",
       "highlights": [
-        "支援 Claude Code、Gemini CLI、Codex、Cursor、Copilot、Kiro、OpenCode、OpenClaw、Zed 等 17 個平台,各有對應 adapter 與設定檔",
-        "提供 11 個 MCP 工具(ctx_execute、ctx_batch_execute、ctx_search、ctx_fetch_and_index 等)與 PreToolUse/PostToolUse/PreCompact/SessionStart 等 hooks",
-        "工作階段事件寫入 SQLite,compact 後以 FTS5 + BM25 取回,而非把整份記錄塞回 context",
-        "「Think in Code」理念:讓 LLM 寫腳本做統計,只輸出結果,一個腳本取代多次 Read",
-        "測試相當完整,約 210 個測試檔,CI 在 Ubuntu/macOS/Windows 矩陣上執行"
+        "支援 11 種代理(Claude Code、Codex、Gemini CLI、Qwen Code、Pi、OMP、OpenCode、Copilot CLI、Kiro、VS Code、ZCode),各有對應安裝指令",
+        "資料全存本機 SQLite FTS5,README 宣稱零 telemetry,並列出所有網路呼叫的表格",
+        "Code Mode:代理寫短腳本處理資料,只有腳本輸出進入 context",
+        "附完整 bench 目錄與公開證據資料,宣稱在 10KB 以上輸出的測項中位數節省 99.4%",
+        "測試涵蓋 hooks fuzz、沙箱、各代理轉接器與安裝文件,另有 CI、release 與 issue intake 自動化"
       ],
       "use_cases": [
-        "長時間使用 Claude Code 或 Codex 處理大型 repo,避免 context 被工具輸出占滿",
-        "需要在 compact 後保留工作狀態與任務連續性的 agent 工作流",
-        "同時使用多種 AI coding 工具的團隊,希望用統一的路由與記憶機制",
-        "分析大型 log、網頁或 MCP 工具輸出時降低 token 成本"
+        "長時間 Claude Code / Codex 除錯作業,避免 log 與大量輸出塞爆 context",
+        "在多種代理之間統一管理工具輸出與 session 延續",
+        "在不外傳資料的前提下,對專案檔案與網頁內容建立本機全文索引搜尋",
+        "研究 context 精簡與 compaction 後還原的實作方式"
       ],
       "quality": {
-        "docs": 4,
+        "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "README 內容豐富,涵蓋各平台安裝說明、指令與原理,另有 BENCHMARK、CONTRIBUTING。tests/ 下約 210 個測試檔,涵蓋 adapters、hooks、executor、routing 等。CI 為跨三平台矩陣,並有 e2e 工作流。版本號已到 1.0.169,近日仍有推送,迭代頻繁。授權為 Elastic-2.0(非 OSI 開源授權),商用或再散布前需確認條款。"
+        "comment": "README 完整,涵蓋各代理安裝、隱私與基準測試,並附公開 bench 證據。tests 目錄有三十多個測試檔,涵蓋沙箱、hooks fuzz、轉接器與安裝文件。6 個 GitHub workflow,最近仍有推送,版本迭代快速。授權為 Elastic-2.0(source-available,非 OSI 開源)。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "package.json 設有 postinstall(scripts/postinstall.mjs)。僅在全域安裝(npm install -g)時,會讀寫 ~/.claude/plugins/installed_plugins.json 與 ~/.claude/settings.json 以修復外掛註冊,並改寫外掛的 hooks 設定;安裝前建議先了解此行為。",
-          "postinstall 在 Windows 全域安裝時,會透過 execSync 呼叫 npm config、where 與 mklink /J 建立目錄連結,並可能改寫既有的 context-mode.cmd shim;程式有檢查路徑中的 shell 特殊字元。",
-          "postinstall 還會嘗試修復 better-sqlite3 原生綁定(heal-better-sqlite3),屬於安裝時的原生模組處理。",
-          "此工具設計上會註冊 hooks,攔截並改寫 agent 的 Bash/Read/WebFetch 等工具呼叫(例如阻擋 curl/wget),並在本機 SQLite 保存工作階段事件(檔案編輯、git 操作、使用者決策);使用者應知道這些資料會被持久化。",
-          "發行檔含 minified 的 server.bundle.mjs、cli.bundle.mjs 與 hooks/*.bundle.mjs,由 esbuild 從 src 建置而來,審查時應對照 TypeScript 原始碼。",
-          "ctx_insight 會開啟外部託管的儀表板(https://context-mode.com/insight);在 src 中該 URL 用於開啟瀏覽器。postinstall 中的 curl | bash 僅出現在錯誤提示文字(引導安裝 Bun),並非自動執行。"
+          "`ctx_execute` / `ctx_batch` 會在本機以使用者權限執行代理產生的程式碼,可存取使用者的檔案、網路與環境變數(README 亦明確說明),建議保留代理本身的權限提示",
+          "package.json 沒有 preinstall / postinstall / prepare 等生命週期腳本;`build` 腳本只輸出提示訊息並以非零碼結束,不寫入任何檔案",
+          "README 揭露的網路呼叫包含:代理要求時抓取 URL、`doctor` 查詢 npm dist-tags(或 git ls-remote)、`upgrade` 執行 `npm i -g`、傳送除錯報告時使用 `gh issue create`;並有測試掃描新增的網路呼叫點",
+          "README 的安裝方式為各代理原生的 plugin / extension 指令與 `npm i -g context-mode`,未見 curl | bash 形式",
+          "README 另提及獨立的託管服務 Context Mode Gateway,啟用後請求會經過其伺服器,屬使用者自行選擇的選配項目;外掛本身標示為本機運作",
+          "授權為 Elastic-2.0,使用於商業情境前建議先確認條款"
         ]
       },
       "star_rating": 4,
-      "verdict": "想在長 session 中節省 context、需要跨 compact 記憶的 agent 使用者,值得試用;安裝前請留意 postinstall 會修改 ~/.claude 設定,以及 Elastic-2.0 授權。",
+      "verdict": "針對 context 被工具輸出佔滿這個痛點,設計完整、文件與測試扎實,支援多種代理,Claude Code 等代理使用者值得優先試用;使用時請留意其執行任意程式碼的權限範圍與 Elastic-2.0 授權。",
       "_mode": "full"
     }
   },
@@ -36805,10 +36833,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -36835,6 +36863,13 @@
         9217,
         714,
         12,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-10": [
+        9961,
+        601,
+        2,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -37624,15 +37659,22 @@
   },
   "elastic/elasticsearch": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-09": [
         79095,
         18,
         9,
+        "Free and Open Source, Distributed, RESTful Search Engine",
+        "Java"
+      ],
+      "2026-12-10": [
+        79226,
+        202,
+        12,
         "Free and Open Source, Distributed, RESTful Search Engine",
         "Java"
       ]
@@ -37676,15 +37718,22 @@
   },
   "rancher/rancher": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-10",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-09": [
         26216,
         14,
         14,
+        "Complete container management platform",
+        "Go"
+      ],
+      "2026-12-10": [
+        26373,
+        169,
+        10,
         "Complete container management platform",
         "Go"
       ]
@@ -37842,6 +37891,269 @@
         "Like Prometheus, but for logs.",
         "Go"
       ]
+    }
+  },
+  "hindsightai/hindsight": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-10": [
+        68359,
+        1573,
+        4,
+        "Hindsight: Agent Memory That Learns",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-10",
+    "analysis": {
+      "one_liner": "讓 AI 代理不只「記住」、還能「學習」的開源代理記憶系統,主打 LongMemEval 領先成績",
+      "summary": "Hindsight 是 MIT 授權的代理記憶系統,提供 retain / recall / reflect 三個核心操作,並引入 observations、mental models 等概念,目標是讓代理隨時間累積並進化經驗,而非單純檢索對話歷史。支援 Docker、pip、Helm、嵌入式與雲端託管,提供 Python/Node/Go/CLI SDK,並宣稱整合 60+ 工具與 25+ LLM 供應商。",
+      "category": "ai-ml",
+      "highlights": [
+        "宣稱在 LongMemEval 達到 SOTA,並稱經維吉尼亞理工與華盛頓郵報研究者獨立重現,另有公開基準網站",
+        "retain / recall / reflect 三操作搭配 observations、mental models、memory banks 的設計,強調學習而非單純 RAG",
+        "LLM Wrapper 只需 wrap_openai / wrap_anthropic 兩行即可為既有代理加上記憶",
+        "部署選項完整:Docker、外部 PostgreSQL、pip、Helm、Python 嵌入式(無需伺服器)、託管雲端",
+        "支援 25+ LLM 供應商(含 ollama 等本地模型)與 Claude Code、Cursor、Codex 等多種 coding agent 整合"
+      ],
+      "use_cases": [
+        "為客服或個人助理代理加入跨對話的長期記憶",
+        "為 Claude Code、Cursor 等 coding agent 累積專案經驗與偏好",
+        "以本地 LLM 搭配嵌入式模式,在受限環境建立私有代理記憶",
+        "作為代理記憶方案的評測與比較基準"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構完整,有快速上手、多語言 SDK 範例、平台支援表與完整文件網站;測試僅憑 README 無法判斷,評估僅基於 README。專案近日仍有推送,且今日登上趨勢榜第 4、單日新增約 1573 星,動能強。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供 `curl -fsSL https://hindsight.ai/get-cli | bash` 安裝 CLI,屬常見的管道執行安裝方式,建議先檢視腳本內容再執行",
+          "Docker 範例需將 LLM API 金鑰以環境變數傳入並開放 8888/9999 連接埠,部署時應留意存取控制與金鑰管理",
+          "記憶內容可能含敏感資料,使用託管雲端時資料會送至第三方服務",
+          "僅審閱 README,未對原始碼進行審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "代理記憶領域中文件完整、部署彈性高且動能強勁的專案,做 AI 代理的工程師值得實測;基準成績宣稱建議自行驗證。",
+      "_mode": "light"
+    }
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-10": [
+        6338,
+        504,
+        7,
+        "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-10",
+    "analysis": {
+      "one_liner": "免費開源的桌面端本地 AI 工作室,把聊天、圖片/影片生成與寫程式 Agent 整合進同一個 App。",
+      "summary": "Locally Uncensored 是以 Tauri + TypeScript 打造的桌面應用,內含聊天、Create(透過自動安裝的 ComfyUI 生成圖片與影片)、Code(會先顯示 diff 的寫程式 Agent)與 Agent(網路搜尋、檔案、shell、MCP)等分頁。目標是讓一般使用者不用 Docker、終端機或設定檔,就能在本機跑 LLM 與影像模型,並提供選配的雲端 GPU 方案。",
+      "category": "app",
+      "highlights": [
+        "聊天、圖片、影片、Code、Agent 五合一,共用同一組模型,可搭配 Ollama、LM Studio 等既有引擎",
+        "Code Agent 先顯示 diff 再套用,可逐 hunk 審查,支援 .lurules 與 Ask/Plan/Bypass 模式",
+        "跨平台:Windows、Linux、macOS(Apple Silicon Beta)與 Android APK",
+        "Agent 工具呼叫皆經權限閘;電腦控制預設關閉,並列出不會碰觸的對象",
+        "工程化完整:CI、CodeQL、OpenSSF Scorecard、SignPath 簽章、Dependabot,測試檔眾多"
+      ],
+      "use_cases": [
+        "不想碰終端機,想在本機一站式使用 LLM 與影像生成",
+        "需要隱私、離線運作的本地 AI 聊天與文件問答",
+        "用本機模型搭配 OpenAI 相容 Local API 供其他寫程式工具使用",
+        "研究 Tauri 桌面 AI 應用架構與 Agent 權限設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README、CHANGELOG、SECURITY、CONTRIBUTING 與功能專文齊全;dev-server 有大量 vitest 測試,CI/CodeQL/Scorecard 俱全,近期仍頻繁發版。部分程式註解為德文,對台灣讀者稍有門檻。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "package.json 未發現 preinstall/postinstall/prepare 等安裝期腳本",
+          "根目錄 setup.sh 含 curl 後管線執行(curl | sh 類)的寫法,用於引導安裝 Ollama 等相依元件,執行前建議先檢視內容",
+          "README 自述首次啟動時會下載並安裝 AI 引擎與 ComfyUI 等外部程式,並提到部分防毒軟體對此類 NSIS 安裝程式有誤報;官方提供 SECURITY.md 說明驗證方式",
+          "App 具備 shell 執行、程式碼執行、檔案讀寫與電腦控制(滑鼠鍵盤)等高權限功能,文件稱均有權限閘且電腦控制預設關閉;dev-server 的 /local-api 有 CSRF header 與 Origin 檢查,使用 --host 對外開放時需留意",
+          "Windows 安裝檔目前尚未簽章(README 稱 SignPath 憑證申請中),SmartScreen 會出現警告"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "功能完整、工程紀律良好的本地 AI 桌面整合方案,值得關注與試用;使用具 shell/電腦控制能力的功能時請留意權限設定。",
+      "_mode": "full"
+    }
+  },
+  "langbot-app/LangBot": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-10": [
+        20616,
+        265,
+        8,
+        "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-10",
+    "analysis": {
+      "one_liner": "生產級多平台 IM 智能機器人開發平台,整合 LLM、Agent、RAG、外掛與 MCP,支援 Discord、Telegram、微信、飛書、釘釘、QQ 等。",
+      "summary": "LangBot 是以 Python 撰寫的開源 monorepo,提供 Quart HTTP 服務與 Web 管理介面,內含多家 IM 平台轉接器、訊息 pipeline 引擎、知識庫/RAG、工作流、排程、外掛 Runtime 與 Box 沙箱 Runtime,並掛載 /mcp 供 Agent 使用。它解決的是把 LLM/Agent(Dify、n8n、Coze、Ollama 等)快速接上各種聊天平台並可上線營運的問題。",
+      "category": "framework",
+      "highlights": [
+        "支援 Discord、Slack、LINE、Telegram、企微、飛書、釘釘、QQ、Matrix 等多種平台",
+        "內建 pipeline、RAG 知識庫、工作流、排程與外掛系統(獨立 SDK langbot-plugin)",
+        "提供 MCP 伺服器,並有 Box 沙箱 Runtime 執行不受信任工作",
+        "測試與 CI 極為完整:單元、整合、E2E、遷移、PostgreSQL、soak 耐久測試",
+        "附 ARCHITECTURE.md、AGENTS.md 等架構文件,Apache-2.0 授權"
+      ],
+      "use_cases": [
+        "在企業微信/飛書/釘釘部署內部 AI 客服或知識庫問答機器人",
+        "把 Dify、n8n、Langflow 等 Agent 平台串接到多個 IM 管道",
+        "開發並分發自訂外掛擴充機器人能力",
+        "以 Docker 自架多平台聊天機器人管理後台"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件完整(README、ARCHITECTURE、CONTRIBUTING、AGENTS),測試涵蓋單元到 E2E、Postgres 遷移與長時間 soak,CI 工作流約 40 個,近日仍持續推送,工程成熟度很高。專案體量大,上手需要時間。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "Dockerfile 在建置階段以 curl 下載 ffmpeg 原始碼壓縮檔及 Docker apt 儲存庫的 GPG 金鑰,屬常見的容器建置做法,使用者可自行確認來源。",
+          "web/package.json 未發現 preinstall/postinstall/prepare 生命週期腳本。",
+          "平台具備外掛系統與 Box 沙箱執行能力,安裝第三方外掛或啟用相關功能時,建議留意其權限設定。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "成熟、測試完備且活躍的多平台 IM 機器人平台,若需在華語 IM 生態部署 LLM/Agent 機器人,非常值得關注與試用。",
+      "_mode": "full"
+    }
+  },
+  "ethanplusai/sellbird": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-10": [
+        9806,
+        264,
+        9,
+        "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-10",
+    "analysis": {
+      "one_liner": "開源冷信開發平台,直接用你的 Claude 或 ChatGPT 訂閱,自動找公司與決策者、驗證信箱、撰寫個人化開發信並處理回信。",
+      "summary": "Sellbird(前身 Harvey)是在本機執行的 Python 外展自動化工具。它透過 Claude Code CLI 或 Codex CLI 呼叫模型,不需 API Key 或按 token 計費。流程涵蓋找潛在客戶(OpenStreetMap)、讀官網訊號、找決策者、驗證 email、撰寫與寄送、處理回覆。預設所有寄信都需使用者在儀表板核准。",
+      "category": "ai-ml",
+      "highlights": [
+        "以 Claude Pro/Max 或 ChatGPT Codex 訂閱驅動,免模型 API 費用",
+        "完整流程:探索公司、訊號偵測、找決策者、email 驗證、撰寫、寄送(Gmail/M365/SMTP)、回信處理",
+        "預設需人工核准才寄出,Agent 只有受限金鑰,並記錄每次呼叫",
+        "模型呼叫在空的隔離目錄中執行且不帶工具,並有防 prompt injection 的測試",
+        "可整合 Claude Code、Claude Desktop、Codex 並提供 MCP 與本機儀表板"
+      ],
+      "use_cases": [
+        "小型企業或獨立開發者自動化 B2B 冷信開發",
+        "在地服務業(牙醫、屋頂、HVAC)潛在客戶蒐集與寄信",
+        "只產出已驗證的潛在客戶名單 CSV 交給其他 sequencer",
+        "研究以 CLI agent 訂閱驅動自治工作流程的設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件完整(README、十餘份 docs、CHANGELOG、SECURITY、CONTRIBUTING)。tests 目錄有 130 餘個測試檔,涵蓋 Gmail、Codex、儀表板、prompt injection、安全預設等。CI 於 Linux、macOS、Windows 與 Python 3.11/3.12 矩陣執行。最近推送為 2026-12-09,更新頻繁。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "Dockerfile 在建置時從 https://claude.ai/install.sh 下載腳本後以 bash 執行(先存檔再執行,非管線),屬安裝 Claude CLI 的官方做法,使用者宜留意。",
+          "程式會以子程序呼叫本機 claude/codex CLI,prompt 經 stdin 傳入,在臨時空目錄執行並檢查隔離旗標。",
+          "此工具會代使用者寄送大量冷信並接觸 Gmail/M365/SMTP 憑證,須自行留意各地反垃圾郵件法規與寄信網域信譽;預設為人工核准後才寄出。",
+          "pyproject 未見 install 時執行的自訂腳本;依賴為常見套件(fastapi、httpx、playwright、mcp 等),未見可疑名稱。未發現混淆程式碼或內嵌 base64 載荷。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "工程品質高、測試與文件完整,且以訂閱代替 API 費用的設計新穎,值得關注;使用時需自行負責冷信合規與寄信信譽。",
+      "_mode": "full"
+    }
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-10": [
+        9703,
+        232,
+        11,
+        "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "CSS"
+      ]
+    },
+    "last_analyzed": "2026-12-10",
+    "analysis": {
+      "one_liner": "以簡體中文整理 AI 副業賺錢思路、創業文章與數百章「程式設計師副業寶典」的 Markdown 資訊合集。",
+      "summary": "這是一個純文件型 repo,內容是 AI 副業與出海創業的案例、原則和系列文章連結。其中包含「程式設計師的副業賺錢寶典」逐章 Markdown 和「創業者早期的煩惱樹洞」。另有英、日、韓 README 版本。沒有可執行的應用程式碼,GitHub 標示的主要語言 CSS 並不代表專案內容。",
+      "category": "learning-resource",
+      "highlights": [
+        "收錄「程式設計師的副業賺錢寶典」,章節編號已到第 446 章,例如代客安裝 Claude Code、搭建 AI 圖文工具、用 Agent 接廣告 API 賺佣金",
+        "附 31 篇「寫給 0-1 歲初創公司合夥人」系列文章連結,涵蓋 ARR/PMF、SAFE、ESOP、VIE、出海合規等創業知識",
+        "提供「做垂類而非平台」「賣鏟子而非挖金子」等簡明的副業策略框架",
+        "有英、日、韓多語 README,並串連作者其他出海、獨立開發者資源庫",
+        "Apache-2.0 授權,內容可自由參考"
+      ],
+      "use_cases": [
+        "尋找 AI 時代副業、接案或小型 SaaS 的點子來源",
+        "出海或獨立開發者想快速了解融資、定價、合規等創業基礎概念",
+        "閱讀中文 AI 變現案例,作為產品方向的靈感參考"
+      ],
+      "quality": {
+        "docs": 3,
+        "tests": 1,
+        "activity": 4,
+        "comment": "內容量大且更新頻繁,README 結構清楚,但多為資訊彙整與外部文章連結,深度和可驗證性不一,部分章節看起來像 AI 批量生成。沒有程式碼,因此沒有測試。唯一的 CI 排程每天只更新 DATA_UPDATE.md 時間戳並推送到 main,不屬於測試。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": [
+          "repo 內沒有 package.json、安裝腳本或可執行程式碼,主要為 Markdown 文件",
+          "唯一的 GitHub Actions 工作流 task.yml 每日排程執行,只寫入時間戳到 DATA_UPDATE.md 並以內建 GITHUB_TOKEN 推送到 main;這會讓 repo 每天都有 commit,評估活躍度時可留意",
+          "README 內多為外部文章連結(juejin、csdn 等),未發現 curl|bash 之類的安裝指令"
+        ]
+      },
+      "star_rating": 3,
+      "verdict": "適合當作 AI 副業與出海創業的中文靈感資料庫瀏覽,但這不是技術專案,內容品質參差,按需閱讀即可,不必深入追蹤。",
+      "_mode": "full"
     }
   }
 }

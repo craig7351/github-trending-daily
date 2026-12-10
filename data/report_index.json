@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-10",
+    "analyzed": 6,
+    "cached": 6,
+    "deferred": 0,
+    "top_name": "hindsightai/hindsight",
+    "top_rating": 4
+  },
+  {
     "date": "2026-12-09",
     "analyzed": 10,
     "cached": 9,
