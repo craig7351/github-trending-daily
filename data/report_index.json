@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "analyzed": 5,
+    "cached": 7,
+    "deferred": 0,
+    "top_name": "NousResearch/hermes-agent",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-10",
     "analyzed": 6,
     "cached": 6,

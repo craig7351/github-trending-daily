@@ -78,51 +78,58 @@
   },
   "koala73/worldmonitor": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-07-25",
+    "last_seen": "2026-12-11",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
         73276,
         2184
+      ],
+      "2026-12-11": [
+        92280,
+        239,
+        9,
+        "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-07-25",
+    "last_analyzed": "2026-12-11",
     "analysis": {
-      "one_liner": "整合地緣政治、軍事、金融、氣候、新聞等多維情報的 AI 驅動即時全球態勢感知儀表板",
-      "summary": "WorldMonitor 是以 TypeScript 撰寫的開源全球情報儀表板，匯聚 500+ 精選新聞來源與 65+ 外部數據提供商（ACLED、GDELT、Finnhub 等），透過 3D 地球儀（globe.gl）與 WebGL 平面地圖（deck.gl）呈現跨領域的即時態勢。內建 MCP 伺服器讓 AI Agent 可直接查詢結構化的地緣政治、軍事、金融與氣候數據，並提供 Python/Ruby/Go SDK 及 CLI 工具。單一程式碼庫同時支援 Vercel 部署、Docker 自架，以及基於 Tauri 2 的跨平台原生桌面應用。",
-      "category": "app",
+      "one_liner": "開源即時全球情報儀表板,整合地緣政治、衝突、航運咽喉、市場與國家風險,並提供 REST API、CLI、SDK 與 MCP 伺服器。",
+      "summary": "World Monitor 是以 TypeScript 打造的即時全球情勢監控平台,結合 AI 新聞彙整、3D 地球與 WebGL 平面地圖、國家不穩定指數(CII)與金融雷達。除了網頁與 Tauri 桌面版,也提供終端機儀表板、多語言 SDK 與 MCP 伺服器,讓人類與 AI agent 取用同一份資料。可用 Docker 自架,並支援 Ollama 本地 AI,不需 API key 即可運行。",
+      "category": "data",
       "highlights": [
-        "內建 MCP 伺服器（Streamable HTTP），支援 Claude/GPT 等 AI Agent 直接呼叫 25 種地緣政治工具",
-        "Country Instability Index（CII v8）為 31 個一級國家提供多訊號壓力評分，具備服務端權威計算",
-        "56 種地圖圖層類型，含航班即時追蹤、AIS 船舶、核電廠、火災衛星偵測等 OSINT 資料",
-        "六個主題變體（world/tech/finance/commodity/happy/energy）由單一程式碼庫生成，支援 25 種語言及 RTL",
-        "安全工程扎實：SSRF 防護（含 DNS rebinding 分析）、timing-safe API key 比對、完整 GitHub Actions 安全稽核流水線"
+        "多種使用介面:網頁、Tauri 桌面版、npx worldmonitor 終端機儀表板、CLI,以及 Python/npm/Ruby/Go/Rust SDK",
+        "提供 MCP 伺服器(Streamable HTTP)與 OpenAPI REST API,可直接讓 AI agent 取得地緣政治與市場資料",
+        "單一程式碼庫衍生出世界、科技、金融、商品、能源、快樂等多個站點變體",
+        "支援 Ollama 本地 AI,無需 API key 即可自架運行",
+        "Country Instability Index 對 31 個一級國家做即時評分,結合跨資料流的訊號關聯分析"
       ],
       "use_cases": [
-        "AI/LLM Agent 整合地緣政治與市場情報的外部工具呼叫（MCP 協定）",
-        "OSINT 研究人員進行即時多源跨域態勢感知與事件關聯分析",
-        "金融與商品市場監控：整合 29 個交易所、加密貨幣、7 訊號市場合成指標",
-        "企業或政府機構的客製化情報儀表板自架部署（AGPL-3.0）"
+        "透過 MCP 為 AI agent 提供即時地緣政治與市場情報",
+        "企業或研究單位的情勢感知與風險監控看板",
+        "自架 OSINT 風格儀表板並搭配本地 LLM 做新聞摘要",
+        "在腳本或資料管線中以 SDK/CLI 取得國家風險與航運資料"
       ],
       "quality": {
         "docs": 5,
-        "tests": 4,
+        "tests": 2,
         "activity": 5,
-        "comment": "文件品質極高，README、ARCHITECTURE.md、SECURITY.md、SELF_HOSTING.md 皆完整且維持最新。CI 涵蓋型別檢查、Biome lint、Playwright e2e、Vitest 單元測試、依賴安全稽核等 15+ 條 workflow，每次 PR 自動觸發。核心原始碼（API 鑑權、SSRF 防護）展現出成熟的防禦性設計思維，程式碼簡潔且有適量的關鍵性注解。測試以 e2e 和整合測試為主，純單元測試覆蓋率不易量化，故給 4 分而非滿分。"
+        "comment": "README 結構完整,涵蓋使用介面、支援狀態、快速開始、技術堆疊與多語系文件,並有獨立文件站。近乎每日推送,92k 星顯示社群關注度很高。僅憑 README 無法評估測試,測試分數為保守估計。授權為 AGPL-3.0,商用與修改部署需留意其條款。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "postinstall 腳本執行 `cd blog-site && npm ci --prefer-offline`，屬正常子套件安裝，無惡意行為",
-          "SECURITY.md 公開承認 Pro-gated MCP Proxy 存在 DNS rebinding 殘餘風險窗口（已追蹤為 issue #5061，為 Vercel Edge 平台限制，非程式碼缺陷）",
-          "已有安全研究員揭露三項 IPC 命令暴露與 fetch patch 憑證注入架構議題並已納入 SECURITY.md 誌謝，顯示問題受到重視"
+          "README 提供 curl -fsSL https://www.worldmonitor.app/install.sh | bash 一鍵安裝,會下載並執行遠端腳本、產生密鑰並啟動 Docker 堆疊;建議先檢視腳本(scripts/install.sh)再執行。",
+          "MCP 與 API 的 tools/call 需使用 X-WorldMonitor-Key 或 OAuth 認證,使用時請妥善保管金鑰。",
+          "本評估僅依 README 進行,未做原始碼層級審查。"
         ]
       },
-      "star_rating": 5,
-      "verdict": "工程品質、文件完整度與 MCP Agent 整合能力均屬頂尖，對需要即時全球情報工具鏈或 LLM 工具呼叫範例的 AI R&D 工程師而言，值得立即收藏並深入研究。",
-      "_mode": "full"
+      "star_rating": 4,
+      "verdict": "功能完整、介面多元且原生支援 MCP 的全球情報平台,值得 AI 研發者關注並試用,自架前請先檢視安裝腳本並留意 AGPL 授權。",
+      "_mode": "light"
     },
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "consecutive_days_on_trending": 1
   },
   "ComposioHQ/awesome-claude-skills": {
@@ -14142,10 +14149,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-09-07",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 7,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 8,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14195,41 +14202,50 @@
         4,
         "The agent that grows with you",
         "Python"
+      ],
+      "2026-12-11": [
+        270229,
+        384,
+        5,
+        "The agent that grows with you",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-08-25",
+    "last_analyzed": "2026-12-11",
     "analysis": {
+      "one_liner": "Nous Research 出品的「會自我進化」開源 AI Agent,內建學習迴圈、多平台訊息閘道,並可在各種終端後端執行。",
+      "summary": "Hermes Agent 是 Nous Research 開發的 Python AI Agent,主打內建學習迴圈:能從經驗自動建立並改進技能、跨對話搜尋記憶(FTS5 加 LLM 摘要),並透過 Honcho 建立使用者模型。可經由單一 gateway 在 Telegram、Discord、Slack、WhatsApp、Signal 與 CLI 對話,並支援 cron 排程、子代理平行化,以及 local、Docker、SSH、Modal、Daytona 等多種執行後端。模型不綁定,可用 Nous Portal、OpenRouter、OpenAI 或自架端點。",
       "category": "ai-ml",
-      "one_liner": "Nous Research 打造的自我進化 AI 代理人,具備跨會話記憶、技能自學與多平台整合能力。",
-      "summary": "Hermes Agent 是一個具備「學習迴圈」的 AI 代理框架,能從使用經驗中自動生成並改進技能、持久化記憶、跨會話搜尋過去對話,並建立對使用者的深層理解模型。支援任意 LLM 供應商(OpenAI、Anthropic、OpenRouter、自架端點等),並可透過 Telegram、Discord、Slack、WhatsApp、Signal 等多種訊息平台或本機終端 TUI 操作,亦支援本機、Docker、SSH、雲端 Sandbox 等多種執行環境。",
       "highlights": [
-        "內建自我改進學習迴圈:任務完成後自動生成技能,並在使用過程中持續優化,搭配 FTS5 全文檢索做跨會話記憶回溯",
-        "多平台訊息閘道整合(Telegram/Discord/Slack/WhatsApp/Signal/Email)加上完整 TUI 終端介面,支援語音備忘轉錄",
-        "模型供應商中立,可透過 hermes model 一鍵切換,並提供 Nous Portal 整合式訂閱(300+ 模型、網頁搜尋、圖像生成、TTS、雲端瀏覽器)",
-        "支援七種終端後端(本機、Docker、SSH、Singularity、Modal、Daytona、Vercel Sandbox),Daytona/Modal 可做到閒置時幾乎零成本的無伺服器持久化",
-        "內建 cron 排程器,可用自然語言設定每日報告、夜間備份等自動化任務,並支援子代理平行處理工作流"
+        "閉環學習:自動從複雜任務產生技能、使用中自我改進,並相容 agentskills.io 開放標準",
+        "單一 gateway 同時服務 Telegram、Discord、Slack、WhatsApp、Signal 與 CLI,跨平台對話連續",
+        "六種終端後端(含 Modal、Daytona 無伺服器休眠),從 $5 VPS 到 GPU 叢集皆可執行",
+        "模型無鎖定:hermes model 即可切換 Nous Portal、OpenRouter、OpenAI 或自訂端點",
+        "內建 cron 自然語言排程、子代理平行化,並提供軌跡生成與壓縮供模型訓練研究",
+        "支援原生 Windows、Linux、macOS、WSL2 與 Android Termux"
       ],
       "use_cases": [
-        "需要長期記憶、能從互動中自我進化技能的個人或團隊 AI 助理",
-        "想在多個聊天平台(Telegram/Discord/Slack 等)統一部署同一個 AI 代理的場景",
-        "需要在雲端沙盒或低成本 VPS 上長時間背景執行、支援排程自動化任務的代理應用",
-        "研究團隊需要收集 tool-calling 軌跡資料以訓練下一代模型的場景"
+        "打造常駐雲端、可由手機訊息軟體遙控的個人 AI 助理",
+        "以自然語言排程每日報告、備份、週期性稽核等自動化任務",
+        "研究工具呼叫 Agent 的軌跡資料產生與訓練資料壓縮",
+        "需要在多家 LLM 供應商之間彈性切換的 Agent 開發與實驗"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整、附有多國語言版本、指令總覽表與詳細疑難排解章節,文件品質相當高;但僅能依 README 評估,無法看到程式碼與測試涵蓋率,故測試面向給予保守分數。專案剛推送(2026-08-24)且正處於 GitHub trending 第 6 名、單日新增近 900 星,活躍度極高。"
+        "comment": "README 結構完整,含安裝、疑難排解、指令對照表與完整文件站連結,並有多語系版本。測試品質僅憑 README 無法判斷,此項為保守評分。最近推送為 2026-12-11,星數約 27 萬且每日仍有成長,專案非常活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "安裝方式為 curl | bash(Linux/macOS/WSL2)或 PowerShell iex (irm ...)(Windows),此為常見 CLI 安裝模式,但使用前建議自行檢視腳本內容",
-          "README 提及安裝的 uv.exe 曾被防毒軟體(如 Windows Defender、Bitdefender)誤判為惡意程式,並提供官方屬性驗證(attestation)步驟供使用者自行核實,屬已知誤判情況而非安全漏洞"
+          "README 提供 curl | bash(Linux/macOS)與 iex (irm ...)(Windows PowerShell)的一行式安裝,會直接執行遠端腳本,建議先檢視腳本內容再執行。",
+          "Agent 具備終端執行、排程與多平台訊息閘道能力,部署時應留意 API 金鑰管理與權限範圍,建議在隔離環境(如 Docker)中使用。",
+          "README 說明 uv.exe 可能被防毒誤判並提供驗證方式;本評估僅依 README,未進行原始碼層級審查。"
         ]
       },
       "star_rating": 5,
-      "verdict": "來自 Nous Research 的重量級專案,功能完整且正在 GitHub trending 上快速衝高星數,值得 AI 代理與自動化工作流領域的工程師立即關注。",
+      "verdict": "功能完整、文件齊全且極度活躍的自我進化 Agent 框架,值得 AI 研發工程師立即關注並試用;安裝前建議先檢視安裝腳本。",
       "_mode": "light"
     }
   },
@@ -18467,10 +18483,10 @@
   },
   "magnitudedev/magnitude": {
     "first_seen": "2026-09-04",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 7,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 8,
     "stars_history": {
       "2026-09-04": [
         1950,
@@ -18518,6 +18534,13 @@
         14823,
         1598,
         1,
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "Rust"
+      ],
+      "2026-12-11": [
+        16481,
+        1741,
+        2,
         "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "Rust"
       ]
@@ -19579,10 +19602,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 13,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 14,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19672,6 +19695,13 @@
         35400,
         114,
         6,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
+      ],
+      "2026-12-11": [
+        35853,
+        438,
+        3,
         "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "JavaScript"
       ]
@@ -37659,10 +37689,10 @@
   },
   "elastic/elasticsearch": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-09": [
         79095,
@@ -37675,6 +37705,13 @@
         79226,
         202,
         12,
+        "Free and Open Source, Distributed, RESTful Search Engine",
+        "Java"
+      ],
+      "2026-12-11": [
+        79428,
+        238,
+        11,
         "Free and Open Source, Distributed, RESTful Search Engine",
         "Java"
       ]
@@ -37895,15 +37932,22 @@
   },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-10": [
         68359,
         1573,
         4,
+        "Hindsight: Agent Memory That Learns",
+        "Python"
+      ],
+      "2026-12-11": [
+        69667,
+        2235,
+        6,
         "Hindsight: Agent Memory That Learns",
         "Python"
       ]
@@ -37948,15 +37992,22 @@
   },
   "PurpleDoubleD/locally-uncensored": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-10": [
         6338,
         504,
         7,
+        "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "TypeScript"
+      ],
+      "2026-12-11": [
+        7396,
+        1102,
+        12,
         "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
         "TypeScript"
       ]
@@ -38002,16 +38053,23 @@
   },
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-10": [
         20616,
         265,
         8,
         "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "Python"
+      ],
+      "2026-12-11": [
+        21757,
+        832,
+        1,
+        "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "Python"
       ]
     },
@@ -38107,15 +38165,22 @@
   },
   "XiaomingX/ai-money-maker-handbook": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-11",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-10": [
         9703,
         232,
         11,
+        "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "CSS"
+      ],
+      "2026-12-11": [
+        10982,
+        1184,
+        7,
         "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
         "CSS"
       ]
@@ -38153,6 +38218,164 @@
       },
       "star_rating": 3,
       "verdict": "適合當作 AI 副業與出海創業的中文靈感資料庫瀏覽,但這不是技術專案,內容品質參差,按需閱讀即可,不必深入追蹤。",
+      "_mode": "full"
+    }
+  },
+  "forcedotcom/sf-skills": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-11": [
+        1345,
+        6,
+        4,
+        "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-11",
+    "analysis": {
+      "one_liner": "Salesforce 官方維護的 Agent Skills 與外掛集合,涵蓋 Apex、LWC、Flow、Agentforce 等開發情境,相容 Claude Code、Codex、Cursor 等工具。",
+      "summary": "sf-skills 是 Salesforce 官方的技能與外掛庫,遵循開放的 Agent Skills 規格,把 Apex、SOQL、LWC、Flow、權限集、UI bundle 等工作流程封裝成 SKILL.md 目錄。另提供 Salesforce Development 外掛,整合 agents、hooks、commands 與 MCP,並附有同步自 npm 的 React 範例應用。目標是讓 AI 編碼工具能從自然語言需求一路做到部署 Salesforce 應用。",
+      "category": "ai-ml",
+      "highlights": [
+        "官方出品,涵蓋 Apex、LWC、Flow、Agentforce、SOQL 等完整 Salesforce 開發領域",
+        "遵循 agentskills.io 規格,可用 npx skills add 安裝到 Claude Code、Codex、Cursor、OpenCode",
+        "提供 Claude Code 與 Codex 的 Salesforce Development 外掛,內含 hooks、commands、MCP 設定",
+        "附 Claude Code 與 Codex CLI 實際建置並部署應用的示範動畫",
+        "含自動同步 npm 的 React 範例應用,Apache-2.0 授權"
+      ],
+      "use_cases": [
+        "用 AI 編碼工具開發與部署 Salesforce Lightning / LWC 應用",
+        "為 Agentforce 代理與 Flow 自動化建立標準化的生成流程",
+        "作為撰寫自家 Agent Skills / 外掛的官方參考範本",
+        "在企業內導入 Salesforce 開發的 AI 輔助工作流"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有安裝表格、示範影片與治理文件連結;但僅憑 README 無法評估測試。最近推送為 2026-12-09,更新頻繁,且作者自述技能與外掛可能經常重新命名或移除,需留意穩定性。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供 npx skills add 與外掛安裝方式,會把第三方技能與 hooks、MCP 設定載入編碼工具,安裝前建議先檢視內容",
+          "本次僅依 README 評估,未進行原始碼層級審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "Salesforce 官方背書的技能庫,對 Salesforce 開發者與想研究 Agent Skills/外掛架構的人很有參考價值,但內容變動快,使用時需鎖定版本。",
+      "_mode": "light"
+    }
+  },
+  "zed-industries/gpui": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-11": [
+        4542,
+        948,
+        8,
+        "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "Rust"
+      ]
+    },
+    "last_analyzed": "2026-12-11",
+    "analysis": {
+      "one_liner": "Zed 團隊開源的 Rust GPU 加速 UI 框架 GPUI,支援 macOS、Windows、Linux 與 WebAssembly。",
+      "summary": "GPUI 是 Zed 編輯器與 Delta 所用的 UI 框架,現已獨立成 Apache-2.0 授權的開源專案。它直接呼叫各平台圖形 API(Metal、DirectX 11、wgpu、WebAssembly),以 Tailwind 風格的 Rust 方法鏈描述 Flexbox 版面。狀態用一般 Rust struct 管理,呼叫 cx.notify() 觸發重繪,不使用虛擬 DOM 或 hooks。專案仍是 pre-1.0,API 可能有破壞性變更。",
+      "category": "framework",
+      "highlights": [
+        "已在 Zed 與 Delta 實際使用,不是實驗性玩具",
+        "多平台:macOS(Metal)、Windows(D3D11)、Linux/Web(wgpu),另有實驗性 iOS 支援",
+        "宣告式 View 加明確狀態,API 風格類似 Tailwind,不用 virtual DOM 或 hooks",
+        "附 AccessKit 無障礙、測試支援(test-support)、benchmark、hot reload 與數十個範例",
+        "workspace 拆成 gpui_platform_*、gpui_renderer_*、gpui_scheduler 等多個 crate,模組分工清楚"
+      ],
+      "use_cases": [
+        "用 Rust 開發高效能桌面應用,例如編輯器、IDE、工具軟體",
+        "做跨桌面與瀏覽器(WASM)共用程式碼的 GUI",
+        "研究 GPU 即時模式與保留模式混合的 UI 框架架構",
+        "參考 Zed 的 UI 實作,用於自建 Rust 客製化介面"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 簡潔明確,另有 gpui.rs 官網、docs.rs 與 crates/gpui/docs 下的 contexts、key_dispatch 說明,以及大量範例。測試方面,程式碼中有約 970 處 #[test] 或 #[gpui::test],分布在 122 個檔案,並含 miri 與 proptest。CI 涵蓋 fmt、typos、cargo-deny、cargo-shear、shellcheck、actionlint、zizmor,以及三個桌面平台和 Web、iOS 的 smoke test。最後推送是 2026-12-11,維護積極。目前仍是 pre-1.0,API 不穩定,且不保證 MSRV。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": [
+          "crates/gpui/build.rs 只設定 cfg 旗標,並在 Windows 且啟用 windows-manifest 時嵌入資源,未見網路下載或任意程式碼執行。",
+          "workspace 的 font-kit 與 scap 依賴指向 zed-industries 的 git fork,並固定在特定 commit rev;README 也建議使用者視需要將 calloop 等套件 patch 到 zed-industries 的 fork。這些是公開可審視的做法,使用者需知道依賴含 git 來源。",
+          "CI workflow 的 actions 以 commit SHA 固定版本,下載 actionlint 時有 sha256 驗證,並使用 zizmor 檢查 workflow。未見 curl|bash 或混淆程式碼。",
+          "倉庫內含字型檔(.ttf)與範例圖片等二進位資源,有附授權說明,屬正常的範例素材。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "Rust GUI 生態中最成熟的 GPU UI 框架之一,有 Zed 背書,工程品質高,值得 Rust 開發者優先關注。pre-1.0 的 API 變動風險需自行評估。",
+      "_mode": "full"
+    }
+  },
+  "MiniMax-AI/minimax-code": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-11": [
+        2992,
+        201,
+        10,
+        "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-11",
+    "analysis": {
+      "one_liner": "MiniMax 官方開源的 coding agent harness,提供終端 TUI、無頭 CLI、TS/Python SDK、ACP 伺服器與 Bunny 多工作線協調器,主打省 token 與省注意力。",
+      "summary": "MiniMax Code(`mcode` v0.8.5)是以 TypeScript 為主的 monorepo,把互動式終端 coding agent 與本地 agent runtime 整合在一起。它可使用 MiniMax 帳號,也可用 OpenAI、Anthropic、Gemini 協定的 BYOK。專案附技術報告(arXiv:2612.13801),宣稱在 230 項任務上以少 57% token 達到與 Claude Code 相近的品質。",
+      "category": "ai-ml",
+      "highlights": [
+        "PTC(Programmatic Tool Calling):預設啟用 QuickJS WebAssembly 沙箱,讓 agent 寫 JS 批次呼叫 read/grep/glob 等工具,減少來回輪次與 token 消耗",
+        "Bunny 協調器(Preview):以 SQLite 工作狀態帳本、Spaces 平行工作線與 Assignments 委派,支援長時間運作的「AI Chief」對話",
+        "多介面共用同一 runtime:TUI、`mcode exec` 無頭 CI、TypeScript/Python SDK、ACP(Zed、JetBrains、Neovim)",
+        "具備 Plugin V1、Hooks、遠端 MCP OAuth、tool_search 漸進式工具揭露、OS 沙箱等擴充能力",
+        "工程化程度高:CI 與 gitleaks 密鑰掃描、安全性、相容性、效能等多個 workflow,另附 AGENTS.md 與技術報告"
+      ],
+      "use_cases": [
+        "在終端機以 MiniMax 模型或自帶 API key 進行日常 coding agent 開發",
+        "在 CI 以 `mcode exec` / `exec review` 自動修 lint 或審查 diff",
+        "用 TS/Python SDK 把 coding agent 嵌入自家服務或編排器",
+        "研究 agent harness 的 token 效率、context compaction 與多 agent 協調設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "文件完整,有中英 README、架構、hooks、安裝指南、技術報告 PDF 與 AGENTS.md。測試方面,tui 約有 116 個測試檔、agent-core 也有單元測試,另有 vitest 分組與 smoke/policy/sandbox 套件。CI 涵蓋 ci、security、compatibility、performance 與 release。最後推送為 2026-12-10,版本迭代頻繁。程式碼分層清楚、型別完整、錯誤與重試處理細緻。我只抽樣讀了少數檔案,未實際執行任何測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 與 README_ZH 建議的安裝方式是 `curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash`(Windows 為 `irm .../install.ps1 | iex`),會從外部網址下載並直接執行腳本。這是常見的安裝模式,但使用者可先下載檢視再執行。",
+          "npm 安裝指令需加上 `--ignore-scripts=false --allow-scripts=@minimax-ai/code,better-sqlite3`,即允許該套件與 better-sqlite3 在安裝時執行腳本。根 package.json 的 pnpm `onlyBuiltDependencies` 也僅允許 better-sqlite3、esbuild、node-pty 執行原生建置。",
+          "我在所有 package.json 中沒有搜尋到 preinstall / postinstall / prepare 等生命週期腳本。",
+          "專案內含 third_party 目錄(如 pi-mono、sandbox-runtime)的第三方原始碼,另有 PDF 與影音等文件資產。我沒有逐一檢查這些內容。",
+          "README 說明帳號功能、更新、回饋與診斷上傳會連網並需帳號授權,使用時需留意相關資料傳輸範圍;repo 內有 telemetry 隱私相關測試。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "以 token 與注意力效率為賣點的開源 coding harness,工程完整、文件與測試紮實,又有技術報告背書,值得 agent 開發者研究。安裝時建議先檢視 install 腳本。",
       "_mode": "full"
     }
   }
