@@ -78,8 +78,8 @@
   },
   "koala73/worldmonitor": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-25": [
         73276,
@@ -89,6 +89,13 @@
         92280,
         239,
         9,
+        "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "TypeScript"
+      ],
+      "2026-12-12": [
+        92934,
+        675,
+        4,
         "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "TypeScript"
       ]
@@ -129,8 +136,8 @@
       "verdict": "功能完整、介面多元且原生支援 MCP 的全球情報平台,值得 AI 研發者關注並試用,自架前請先檢視安裝腳本並留意 AGPL 授權。",
       "_mode": "light"
     },
-    "total_days_on_trending": 2,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 3,
+    "consecutive_days_on_trending": 2
   },
   "ComposioHQ/awesome-claude-skills": {
     "first_seen": "2026-07-25",
@@ -14875,10 +14882,10 @@
   },
   "DietrichGebert/ponytail": {
     "first_seen": "2026-08-26",
-    "last_seen": "2026-10-23",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 17,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 18,
     "stars_history": {
       "2026-08-26": [
         111025,
@@ -14998,45 +15005,51 @@
         3,
         "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "JavaScript"
+      ],
+      "2026-12-12": [
+        209410,
+        643,
+        10,
+        "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-10-21",
+    "last_analyzed": "2026-12-12",
     "analysis": {
-      "one_liner": "讓 AI 程式助理像「最懶的資深工程師」一樣思考:能不寫就不寫、先重用現有程式碼,一份提示詞跨約 20 種 agent 通用。",
-      "summary": "Ponytail 本質上是一份核心提示詞(skills/ponytail/SKILL.md,精簡版為 AGENTS.md),再以各 agent 的外掛、hook、規則檔格式(Claude Code、Codex、Cursor、Copilot、Windsurf、Kiro、OpenCode 等)分發。它用「梯子」準則(是否需要?已有?標準庫?原生功能?)約束模型少寫程式,同時保留驗證、安全、無障礙等底線,並提供 /ponytail-review、/ponytail-audit、/ponytail-debt 等指令。README 自述在 39 個任務基準下程式碼量減 53%、成本降 26%,但為作者自行測試的數據。",
-      "category": "ai-ml",
+      "one_liner": "讓 AI 編碼代理像「最懶的資深工程師」一樣,先複用、再精簡,只寫必要的程式碼。",
+      "summary": "Ponytail 是一套跨 20 種 AI 代理(Claude Code、Cursor、Codex、Copilot、Gemini、OpenCode 等)的規則/技能/hook 外掛,透過「七階梯」流程(是否需要、codebase 是否已有、標準庫、原生功能…)抑制 agent 過度生成程式碼。同時提供 /ponytail-review、/ponytail-audit 指令,以及 Claude Code 中顯示成本、token、測試狀態的 band 與本機 board。",
+      "category": "devtool",
       "highlights": [
-        "核心是單一提示詞,以「決策梯子」讓 agent 先重用既有程式碼、標準庫與原生功能,再考慮新增程式",
-        "一份規則適配約 20 種 agent,並有腳本檢查各規則副本一致",
-        "附 review / audit / debt 指令,審查範圍涵蓋 diff 以外受影響的程式碼,並將 shortcut: 註解彙整成技術債清單",
-        "Claude Code 專屬的 band 狀態列與本機 board,顯示任務成本、token、重用率與測試結果,資料預設只存本機",
-        "附基準測試腳本與結果文件,公開方法與限制,不只是口號"
+        "七階梯決策法則:先檢查現有程式碼、標準庫與原生功能,再決定是否新寫,同時保留驗證、安全、無障礙等底線",
+        "官方基準測試(39 項任務、Opus 5.5)宣稱程式碼量 -53%、成本 -26%,且高風險邏輯附測試率達 98%",
+        "一套規則散佈到 20 種代理格式(.cursor、.clinerules、.windsurf、.kiro、OpenCode、Codex 等),並有腳本檢查各副本一致",
+        "/ponytail-review 與 /ponytail-audit 會讀取變更涉及的程式碼並依優先順序列出問題",
+        "Claude Code band/board 顯示成本、token、重用率與測試結果,資料預設只存本機"
       ],
       "use_cases": [
-        "在 Claude Code / Codex / Cursor 等工具中抑制 AI 過度設計與重複造輪子",
-        "團隊統一 AI 程式助理的編碼風格,降低 token 與 code review 成本",
-        "對現有 repo 做 AI 輔助的全域審查,取得依重要性排序的修復清單",
-        "研究 prompt 工程與跨 agent 外掛分發的實作範例"
+        "減少 Claude Code / Cursor 等代理產生過度設計或冗長的程式碼",
+        "對 PR 或整個 repo 進行資深工程師式的 review 與優先級審計",
+        "追蹤個人或團隊使用 AI 代理的成本、token 與工作時數",
+        "在多種 AI 編碼工具間統一一套精簡開發規範"
       ],
       "quality": {
         "docs": 5,
         "tests": 4,
         "activity": 5,
-        "comment": "文件完整,有 README、INSTALL、多語系 README 與基準報告。tests/ 內有 20 多個 node:test 測試,涵蓋 hooks、各 agent 外掛格式、Windows 相容、解除安裝等;CI 另跑規則副本一致性、版本一致性與 benchmark selftest,GitHub Actions 皆固定 commit SHA 且權限僅 contents: read。程式碼註解清楚,錯誤處理偏向失敗時放行。最近仍在頻繁推送。效益數據為作者自行基準測試,需自行驗證。"
+        "comment": "文件完整,含多語系 README、安裝說明與基準測試報告;tests/ 有三十多個測試檔,CI 在 Ubuntu 與 Windows 執行,且 actions 以 commit SHA 固定版本。近期持續推送、版本迭代快。基準數據為作者自行提供,需自行驗證。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "根目錄 package.json 的 scripts 只有 test,未見 preinstall / postinstall / prepare 等安裝期腳本",
-          "作為 Claude Code / Codex 等外掛,會註冊 SessionStart 等 lifecycle hook,每次啟動 session 執行 Node 腳本;README 指出 Codex 須由使用者在 /hooks 中自行信任",
-          "hooks/ponytail-activate.js 會在 $CLAUDE_CONFIG_DIR 寫入旗標檔,並把 statusline 腳本複製到設定目錄、提示模型協助修改 settings.json;另以 child_process 執行 ponytail-map.js(3 秒逾時)掃描程式碼庫並注入上下文",
-          "ponytail-mode-tracker.js 會以背景程序執行 band 匯入腳本,讀取過往 Claude Code session 紀錄以計算成本;資料預設存於 ~/.config/ponytail/band/",
-          "band 外掛程式碼含選用的 webhookUrl / webhookToken 設定,啟用後會把任務統計資料送往使用者指定的網址,預設未設定;安裝者應留意此選項",
-          "未發現 curl|bash 式安裝、混淆程式碼、內嵌 base64 載荷或可疑依賴;README 提醒只從官方 GitHub / npm 安裝"
+          "package.json 未定義 preinstall/postinstall/prepare 等安裝期生命週期腳本,僅有 test 腳本",
+          "安裝說明多以各代理的外掛指令(如 plugin install <GitHub URL>)或 git clone 進行,未見 curl|bash 或 iwr|iex 模式",
+          "hooks 目錄下的腳本會在代理會話中執行,並使用 child_process(execFileSync/spawn)呼叫 git、ps、powershell.exe 及自身 Node 腳本;屬 hook 的正常運作方式,但安裝後這些腳本會自動執行,使用者可先行檢視",
+          "band 功能會讀取 Claude Code 過去的 session 紀錄(/ponytail band import)並寫入 ~/.config/ponytail/band/;README 說明預設資料只留在本機",
+          "未發現混淆程式碼或內嵌長 base64 payload;board.ts 內含的是 SVG/HTML 模板"
         ]
       },
       "star_rating": 4,
-      "verdict": "概念清晰、工程紮實、跨 agent 覆蓋廣的提示詞工具包,值得 AI 研發工程師試用並自行驗證其效益數據。",
+      "verdict": "對重度使用 AI 編碼代理、想壓低冗餘程式碼與成本的工程師很值得試用;宣稱的效益數據建議先在自己的專案上驗證。",
       "_mode": "full"
     }
   },
@@ -19602,10 +19615,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 14,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 15,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19702,6 +19715,13 @@
         35853,
         438,
         3,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
+      ],
+      "2026-12-12": [
+        36829,
+        468,
+        1,
         "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "JavaScript"
       ]
@@ -22473,10 +22493,10 @@
   },
   "cloudflare/security-audit-skill": {
     "first_seen": "2026-09-17",
-    "last_seen": "2026-11-08",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 14,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 15,
     "stars_history": {
       "2026-09-17": [
         7245,
@@ -22575,43 +22595,51 @@
         2,
         "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "JavaScript"
+      ],
+      "2026-12-12": [
+        85234,
+        462,
+        2,
+        "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-11-08",
+    "last_analyzed": "2026-12-12",
     "analysis": {
-      "one_liner": "Cloudflare 開源的程式碼代理技能,以六階段流程進行資安稽核,並產出經獨立驗證、可機器讀取的漏洞發現。",
-      "summary": "這是一個 agent 技能(SKILL),讓 Claude Code 等程式碼代理依序執行偵察、覆蓋導向獵捕、候選驗證、結構化輸出、獨立紀錄驗證與報告產出。它是 Cloudflare 漏洞發現 harness 的前身,以多個相互隔離的子代理協作,並規定「找出問題的代理不能是驗證的代理」,藉此降低誤報。倉庫內容以 Markdown 提示詞為主,搭配兩支無依賴的 Node.js 驗證器。",
+      "one_liner": "Cloudflare 出品的程式碼代理(coding-agent)資安稽核 skill,以多階段、獨立二次驗證的方式產出機器可讀的漏洞報告。",
+      "summary": "這是 Cloudflare 公開的 skill,可安裝到 OpenCode、Claude Code、Codex、Pi 等支援子代理的 harness,讓代理對整個程式庫做安全稽核。流程包含單元審查、第二位獨立代理驗證、跨單元分析、相依套件(OSV)檢查,以及較深入的六階段稽核。另有針對單一變更的 diff review,可接 CI,並以 baseline 做增量稽核。它是 Cloudflare 漏洞發現 harness 的前身。",
       "category": "ai-ml",
       "highlights": [
-        "六階段稽核流程:偵察、獵捕、驗證、結構化輸出、獨立紀錄驗證、報告,並區分 confirmed、needs_validation、rejected 三種結論",
-        "對抗式驗證:每個候選漏洞交由全新的代理嘗試推翻,不由發現者自己確認",
-        "附 report-schema.json 與 validate-findings.cjs、validate-coverage-ledger.cjs 兩支零依賴驗證器,確保輸出可被機器讀取",
-        "涵蓋多種攻擊類別提示詞:記憶體安全、AI/LLM、Web 認證、供應鏈、雲端部署、資料隔離等",
-        "執行安全規範嚴謹:要求對目標程式碼的執行必須在 OS 層級沙箱內(無外網、環境變數白名單、資源限制),否則只標為 needs_validation"
+        "多代理管線:每個單元由唯讀 reviewer 審查,再由獨立代理二次驗證,降低誤報",
+        "輸出 FINAL-REPORT.md、findings.json、SARIF 與 baseline.json,機器可讀,可接 CI",
+        "支援 diff review 與增量稽核(--baseline/--stale-only),附 GitHub Actions 與 GitLab CI 範例",
+        "零相依的 Node 腳本,跨 OpenCode/Claude Code/Codex/Pi 多種 harness,並附實測成本與時間",
+        "附大量 bench 案例(真實 CVE/GHSA 的 fix/regress/benign)可用來評測"
       ],
       "use_cases": [
-        "對自家程式碼庫做完整的 AI 輔助資安稽核,並產出 REPORT.md 與結構化 findings.json",
-        "針對特定目錄或功能做聚焦式漏洞審查與風險分級",
-        "作為建構自家多代理漏洞發現系統的參考範本",
-        "多次重複稽核同一專案,逐步累積覆蓋率"
+        "在發版前或每週對中大型程式庫做完整安全稽核",
+        "在每個 PR/MR 以 diff review 作為資安閘門",
+        "對高風險程式碼多次執行並合併報告,提高涵蓋率",
+        "評測不同模型或提示變體的漏洞發現能力"
       ],
       "quality": {
-        "docs": 4,
-        "tests": 3,
-        "activity": 3,
-        "comment": "README 清楚列出檔案用途、安裝與使用方式,SKILL.md 對沙箱與寫入隔離規則寫得很細。驗證器程式碼謹慎,有輸入大小、巢狀深度等限制與診斷字元跳脫,並附有對應測試檔。未見 .github/workflows CI 設定。最後推送為 2026-09-14,之後未見更新。核心價值在提示詞設計,其成效無法靠靜態檢視驗證。"
+        "docs": 5,
+        "tests": 4,
+        "activity": 4,
+        "comment": "README 與各模式文件(SKILL.md、UNIT-REVIEW.md、DIFF-REVIEW.md、DELEGATION.md)非常完整,並附實測成本與限制說明。每個腳本都有對應 .test.cjs,CI 跨 Linux/macOS/Windows、Node 20/22 執行,且 action 以 SHA 固定。部分測試因 POSIX 路徑在 Windows 上略過。近期仍有推送。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "未發現 package.json、安裝期生命週期腳本、curl|bash 安裝器、混淆程式碼、內嵌 base64 載荷或已提交的二進位檔。",
-          "安裝方式為 README 中的 `npx skills add https://github.com/cloudflare/security-audit-skill`,會透過第三方 Skills CLI 下載並安裝技能,使用者可自行評估該工具來源。",
-          ".cjs 驗證器以本機檔案讀取為主;在 .cjs 檔中僅於測試檔使用 child_process 的 spawnSync,未見網路請求、eval 或 exec 呼叫。",
-          "此技能會讓代理讀取目標程式碼並可能執行目標專案的建置或測試;SKILL.md 要求在 OS 強制沙箱內進行,若無法提供則不執行,實際防護仍取決於使用者環境與代理平台是否落實。"
+          "沒有 package.json,因此沒有 npm 生命週期腳本(preinstall/postinstall);README 說明腳本無外部相依,無安裝步驟。",
+          "deps/scan-deps.cjs 在使用者同意後,會把公開套件名稱與版本送到 api.osv.dev,並向 npm、PyPI、crates.io 等公開 registry 查詢,也可能下載相依套件原始碼;README 說明會先詢問使用者。",
+          "delegate/run-agents.cjs 會以子行程啟動外部 harness;README 提到 Codex 需使用 --sandbox danger-full-access,使用者應留意該權限設定。",
+          "稽核流程會把程式碼送到所用 harness 的模型供應商,稽核報告列有尚未修補的漏洞,README 建議保持私有。",
+          "安裝方式為 git clone 後複製目錄,未見 curl|bash 模式、混淆程式碼或內嵌二進位檔。"
         ]
       },
       "star_rating": 4,
-      "verdict": "想用代理做系統化資安稽核,或研究多代理對抗式驗證流程的人值得關注;重點是提示詞與流程設計,不是可直接執行的工具。",
+      "verdict": "Cloudflare 出品、設計嚴謹且附實測數據的資安稽核 skill,對想用 AI 代理做程式碼安全審查或接 CI 的團隊很值得關注;但結果仍需人工確認,且成本不低。",
       "_mode": "full"
     }
   },
@@ -28531,10 +28559,10 @@
   },
   "xtool-org/xtool": {
     "first_seen": "2026-10-14",
-    "last_seen": "2026-10-15",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-10-14": [
         9376,
@@ -28549,43 +28577,50 @@
         10,
         "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
         "Swift"
+      ],
+      "2026-12-12": [
+        17484,
+        530,
+        15,
+        "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "Swift"
       ]
     },
-    "last_analyzed": "2026-10-14",
+    "last_analyzed": "2026-12-12",
     "analysis": {
-      "one_liner": "跨平台的 Xcode 替代方案:在 Linux、Windows(WSL)、macOS 上用 SwiftPM 建置、簽署並部署 iOS App。",
-      "summary": "xtool 是以 Swift 撰寫的命令列工具與函式庫(XKit),能在非 macOS 環境把 SwiftPM 專案打包成 iOS App、簽署並安裝到裝置,也能以程式方式存取 Apple Developer Services。它讓 Linux/Windows 開發者不需要 Mac,也能開發 iOS App。",
       "category": "devtool",
+      "one_liner": "跨平台的 Xcode 替代品,可在 Linux、Windows(WSL)、macOS 上用 SwiftPM 建置、簽署並部署 iOS App。",
+      "summary": "xtool 是以 Swift 撰寫的 CLI 與函式庫,讓開發者不必使用 Xcode 也能把 SwiftPM 專案打包成 iOS App、簽署並安裝到實體裝置,並可程式化存取 Apple Developer Services。2.0 beta 加入熱重載、建置 Xcode 專案與編譯 macOS App。專案同時提供 XKit、XToolSupport 供其他 Swift 專案作為套件使用。",
       "highlights": [
-        "子指令完整:setup、auth、sdk、new、dev、ds、devices、install、uninstall、launch,涵蓋從建立專案到裝置部署的流程",
-        "同時提供 XKit 函式庫(可作為 SwiftPM 依賴),能整合 Apple Developer Services 與裝置互動",
-        "模組切分清楚(PackLib、XKit、XToolSupport、DeveloperAPI 等),DeveloperAPI 以 OpenAPI 產生",
-        "CI 涵蓋 Linux(x86_64/aarch64)、macOS 與 iOS 建置,CI 中將警告視為錯誤,並使用 SwiftLint",
-        "文件完整:DocC 文件、互動式教學、範例專案(Examples),另有 AGENTS.md 與 CONTRIBUTING"
+        "以 SwiftPM 為核心,在 Linux/WSL 上即可建置並部署 iOS App,不需 Mac",
+        "模組化結構清楚:XKit(GrandSlam 認證、Developer Services、安裝、簽署)、PackLib(打包)、XCLIUtils、XToolSupport",
+        "提供 xtool.sh 的 DocC 文件與互動教學,另有 Examples 範例專案",
+        "可作為 Swift Package 引入,以程式化方式操作 Apple Developer Services 與裝置",
+        "CI 完整:build、integration、release、homebrew、swiftlint 等 workflow,並提供 AppImage 打包"
       ],
       "use_cases": [
-        "在 Linux 或 WSL 上以 VSCode 開發 iOS App,不需要 Mac",
-        "在 CI 環境中以 SwiftPM 建置並簽署 iOS App",
-        "在自己的 Swift 工具中透過 XKit 操作 Apple Developer Services 與 iOS 裝置",
-        "想用 SwiftPM 取代 Xcode 專案流程的 Swift 開發者"
+        "在 Linux 或 Windows(WSL)上開發 iOS 應用而不依賴 Xcode",
+        "在 CI 或 Docker 環境中自動建置、簽署並安裝 iOS App",
+        "開發自己的工具,串接 Apple Developer Services 管理憑證、描述檔與裝置",
+        "用 VSCode 等編輯器搭配 SourceKit-LSP 開發 Swift iOS 專案"
       ],
       "quality": {
-        "docs": 5,
-        "tests": 3,
+        "docs": 4,
+        "tests": 4,
         "activity": 5,
-        "comment": "專案結構成熟,文件與教學完整,CI 含多平台矩陣與 lint,近期仍持續推送。測試集中在 PackLib、Xcode、DarwinSDK、Matcher 等,規模中等,對簽署與裝置安裝等核心流程的自動化測試覆蓋有限(依檔案清單推估,未逐一檢視測試內容)。"
+        "comment": "程式碼分層清楚、使用 Swift 現代並行與相依注入,命名與註解品質佳。Tests 目錄涵蓋憑證、Packer、Anisette、Darwin SDK 等多個模組,並有整合測試 workflow 與 SwiftLint。最近仍在推送,維護活躍。README 簡短,但完整文件放在 xtool.sh 的 DocC 與教學中。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "此工具會處理 Apple ID 認證並簽署 App,使用者在 auth 流程中輸入的憑證與產生的簽署資料屬敏感資訊,建議自行確認來源與儲存位置",
-          "Dockerfile 在建置時從 GitHub 下載 libimobiledevice 相關原始碼並編譯,其中 libimobiledevice 使用 master 分支而非固定版本,屬於建置時需留意的外部依賴",
-          "安裝文件的 Linux 流程會用 curl 下載 Xcode 等外部資源(須登入 Apple ID),屬於此類工具的常見做法",
-          "未發現 npm 生命週期腳本、curl | bash 安裝器、混淆程式碼或內嵌的長 base64 內容;本次僅檢視 README、Dockerfile、build.yml、Package.swift 與目錄結構,未逐檔審查原始碼"
+          "Anisette 資料(用於 Apple 登入認證)預設透過 OmnisetteADIProvider 向第三方伺服器 https://mac-ani.jkcoxson.com 取得(SideStore 生態系的 omnisette-server),使用者登入 Apple ID 前應了解此網路互動",
+          "工具會處理 Apple ID 認證、2FA、簽署憑證與私鑰等敏感資料,屬於此類工具的正常功能,建議使用者留意本機儲存位置並優先使用專用開發帳號",
+          "Dockerfile 於建置時以 ADD 從 GitHub 抓取 libimobiledevice 相關函式庫(多數固定版本標籤,libimobiledevice 本體使用 master 分支),屬於建置期行為",
+          "未發現 npm 生命週期腳本、curl|bash 安裝模式、混淆程式碼或內嵌的大型 base64 內容"
         ]
       },
       "star_rating": 4,
-      "verdict": "對想在 Linux/Windows 上開發 iOS App 的 Swift 開發者很有價值,專案成熟且持續維護,值得關注;使用前留意 Apple ID 認證與簽署資料的處理即可。",
+      "verdict": "對想在非 macOS 環境開發 iOS 的工程師很有價值,架構成熟、維護活躍,值得關注;使用時留意 Apple 帳號驗證相關的第三方 Anisette 伺服器依賴。",
       "_mode": "full"
     }
   },
@@ -37932,10 +37967,10 @@
   },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-10": [
         68359,
@@ -37947,6 +37982,13 @@
       "2026-12-11": [
         69667,
         2235,
+        6,
+        "Hindsight: Agent Memory That Learns",
+        "Python"
+      ],
+      "2026-12-12": [
+        70816,
+        1279,
         6,
         "Hindsight: Agent Memory That Learns",
         "Python"
@@ -38053,10 +38095,10 @@
   },
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-10": [
         20616,
@@ -38069,6 +38111,13 @@
         21757,
         832,
         1,
+        "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "Python"
+      ],
+      "2026-12-12": [
+        23051,
+        1556,
+        3,
         "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "Python"
       ]
@@ -38165,10 +38214,10 @@
   },
   "XiaomingX/ai-money-maker-handbook": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-10": [
         9703,
@@ -38181,6 +38230,13 @@
         10982,
         1184,
         7,
+        "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "CSS"
+      ],
+      "2026-12-12": [
+        12121,
+        1312,
+        13,
         "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
         "CSS"
       ]
@@ -38223,15 +38279,22 @@
   },
   "forcedotcom/sf-skills": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-11": [
         1345,
         6,
         4,
+        "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "Python"
+      ],
+      "2026-12-12": [
+        1509,
+        213,
+        7,
         "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
         "Python"
       ]
@@ -38274,15 +38337,22 @@
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-11": [
         4542,
         948,
         8,
+        "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "Rust"
+      ],
+      "2026-12-12": [
+        5406,
+        1080,
+        14,
         "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
         "Rust"
       ]
@@ -38327,15 +38397,22 @@
   },
   "MiniMax-AI/minimax-code": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-12",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-11": [
         2992,
         201,
         10,
+        "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "TypeScript"
+      ],
+      "2026-12-12": [
+        3332,
+        413,
+        8,
         "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
         "TypeScript"
       ]
@@ -38377,6 +38454,218 @@
       "star_rating": 4,
       "verdict": "以 token 與注意力效率為賣點的開源 coding harness,工程完整、文件與測試紮實,又有技術報告背書,值得 agent 開發者研究。安裝時建議先檢視 install 腳本。",
       "_mode": "full"
+    }
+  },
+  "KKKKhazix/khazix-skills": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-12": [
+        23458,
+        178,
+        5,
+        "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-12",
+    "analysis": {
+      "one_liner": "卡茲克開源的 7 個 Agent Skills 合集,涵蓋多模型協作、目標定義、磁碟清理、AI 資訊、文件整理、深度研究與寫作風格。",
+      "summary": "這是一個遵循 Agent Skills 開放標準的技能集合,可用於 Claude Code、Codex 等 40 多種 Agent。內容包含 agent-cast(跨模型協作腳本)、leader(目標任務書產生器)、storage-analyzer(跨平台磁碟掃描與清理)、aihot、neat-freak、hv-analysis、khazix-writer,並提供 Claude/Codex 外掛市集設定。",
+      "category": "ai-ml",
+      "highlights": [
+        "7 個實用 Skill,多數搭配可實際執行的 Python 腳本(agent-cast、storage-analyzer、hv-analysis),不只是提示詞文字",
+        "agent-cast 只需 Python 3.9+、零外部依賴,可自動偵測 15 種本機 AI CLI,並提供寫入目錄隔離與事後比對護欄",
+        "storage-analyzer 以綠/黃/紅三色分級控管刪除權限,本機伺服器僅綁定 127.0.0.1、使用一次性 token 並檢查 Host 標頭",
+        "CI 在 Ubuntu、macOS、Windows 三平台執行單元測試、套件驗證與 neat-freak 評測,GitHub Actions 版本以 commit SHA 固定",
+        "提供 .claude-plugin/marketplace.json,可用 /plugin 與 codex plugin 指令一鍵安裝並更新"
+      ],
+      "use_cases": [
+        "讓主力 AI 編程助手呼叫其他模型獨立出方案、審查改動或分工寫程式",
+        "為長時間自主執行的 /goal 任務撰寫含反作弊與邊界的目標任務書",
+        "掃描並清理 Mac/Windows/Linux 磁碟,取得分級建議",
+        "任務收尾時對齊文件、CLAUDE.md 與 Agent 記憶,或產出深度研究報告"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 中英雙語,每個 Skill 有觸發語、限制與安全說明,並另有維護與源頭說明。tests/ 內有 agent-cast、安裝器、storage 刪除邊界、hv 報告等單元測試,以及 neat-freak 評測固件,CI 三平台執行。程式碼有型別標註與清楚的安全模型註解。最近推送時間為 2026-12-09,維護活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "aihot/install.sh 會從 https://aihot.news 下載 manifest 與 3 個執行包檔案(SKILL.md、LICENSE、agents/openai.yaml),並逐檔驗證 SHA-256 後才替換目錄;但 manifest 與檔案來自同一網站,驗證只能確保內容與該 manifest 一致。此腳本不使用 sudo,僅限定目標路徑。",
+          "aihot 安裝器預設會在本機產生隨機假名 Actor UUID(存為 .aihot-actor-id)作為可選的跨管道去重分析識別碼,可用 --no-actor 關閉。",
+          "storage-analyzer 內含可刪除本機檔案的功能(server.py 支援移至垃圾桶與直接刪除),受白名單、限定家目錄、token 與 Host 檢查約束,使用前應留意每次確認視窗內容。",
+          "agent-cast 會啟動本機已安裝的其他 AI CLI 並傳入任務與目錄內容;README 說明唯讀場景僅靠提示約束與事後比對,並非系統層級隔離,不建議用於來歷不明的程式碼。",
+          "README 建議以「請 Agent 從 GitHub 網址安裝 skill」的方式安裝,實際執行的內容取決於 Agent 的行為,建議安裝前自行檢視 SKILL.md 與腳本。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "內容實用、工程品質高且測試與 CI 完整,適合使用 Claude Code 或 Codex 的工程師參考與選裝,但涉及檔案刪除與多 Agent 呼叫的技能請先檢視後再啟用。",
+      "_mode": "full"
+    }
+  },
+  "MervinPraison/PraisonAI": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-12": [
+        10044,
+        24,
+        9,
+        "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-12",
+    "analysis": {
+      "one_liner": "可完全離線運行的開源 Python 多代理框架,主打受監管產業的私有 AI,並附 Bot、Code、MCP、Train 等子套件。",
+      "summary": "PraisonAI 是 MIT 授權的 Python agent 框架,核心為 praisonaiagents,另有 Bot(Telegram/Discord/Slack/WhatsApp)、Code(終端機編碼代理)、MCP、Train(微調)等 monorepo 子套件。可搭配 Ollama、vLLM、LM Studio 在本機離線執行,並提供「任務逐步移交給自有模型、品質下降自動回退、全程留痕」的私有 AI 流程(early access),針對銀行、保險、醫療等受監管團隊。",
+      "category": "framework",
+      "highlights": [
+        "支援 Ollama / vLLM / LM Studio,無需 API key 即可完全離線運行",
+        "Monorepo 拆分多個可獨立安裝的套件:agents、bot、code、mcp、train、sandbox、deploy 等",
+        "一行指令 praisonai-mcp connect cursor 即可把代理工具接進 Cursor/Claude Desktop",
+        "私有 AI 移交機制:任務通過測試才轉到自有模型,失效自動回退並留存稽核紀錄",
+        "README 宣稱 2M+ 下載、80+ 貢獻者、一年 600+ 次 release,迭代密集"
+      ],
+      "use_cases": [
+        "在隔離網路或資料不可外送的環境部署本地 LLM 代理",
+        "把代理接到 Telegram/Slack/Discord 做 24/7 機器人",
+        "為金融、醫療等受監管團隊建立可稽核的 AI 流程",
+        "快速原型多代理工作流與 MCP 工具整合"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 結構清楚,有實機示範圖與離線教學,並有官方文件站。各子套件皆有 tests,CI 工作流程超過 40 個(單元、Windows、整合、nightly gate 等)。最後推送為近日,發版頻繁。專案規模龐大、子套件眾多,學習曲線與維護面較廣;本次未深入抽讀核心程式碼細節。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "src/praisonai/scripts/install.sh 及 README 提供 `curl -fsSL https://praison.ai/install.sh | bash` 的安裝方式,會從外部網址下載並執行腳本,建議使用者先檢視內容或改用 pip 安裝。",
+          "安裝腳本支援 --dry-run 選項,可先預覽行為。",
+          "倉庫含大量 GitHub Actions(含 Claude/Gemini 自動化與 OAuth 輪替工作流程),屬 CI 設定,一般使用者自行安裝時不受影響。",
+          "專案本身是可執行工具、讀寫檔案與連接 MCP 的代理框架,實際使用時應留意工具權限與沙箱設定;倉庫中有專案層級 MCP server 信任機制的相關測試。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "離線/私有部署定位明確、工程投入與發版節奏都很扎實,想做本地或受監管環境代理的人值得關注;但範圍很大,建議從 praisonaiagents 核心套件開始評估。",
+      "_mode": "full"
+    }
+  },
+  "weave-os/router": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-12": [
+        6026,
+        33,
+        11,
+        "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-12",
+    "analysis": {
+      "one_liner": "以 Go 撰寫的 LLM 模型路由代理,依每次請求挑選合適模型,相容 Anthropic、OpenAI、Gemini API,主打 Claude Code 與 Codex 等 coding agent。",
+      "summary": "Weave Router 是一個代理層,以 HMM 分類器依每個 prompt 選擇模型,支援串流、工具呼叫與視覺。可使用 Weave 代管服務,也能用 Docker Compose、Postgres 和自備金鑰自行架設。附 npx 安裝器,可一鍵設定 Claude Code、Codex、Copilot、opencode、pi 等客戶端改走路由。",
+      "category": "infra",
+      "highlights": [
+        "相容 Anthropic、OpenAI Responses 與 Gemini 三種 API,多數客戶端只需改 base URL",
+        "npx @weave-os/router 安裝器可設定多種工具,並提供 on/off/uninstall 切換",
+        "可自架:Go 靜態執行檔、distroless 映像、Postgres、Next.js 儀表板,支援 OpenTelemetry",
+        "自架版 HMM 為精簡凍結版,不含代管版的訓練、線上學習與註冊表",
+        "含 .weave-checks 架構規則與 .agents 技能檔,對 AI 輔助開發友善"
+      ],
+      "use_cases": [
+        "降低 Claude Code、Codex 等 coding agent 的 token 成本",
+        "在團隊內架設統一的多供應商 LLM 閘道",
+        "研究 prompt 分類與模型路由策略",
+        "為不同客戶端集中管理 API 金鑰與用量"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 與安裝說明完整,含架構圖。Go 套件有大量 *_test.go,npm 安裝器與 pi 擴充也有測試,並有多個 CI workflow(test、smoke、lint 等)。最近仍有推送,維護積極。完整策略與 HMM 訓練屬於代管版,自架版功能較精簡。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式是 npx @weave-os/router,會執行 npm 套件並修改使用者的 Claude Code、Codex 等設定檔(如 ~/.claude/settings.json、~/.codex/config.toml),並寫入路由金鑰與 base URL;使用前建議先閱讀 install/install.sh",
+          "使用代管路由時,prompt 與程式碼內容會經由第三方服務(router.weaveos.com)轉送;自架版則會送往使用者設定的模型供應商",
+          "自架版 HMM sidecar 預設會呼叫 Google 嵌入 API",
+          "README 提醒 FreeHand 可在未確認下執行 shell 指令,建議在沙箱中使用",
+          "install/npm/package.json 僅有 prepack 腳本,沒有 postinstall 等安裝時生命週期腳本;依賴套件為常見的 toml、jsonc、isomorphic-git 等"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "對大量使用 coding agent 並關心成本的團隊值得關注,測試與文件品質良好;採用前請留意安裝器會改寫本機設定,以及代管版的流量會經過第三方。",
+      "_mode": "full"
+    }
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-12": [
+        2097,
+        17,
+        12,
+        "",
+        "Lua"
+      ]
+    },
+    "last_analyzed": "2026-12-12",
+    "analysis": {
+      "one_liner": "《流亡黯道 2》(Path of Exile 2) 社群維護的離線 Build 規劃工具,以 Lua 撰寫。",
+      "summary": "Path of Building 2 Community 是 Path of Exile 2 的離線 Build 規劃器,提供技能 DPS、生存、保留值等完整攻防計算,並整合天賦樹、技能、裝備規劃。可從遊戲內複製貼上裝備、匯入角色,並產生分享碼與自動更新,解決玩家配裝時難以量化各節點或裝備提升幅度的問題。",
+      "category": "app",
+      "highlights": [
+        "完整攻防計算:DPS、DoT、生命/魔力/護盾、保留值,並可展開詳細計算分解",
+        "天賦樹規劃與計算整合,可即時看每個節點對角色的影響",
+        "裝備規劃支援遊戲內複製貼上、獨特裝備資料庫、製作系統與稀有裝備模板",
+        "可匯入角色、產生分享碼,並支援自動更新",
+        "支援的詞綴以藍色、未支援以紅色標示,透明度高"
+      ],
+      "use_cases": [
+        "PoE2 玩家規劃與比較角色 Build、估算 DPS 與防禦",
+        "評估新裝備或天賦節點對角色的實際提升",
+        "與他人分享 Build 或為輔助/隊伍玩法配置",
+        "研究 Lua 遊戲數據計算與社群開源工具的實作"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 功能說明清楚並附截圖、下載、更新日誌與貢獻指引連結。最後推送時間為近日,維護活躍;測試情況因僅看 README 無法評估。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 指示從 Releases 頁面下載安裝精靈或可攜式壓縮檔,屬一般桌面程式安裝流程;建議僅從官方倉庫 Releases 下載。",
+          "程式具自動更新機制;本次僅依 README 評估,未進行原始碼層級審查。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "PoE2 玩家必備的社群標準配裝工具,維護活躍;對一般 AI 工程師則屬領域專用,需有遊戲興趣才有價值。",
+      "_mode": "light"
     }
   }
 }
