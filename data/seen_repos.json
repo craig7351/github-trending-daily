@@ -78,8 +78,8 @@
   },
   "koala73/worldmonitor": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 3,
     "stars_history": {
       "2026-07-25": [
         73276,
@@ -96,6 +96,13 @@
         92934,
         675,
         4,
+        "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "TypeScript"
+      ],
+      "2026-12-13": [
+        93533,
+        607,
+        7,
         "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "TypeScript"
       ]
@@ -136,8 +143,8 @@
       "verdict": "功能完整、介面多元且原生支援 MCP 的全球情報平台,值得 AI 研發者關注並試用,自架前請先檢視安裝腳本並留意 AGPL 授權。",
       "_mode": "light"
     },
-    "total_days_on_trending": 3,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 4,
+    "consecutive_days_on_trending": 3
   },
   "ComposioHQ/awesome-claude-skills": {
     "first_seen": "2026-07-25",
@@ -14156,10 +14163,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 8,
+    "total_days_on_trending": 9,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14214,6 +14221,13 @@
         270229,
         384,
         5,
+        "The agent that grows with you",
+        "Python"
+      ],
+      "2026-12-13": [
+        271138,
+        342,
+        9,
         "The agent that grows with you",
         "Python"
       ]
@@ -14882,10 +14896,10 @@
   },
   "DietrichGebert/ponytail": {
     "first_seen": "2026-08-26",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 18,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 19,
     "stars_history": {
       "2026-08-26": [
         111025,
@@ -15009,6 +15023,13 @@
       "2026-12-12": [
         209410,
         643,
+        10,
+        "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "JavaScript"
+      ],
+      "2026-12-13": [
+        210625,
+        1109,
         10,
         "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "JavaScript"
@@ -19615,10 +19636,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 15,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 16,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19721,6 +19742,13 @@
       "2026-12-12": [
         36829,
         468,
+        1,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
+      ],
+      "2026-12-13": [
+        37915,
+        1274,
         1,
         "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "JavaScript"
@@ -22493,10 +22521,10 @@
   },
   "cloudflare/security-audit-skill": {
     "first_seen": "2026-09-17",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 15,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 16,
     "stars_history": {
       "2026-09-17": [
         7245,
@@ -22600,6 +22628,13 @@
         85234,
         462,
         2,
+        "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "JavaScript"
+      ],
+      "2026-12-13": [
+        86308,
+        1416,
+        6,
         "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "JavaScript"
       ]
@@ -31078,10 +31113,10 @@
   },
   "CopilotKit/OpenBot": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-13",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-10-30": [
         8150,
@@ -31110,44 +31145,51 @@
         11,
         "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
         "TypeScript"
+      ],
+      "2026-12-13": [
+        15529,
+        229,
+        8,
+        "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-10-30",
+    "last_analyzed": "2026-12-13",
     "analysis": {
-      "one_liner": "CopilotKit 推出的開源「AI 同事」平台範本:每個 Agent 擁有獨立瀏覽器、檔案與工具,所有動作都經閘道先決策、後稽核,可接入任何 AG-UI Agent。",
-      "summary": "OpenBot 是一個可自架的 Agent 平台範本,用 Docker Compose 在自有基礎設施上執行。每個 Bot 有自己的 Chromium 容器、登入狀態與工作區。所有瀏覽器、檔案、MCP 與元件操作都必須經過同一個 gateway,先依政策判斷、寫入稽核紀錄,才實際執行。它透過 AG-UI 協定支援 LangGraph、Mastra、CrewAI、ADK 等多種框架,解決企業「想讓 Agent 碰工具,又要能治理與稽核」的問題。",
+      "one_liner": "CopilotKit 推出的開源、可自架的企業級 AI 同事工作區,支援任意模型、任意 AG-UI 代理與 MCP 工具。",
+      "summary": "OpenBot 是 MIT 授權的 AI 同事(Bot)工作區範本,提供 Mac/Windows 桌面版、行動 App、Web 前端與後端,並可用 Helm chart 部署於 Kubernetes。它透過 AG-UI 連接各種代理框架、透過 MCP 連接工具,並內建登入、工具權限、核准與稽核等治理機制。解決企業想要封閉式 AI 機器人之外、可自控基礎設施替代方案的需求。",
       "category": "ai-ml",
       "highlights": [
-        "Gateway 設計嚴謹:先由伺服器端從快照解析 ref,不信任模型提供的標籤,再套用政策(deny 優先、無政策即拒絕),並先寫稽核紀錄才執行動作",
-        "框架中立:以 AG-UI 協定接入 LangGraph、Mastra、ADK、AG2、Agno、Claude SDK 等多種 Agent,倉庫內附多個範例實作",
-        "每個 Bot 獨立電腦(容器內 Chromium、登入、檔案),支援人工接手(handoff)、出口(egress)控制與即時畫面",
-        "測試規模龐大(TS 測試檔近千個,另有 Python 測試),CI 含 format、lint、typecheck,並有 zizmor 工作流程安全掃描",
-        "定位為「範本而非產品」:MIT 授權,所有 workspace 皆為 private,需複製後自行改造;目前為 Beta"
+        "模型與代理中立:支援 OpenAI、Claude、Gemini 與 OpenAI 相容端點,並可透過 AG-UI 接入 LangGraph、Mastra、ADK 等代理",
+        "內建企業治理:公司登入、角色、工具權限、動作核准與稽核",
+        "多端部署:桌面安裝檔、iOS/Android、Slack/Teams,以及 EKS/AKS/GKE 的 Helm chart(openbot-bundle)",
+        "測試與 CI 完整:數千個測試檔、30 多個 GitHub Actions 工作流程(含 zizmor 安全掃描)",
+        "注意授權分層:應用程式範本為 MIT,但 CopilotKit Intelligence 需另行取得授權(本機免費、正式環境付費)"
       ],
       "use_cases": [
-        "企業內部自架 AI 助理,需對 Agent 行為做政策管控與稽核",
-        "研究 Agent 治理、動作審批與可稽核 gateway 的架構參考",
-        "為各種 AG-UI Agent 提供統一的聊天介面與沙盒瀏覽器環境",
-        "需要人機協作(Agent 遇到敏感操作時交還人工接手)的自動化流程"
+        "企業在自有 Kubernetes 上自架具治理能力的 AI 同事平台",
+        "將既有 LangGraph / Mastra / ADK 代理統一接入同一個工作區與核准流程",
+        "研究 AG-UI、MCP、generative UI 與瀏覽器自動化的完整參考實作",
+        "個人於筆電以桌面版快速試用可自選模型的 AI 助理"
       ],
       "quality": {
-        "docs": 4,
+        "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "README 完整,說明架構、需求與快速上手,並附 prompt.txt 供 AI 助手協助設定;程式碼註解清楚說明設計取捨。測試覆蓋廣,CI 流程成熟,依賴與 GitHub Actions 皆以 SHA 固定。專案仍為 Beta,近期更新頻繁(最後推送 2026-10-29)。需要 CopilotKit Intelligence 專案與授權,上手門檻稍高。"
+        "comment": "README 與 docs 目錄詳盡,涵蓋架構、部署與授權說明;api、app、agent 各處皆有大量測試檔,CI 工作流程涵蓋簽章、發佈、安全掃描;最近仍持續推送,維護非常活躍。核心 Intelligence 元件為另行授權的服務,完整自架仍依賴它。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "根 package.json 未見 preinstall/postinstall/prepare 等安裝期生命週期腳本,Dockerfile 也未見 curl|bash 模式(測試甚至檢查 Dockerfile 不得出現此模式)",
-          "快速上手步驟使用 `npx --yes copilotkit@latest login` 與 `bun scripts/setup-learning.ts`,會下載並執行最新版 CLI,並開啟瀏覽器登入以寫入 .env,使用者應留意",
-          "`.env.example` 預設 `OPENBOT_SINGLE_USER=true`,會把所有請求視為單一管理員,README 說明僅適用本機,對外部署前須啟用登入",
-          "Bot 擁有瀏覽器、檔案與 MCP 工具權限,並提供 supervisor 模式(需 Docker socket);部署時建議審視政策與網路出口設定",
-          "範例 KEY_ENCRYPTION_KEY 為公開值,README 建議正式環境自行產生"
+          "docs/development.md 以 `curl -fsSL https://bun.sh/install | bash` 說明安裝 Bun,屬開發環境常見做法,使用者宜自行留意",
+          "README 提供從 downloads.copilotkit.ai 下載的預編譯桌面安裝檔(宣稱 Mac 已公證、Windows 已簽章),使用者可自行驗證來源",
+          "未在 package.json 中發現 preinstall/postinstall/prepare 等安裝時腳本",
+          "Helm 評估範例使用共用電腦模式,README 已明確說明同一台電腦上的 Bot 可讀取他人檔案,僅適合概念驗證;正式環境建議使用 sandbox 模式",
+          "專案具備瀏覽器/電腦操作與工具執行能力,部署時應妥善設定權限、登入與 TLS"
         ]
       },
       "star_rating": 4,
-      "verdict": "若你在做企業級 Agent 治理、稽核或沙盒瀏覽器,這是工程品質很高、值得深入研讀的參考實作。它是 Beta 範本,且需要 CopilotKit Intelligence,上手前先評估。",
+      "verdict": "工程品質高、文件與測試完整的企業級開源 AI 同事平台,值得關注;但需留意核心 Intelligence 元件另有授權限制。",
       "_mode": "full"
     }
   },
@@ -38095,10 +38137,10 @@
   },
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-10": [
         20616,
@@ -38119,6 +38161,13 @@
         1556,
         3,
         "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "Python"
+      ],
+      "2026-12-13": [
+        23910,
+        927,
+        3,
+        "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "Python"
       ]
     },
@@ -38337,10 +38386,10 @@
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-11": [
         4542,
@@ -38353,6 +38402,13 @@
         5406,
         1080,
         14,
+        "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "Rust"
+      ],
+      "2026-12-13": [
+        6010,
+        649,
+        2,
         "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
         "Rust"
       ]
@@ -38565,14 +38621,21 @@
   },
   "weave-os/router": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-12": [
         6026,
         33,
+        11,
+        "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "Go"
+      ],
+      "2026-12-13": [
+        6301,
+        293,
         11,
         "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
         "Go"
@@ -38619,15 +38682,22 @@
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-13",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-12": [
         2097,
         17,
         12,
+        "",
+        "Lua"
+      ],
+      "2026-12-13": [
+        2194,
+        108,
+        5,
         "",
         "Lua"
       ]
@@ -38666,6 +38736,113 @@
       "star_rating": 4,
       "verdict": "PoE2 玩家必備的社群標準配裝工具,維護活躍;對一般 AI 工程師則屬領域專用,需有遊戲興趣才有價值。",
       "_mode": "light"
+    }
+  },
+  "BaaRai/ARTEX": {
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-13": [
+        39233,
+        1090,
+        4,
+        "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-13",
+    "analysis": {
+      "category": "security",
+      "highlights": [
+        "多代理架構:planner 拆解目標為 intent,worker 以真實工具執行,結果寫回「資產圖」與「探索圖」兩張關聯圖",
+        "每項 finding 綁定錄製的 HTTP request/response 證據(MITM proxy + 瀏覽器擴充),可重測",
+        "自主行為有多重煞車:人工核准、scope/deny 閘門、token 與 turn 階層式預算、目標噪音調節、工具輸出 prompt injection 框定",
+        "自架、模型無關:Go 單一執行檔內嵌 Next.js UI,搭配 PostgreSQL,支援 Anthropic/OpenAI 相容端點與本地 Ollama",
+        "Docker 隔離 worker 與 egress proxy,支援多 LLM profile 輪替(multi-provider workers)"
+      ],
+      "one_liner": "自架、模型無關的 AI 自主滲透測試平台,每個發現都附帶可驗證的流量證據。",
+      "quality": {
+        "activity": 5,
+        "comment": "Go 後端含大量單元測試(agent/ 目錄下數百個 *_test.go),CI、release、dependabot 齊備,README、INSTALL、SECURITY、CHANGELOG 完整;最近才推送,維護積極。星數暴增且為社群接續版專案,需留意上游/分支脈絡與穩定性。",
+        "docs": 5,
+        "tests": 5
+      },
+      "security": {
+        "findings": [
+          "install.sh 在特定支援的 Linux 發行版上會執行 `curl -fsSL https://get.docker.com | sh` 以安裝 Docker,屬常見做法,使用者執行前宜先檢視腳本",
+          "平台本質為攻擊性安全工具,透過 Docker socket 讓 runner 動態建立 worker 容器,需取得 Docker socket 存取權,部署時應注意主機權限邊界",
+          "僅可對已獲授權的目標使用;專案內建 scope/deny 閘門與人工核准機制",
+          ".github/scripts/bot.sh 會將 issue/PR 內容送往 api.deepseek.com 進行自動回覆(需設定 secret),僅用於 repo 的 CI 機器人"
+        ],
+        "risk_level": "low"
+      },
+      "star_rating": 4,
+      "summary": "ARTEX 是以 Go 撰寫的自架式 LLM 驅動滲透測試平台,由 planner 拆解目標、worker 執行真實工具,並把結果寫入資產圖與探索圖。它解決了 AI 滲透測試「結論無憑據」的問題,讓每個發現綁定實際捕捉的請求/回應,並以核准、範圍與預算機制控管自主行為。",
+      "use_cases": [
+        "企業內部紅隊/藍隊演練,自動化探索與驗證攻擊面",
+        "Bug bounty 獵人在授權範圍內輔助偵察與重測",
+        "研究多代理 LLM 系統的任務規劃、預算控管與安全護欄設計",
+        "資安團隊建立可稽核、含證據鏈的自動化滲透報告流程"
+      ],
+      "verdict": "工程成熟度高、測試與文件完整的 AI 滲透測試平台,對資安與 AI agent 研發者都值得深入研究,部署時務必在授權範圍內並留意 Docker socket 權限。",
+      "_mode": "full"
+    }
+  },
+  "twobirdsfly/Hentai-Park": {
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-13": [
+        9836,
+        1618,
+        12,
+        "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-13",
+    "analysis": {
+      "one_liner": "跨平台成人內容聚合客戶端,以 JS 站點插件統一搜尋、閱讀、播放、追更與離線下載圖集、影片、音聲、小說與網頁遊戲。",
+      "summary": "HentaiPark 是 18+ 成人內容聚合應用,以大量 JS 站點插件(assets/sources)搭配共用 runtime(park_runtime.js),把第三方站點整合成跨站搜尋、閱讀/播放、收藏追更、離線下載與隱私保護。主推 Android 手機版,另有 iOS、Windows、自架 Web 版,為 Rust + TypeScript + 站點腳本的多端架構,授權 AGPL-3.0。",
+      "category": "app",
+      "highlights": [
+        "站點以獨立 JS 插件實作(assets/sources,數量龐大),搭配 park_runtime.js 與 public-contract.json,新增站點門檻低",
+        "涵蓋 Android、iOS、Windows、Web 自架,.github/workflows 有 12 個 CI/Release 流程",
+        "功能完整:跨站搜尋、反搜圖、追更、CBZ/PDF 匯出、備份、應用鎖與無痕、八語系介面",
+        "附 AGENTS.md 與 add-source / verify-source / release-check 等 agent skills,顯示大量以 AI 輔助開發",
+        "README 坦白列出限制:備份與反搜歷史未加密、非 Android 手機端仍在原型階段"
+      ],
+      "use_cases": [
+        "研究多來源內容聚合客戶端的插件化架構(JS 站點腳本 + 共用 runtime)",
+        "參考跨平台(Rust/TS/Android/iOS/Windows/Web)的 CI 與發佈流程",
+        "成年使用者在當地法律允許範圍內,自用的聚合閱讀/觀看工具"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "文件多語系且完整,限制與隱私注意事項寫得誠實;CI 與發佈流程齊全,近期持續推送。clients/web 下未找到 *.test/*.spec 測試檔,僅見型別檢查與結構驗證腳本,自動化測試覆蓋偏低。作者自述更新節奏受 AI 工具影響,各端成熟度不一。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "內容為成人向(18+),README 聲明內容來自第三方站點、專案不託管原站內容;使用前請確認所在地法律。",
+          "clients/web/package.json 未見 preinstall / postinstall / prepare 生命週期腳本,devDependencies 僅有 typescript。",
+          "assets/runtime/park_runtime.js 僅見 atob 用於解碼回應/上傳檔案內容,未見 eval 或 new Function;該檔大量處理 Cookie、密碼等站點登入資訊,屬此類應用常見行為。",
+          "README 說明備份(.parkbak)可選擇攜帶 Cookie 且未加密;圖片反搜會將圖片送至所選第三方服務;AI「酒館」功能會把對話內容送至所選 OpenAI 相容服務。",
+          "README 提醒第三方插件由各自作者維護,安裝插件前須自行判斷其安全性;專案以大量執行時載入的站點腳本運作,使用者宜留意腳本來源。",
+          "本次僅抽樣檢視,未逐一審查所有站點腳本。"
+        ]
+      },
+      "star_rating": 3,
+      "verdict": "架構(JS 插件化多端聚合)與工程流程值得參考,功能完整、活躍度高;但屬成人內容領域、測試偏少,適合選擇性關注而非必看。",
+      "_mode": "full"
     }
   }
 }
