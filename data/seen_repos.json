@@ -5869,10 +5869,10 @@
   },
   "Alishahryar1/free-claude-code": {
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-15",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 7,
+    "total_days_on_trending": 8,
     "stars_history": {
       "2026-08-04": [
         44046,
@@ -5920,6 +5920,13 @@
         77285,
         397,
         10,
+        "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "Python"
+      ],
+      "2026-12-15": [
+        80019,
+        496,
+        6,
         "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
         "Python"
       ]
@@ -12108,10 +12115,10 @@
   },
   "AlexsJones/llmfit": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-08-18": [
         32278,
@@ -12131,6 +12138,13 @@
         40193,
         202,
         7,
+        "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "Rust"
+      ],
+      "2026-12-15": [
+        40754,
+        547,
+        8,
         "Hundreds of models & providers. One command to find what runs on your hardware.",
         "Rust"
       ]
@@ -14187,10 +14201,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14259,6 +14273,13 @@
         271666,
         576,
         8,
+        "The agent that grows with you",
+        "Python"
+      ],
+      "2026-12-15": [
+        272301,
+        671,
+        10,
         "The agent that grows with you",
         "Python"
       ]
@@ -19117,10 +19138,10 @@
   },
   "openai/skills": {
     "first_seen": "2026-09-07",
-    "last_seen": "2026-09-09",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-09-07": [
         25618,
@@ -19142,40 +19163,49 @@
         3,
         "Skills Catalog for Codex",
         "Python"
+      ],
+      "2026-12-15": [
+        29858,
+        95,
+        5,
+        "Skills Catalog for Codex",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-09-07",
+    "last_analyzed": "2026-12-15",
     "analysis": {
-      "category": "devtool",
-      "one_liner": "OpenAI 官方為 Codex 打造的「技能」目錄,收錄可被 AI agent 探索並執行的指令書、腳本與參考資料。",
-      "summary": "此專案是 Codex(OpenAI 的程式碼代理工具)的 Skills 目錄,每個技能是一個包含 SKILL.md 指令說明、scripts 腳本、references 參考文件的資料夾,讓 Codex agent 能依名稱或路徑安裝並執行特定任務(例如部署到 Vercel/Cloudflare、生成圖片、處理 GitHub PR 留言等)。README 已註明本倉庫已被棄用,官方建議改用新的 openai/plugins 倉庫。",
+      "one_liner": "OpenAI 官方的 Codex 技能(Agent Skills)目錄,現已標示為棄用,改由 openai/plugins 取代。",
+      "summary": "此儲存庫收錄大量供 Codex 使用的 skill(含 .system、.curated、.experimental 三類),每個 skill 由 SKILL.md、references、scripts 與 agents/openai.yaml 組成,可透過 $skill-installer 安裝。README 開頭已明確聲明此 repo 已棄用,建議改用 OpenAI Plugins 儲存庫。",
+      "category": "ai-ml",
       "highlights": [
-        "收錄超過 40 個技能,涵蓋 GitHub 協作、雲端部署(Vercel、Cloudflare)、圖片/語音生成、Figma、ASP.NET Core 等多元領域",
-        "統一的技能格式(SKILL.md + scripts + references + agents/openai.yaml),並區分 .system(內建)與 .curated(可選安裝)兩個層級",
-        "skill-installer 腳本將下載來源限定為 GitHub、並以 realpath 檢查解壓路徑防止 zip slip,設計上有基本的安全考量",
-        "openai-docs 的文件抓取腳本會用 HEAD 請求核對 sha256 雜湊後才寫入快取,防止內容被竄改"
+        "涵蓋 ASP.NET Core、ChatGPT Apps、Cloudflare 部署、Figma 等大量 curated skills",
+        "內建 skill-installer,可依名稱或 GitHub 網址安裝技能",
+        "skill-creator、plugin-creator 等系統技能,可作為撰寫自訂 skill 的範本",
+        "遵循 Agent Skills 開放標準,結構一致(SKILL.md + references + scripts)",
+        "README 已標示棄用,新內容轉往 openai/plugins"
       ],
       "use_cases": [
-        "想在 Codex 中快速安裝現成的自動化技能(如部署、PR 留言處理、圖片生成)",
-        "想參考 SKILL.md 的格式來自行撰寫、發佈 Codex 技能",
-        "研究 AI agent 工具生態如何設計可安裝的技能包架構"
+        "學習如何撰寫結構良好的 Codex / Agent skill",
+        "參考官方 skill 內容作為自家 skill 的範本",
+        "在 Codex 中安裝現成技能(如 Cloudflare、Figma 相關)",
+        "研究 skill 安裝器與腳手架腳本的實作"
       ],
       "quality": {
-        "docs": 5,
+        "docs": 4,
         "tests": 1,
         "activity": 2,
-        "comment": "文件品質很高,每個技能都附有結構化的 SKILL.md 與詳細參考資料,對使用者相當友善。但整個倉庫沒有任何自動化測試,也沒有 .github/workflows CI 設定,程式碼正確性主要仰賴人工審查。倉庫本身已於 README 中標示為棄用,最後一次推送是 2026-07-14,後續開發已轉移到 openai/plugins,代表此倉庫的活躍度會持續下降。"
+        "comment": "README 簡潔清楚,各 skill 附有詳盡的參考文件;但未見測試目錄與 .github CI 設定,且 README 已宣告棄用,後續維護重心已轉移,活躍度偏低。安裝腳本程式碼結構清楚,有路徑與 zip 解壓縮的安全檢查。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "vercel-deploy 技能中的 deploy.sh 會將專案打包後以 curl POST 到外部端點 codex-deploy-skills.vercel.sh 進行部署,使用者執行此技能時會把專案原始碼上傳到該第三方服務",
-          "skill-installer 的 install-skill-from-github.py 僅接受 github.com 網域的下載連結,並以 realpath 檢查解壓後路徑避免 zip slip,屬於恰當的防護設計而非疑慮",
-          "openai-docs 抓取腳本使用 HEAD 請求核對回應標頭中的 sha256 後才快取內容,屬於正向的完整性檢查設計"
+          "skill-installer 的 install-skill-from-github.py 會從 GitHub(codeload.github.com 或 git clone)下載內容並寫入 $CODEX_HOME/skills,使用者安裝前宜確認來源;腳本內有 zip 路徑穿越檢查與相對路徑驗證",
+          "各 skill 內含可執行腳本(如 scaffold_node_ext_apps.mjs、image_gen.py),安裝後由 agent 使用時會被執行,建議先檢視內容",
+          "未發現 npm 生命週期腳本、curl|bash 安裝流程、混淆程式碼或內嵌大型 base64 payload;專案未標示整體授權,授權載於各 skill 的 LICENSE.txt"
         ]
       },
       "star_rating": 3,
-      "verdict": "技術設計扎實、文件詳盡,但倉庫已被官方標記為棄用且無測試/CI,若要長期使用建議直接改看 openai/plugins。",
+      "verdict": "作為官方 skill 範例與撰寫參考仍有價值,但專案已棄用,新開發建議直接看 openai/plugins。",
       "_mode": "full"
     }
   },
@@ -19540,10 +19570,10 @@
   },
   "heygen-com/hyperframes": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-10-03",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-09-08": [
         45946,
@@ -19579,41 +19609,49 @@
         9,
         "Write HTML. Render video. Built for agents.",
         "TypeScript"
+      ],
+      "2026-12-15": [
+        104206,
+        1514,
+        1,
+        "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-10-01",
+    "last_analyzed": "2026-12-15",
     "analysis": {
-      "one_liner": "HeyGen 開源的「寫 HTML 就能渲染成確定性 MP4」影片框架,專為 AI 代理設計。",
-      "summary": "HyperFrames 將 HTML、CSS、媒體與可 seek 的動畫(GSAP、Lottie、Three.js 等)轉為可重現的 MP4 影片。它提供 CLI,並附 21 個 agent skills,讓 Claude Code、Codex、Cursor、Gemini CLI 等程式代理能完成規劃、撰寫、lint、預覽與渲染的完整流程。解決了讓 AI 代理以熟悉的網頁技術程式化產出影片的問題。",
+      "one_liner": "HeyGen 推出的開源 AI 影片編輯器:用 HTML/CSS/JS 撰寫影片,以確定性方式渲染成 MP4,專為 Claude Code、Codex 等 agent 設計。",
+      "summary": "HyperFrames 是 HeyGen 的 Apache 2.0 開源框架,把 HTML、CSS、JavaScript、媒體與可 seek 的動畫(如 GSAP)轉成可重現的 MP4,不需 React。除了 CLI 與 agent skills,也提供網頁版與桌面版 Studio,讓使用者用對話或指點方式編輯自己的素材、製作或重製影片。定位是 Remotion 的替代方案,並以 agent 友善為賣點。",
       "category": "ai-ml",
       "highlights": [
-        "以 HTML/CSS 作為合成格式,LLM 天生熟悉,代理易於產生與修改",
-        "提供 21 個 skills,涵蓋產品發表、PR 轉影片、字幕、音樂節拍同步、簡報等工作流",
-        "支援 Claude Code plugin marketplace 與 npx skills 安裝,跨多種代理工具",
-        "強調確定性渲染與 seek-safe 動畫,支援多種動畫執行環境",
-        "附 Remotion 移植 skill,Apache-2.0 授權,Node 需 22 以上"
+        "以純 HTML 撰寫影片,渲染結果為確定性 MP4,易於讓 LLM agent 產生與修改",
+        "四種使用方式:瀏覽器 Studio、桌面 App、coding agent/CLI(npx skills add)、Claude/ChatGPT/Grok 連接器(beta)",
+        "支援編輯自有素材、字幕、腳本式剪輯、重製任意影片、網站轉發布影片等情境",
+        "Apache 2.0 授權,有 Remotion 專案移植範例,對現有 Remotion 使用者有吸引力",
+        "趨勢榜第一、逾 10 萬星,社群(Discord、X、YouTube)與文件完整"
       ],
       "use_cases": [
-        "讓 AI 代理自動將 GitHub PR 或產品網址製作成說明/宣傳影片",
-        "以程式化方式批次產生資料圖表或動態圖形影片",
-        "為既有訪談或 Podcast 影片加上字幕與圖形疊層",
-        "將既有 Remotion 專案遷移到 HTML 工作流"
+        "讓 Claude Code/Codex 依需求自動產生動態圖形與產品發布影片",
+        "用手機素材快速製作含字幕、音樂的社群短影音",
+        "將 Remotion 專案遷移至不依賴 React 的 HTML 方案",
+        "建立程式化、可重現的批次影片渲染管線"
       ],
       "quality": {
-        "docs": 4,
+        "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,含快速開始、skills 表格、文件站、Playground 與社群連結,但 skills 安裝說明稍嫌冗長。測試品質僅憑 README 無法評估。最近才推送且登上趨勢榜,星數很高,活躍度極佳。"
+        "comment": "README 完整,含範例展示、快速入門、文件與目錄連結,資訊豐富。因僅依 README 評估,無法確認測試狀況。最近一次推送為 2026-12-15,且登上趨勢榜第一,維護與社群動能極強。部分進階模型需付費 Pro 方案。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 的安裝方式為 claude plugin、npx skills add 與 npx hyperframes,屬標準套件管理流程,未見 curl | bash。",
-          "skills 會被載入代理並影響其行為,安裝前建議先檢視內容與來源;本評估僅依 README,未做原始碼審查。"
+          "README 提供 npx skills add 與 npm 套件安裝方式,屬一般套件安裝流程,未見 curl | bash 類指令。",
+          "Studio 與連接器需登入 HeyGen 帳號並使用雲端服務,涉及素材上傳至第三方,使用前宜確認資料政策。",
+          "僅依 README 評估,未進行原始碼層級審查。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "想讓 AI 代理程式化產出影片的工程師值得優先試用,概念清晰、生態完整且更新活躍。",
+      "star_rating": 5,
+      "verdict": "以 HTML 為核心、對 AI agent 友善的開源影片框架,動能與完整度俱佳,做 AI 影片自動化的工程師值得立即關注。",
       "_mode": "light"
     }
   },
@@ -19674,10 +19712,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 17,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 6,
+    "consecutive_days_on_trending": 6,
+    "total_days_on_trending": 18,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19795,6 +19833,13 @@
         39069,
         1059,
         1,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
+      ],
+      "2026-12-15": [
+        40325,
+        1527,
+        2,
         "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "JavaScript"
       ]
@@ -38852,10 +38897,10 @@
   },
   "twobirdsfly/Hentai-Park": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-13": [
         9836,
@@ -38868,6 +38913,13 @@
         11674,
         1646,
         4,
+        "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "TypeScript"
+      ],
+      "2026-12-15": [
+        14964,
+        3377,
+        7,
         "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "TypeScript"
       ]
@@ -38913,15 +38965,22 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-14": [
         53404,
         83,
         6,
+        "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "TypeScript"
+      ],
+      "2026-12-15": [
+        54068,
+        673,
+        9,
         "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "TypeScript"
       ]
@@ -39020,15 +39079,22 @@
   },
   "abhinavxd/libredesk": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-15",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-14": [
         4205,
         134,
         12,
+        "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "Go"
+      ],
+      "2026-12-15": [
+        4969,
+        768,
+        3,
         "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "Go"
       ]
@@ -39063,6 +39129,206 @@
       },
       "star_rating": 4,
       "verdict": "成熟度高、功能完整的自架客服方案,想擺脫 Zendesk/Intercom 的團隊值得優先評估;注意授權為 AGPL-3.0。",
+      "_mode": "full"
+    }
+  },
+  "horizon-rust/horizon": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-15": [
+        12912,
+        85,
+        4,
+        "Minecraft 26.3 rewritten in Rust.",
+        "Rust"
+      ]
+    },
+    "last_analyzed": "2026-12-15",
+    "analysis": {
+      "one_liner": "以 Rust 從零重寫的 Minecraft Java 版 26.3 客戶端與伺服器,可直接開啟既有存檔並連線現有伺服器。",
+      "summary": "Horizon 是以 Rust(wgpu/Vulkan)重新實作的 Minecraft 26.3,主打更快的啟動速度與更高的 FPS,並相容原版存檔與伺服器。專案不內附 Minecraft 檔案,而是從使用者自己購買的 Java 版建置,另提供自有的 Mod 系統與高效能專用伺服器。",
+      "category": "app",
+      "highlights": [
+        "以 Rust 重寫整個遊戲,相容原版存檔、多人伺服器與 LAN",
+        "官方基準測試宣稱比搭載 Sodium 等優化模組的 Java 版啟動快 3.5 倍、FPS 高 38%(Ryzen 7 9800X3D + RTX 5080)",
+        "自有 Mod 系統與 Mod API,支援光影包、縮放、小地圖等",
+        "超越原版:最遠 1,024 區塊視距、HDR、手把支援、動態光源",
+        "提供低記憶體、近乎即時啟動的專用伺服器,支援 Windows/macOS/Linux"
+      ],
+      "use_cases": [
+        "想用更高效能的客戶端遊玩 Minecraft Java 版",
+        "架設低資源占用的高效能 Minecraft 伺服器",
+        "研究以 Rust/wgpu 實作體素遊戲引擎的架構",
+        "開發 Rust 版 Minecraft Mod"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 完整,有安裝指南、文件站、治理與貢獻文件,並有 CI 贊助。僅憑 README 評估,無法檢視測試;推送頻繁,12.9k 星且登上趨勢榜,活躍度極高。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 指示僅從 playhorizon.dev 或本倉庫 Releases 下載啟動器,並提醒其他來源並非官方版本。",
+          "需自備 Minecraft Java 版並由其建置資源;未進行原始碼層級審查。",
+          "README 聲明非 Mojang/Microsoft 官方產品,使用者宜自行留意 EULA 相關條款。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "技術野心大且成果顯著的 Rust 版 Minecraft 重寫,對遊戲引擎與 Rust 開發者很值得關注;實際使用前請留意授權與 EULA 灰色地帶。",
+      "_mode": "light"
+    }
+  },
+  "qbittorrent/qBittorrent": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-15": [
+        42602,
+        45,
+        11,
+        "qBittorrent BitTorrent client",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-15",
+    "analysis": {
+      "one_liner": "以 C++ / Qt 與 libtorrent 打造的跨平台開源 BitTorrent 用戶端,是熱門的免費替代方案。",
+      "summary": "qBittorrent 是以 C++ 與 Qt 開發的 BitTorrent 用戶端,底層使用 libtorrent-rasterbar,主打快速、穩定、支援 Unicode 且功能豐富。專案使用 DB-IP 的 IP to Country Lite 資料庫解析對等節點所屬國家。自 v3.3.4 起,所有原始碼壓縮檔與二進位檔皆有 PGP 簽章。",
+      "category": "app",
+      "highlights": [
+        "使用 C++ / Qt 開發的跨平台桌面應用,並以 libtorrent 作為下載核心",
+        "自 v3.3.4 起發佈的原始碼與二進位檔皆有 PGP 簽章,README 附上金鑰指紋供驗證",
+        "README 列出官網、wiki、論壇、bug 追蹤與 IRC 等完整社群與支援管道",
+        "累積約 4.2 萬顆星,為知名度高、長期維護的成熟專案",
+        "內建 DB-IP 國家資料庫以顯示對等節點國別"
+      ],
+      "use_cases": [
+        "日常使用的免費開源 BitTorrent 下載用戶端",
+        "合法檔案(如 Linux 映像檔)的 P2P 分發與下載",
+        "研究 Qt 桌面應用與 libtorrent 整合的 C++ 範例",
+        "在伺服器或 NAS 上做遠端下載管理"
+      ],
+      "quality": {
+        "docs": 3,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 簡潔,安裝與授權皆導向 INSTALL、COPYING 檔案,本身資訊有限,但提供簽章驗證與各類支援管道。最後推送為 2026-12-14,且 README 有 CI 徽章,維護十分活躍。測試部分僅依 README 評估,未檢視程式碼。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "成熟且活躍的開源 BitTorrent 用戶端,若需要免費、跨平台的下載工具或想研究 Qt/C++ 實作,值得關注。",
+      "_mode": "light"
+    }
+  },
+  "openai/openai-cookbook": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-15": [
+        78125,
+        61,
+        12,
+        "Examples and guides for using the OpenAI API",
+        "Jupyter Notebook"
+      ]
+    },
+    "last_analyzed": "2026-12-15",
+    "analysis": {
+      "one_liner": "OpenAI 官方維護的 API 範例與指南合集,以 Jupyter Notebook 示範常見任務。",
+      "summary": "openai-cookbook 是 OpenAI 官方的範例程式碼與教學集,涵蓋使用 OpenAI API 完成各類常見任務,多數以 Python 筆記本撰寫,概念可套用到其他語言。內容同步發布於 cookbook.openai.com,方便瀏覽與搜尋。",
+      "category": "learning-resource",
+      "highlights": [
+        "OpenAI 官方維護,範例與 API 更新同步性高",
+        "以 Jupyter Notebook 呈現,可直接執行修改",
+        "提供 cookbook.openai.com 網站方便導覽",
+        "MIT 授權,可自由參考與改寫",
+        "附有外部相關資源連結,利於延伸學習"
+      ],
+      "use_cases": [
+        "學習 OpenAI API 的各種用法與最佳實踐",
+        "快速取得 RAG、函式呼叫、微調等任務的範例起點",
+        "團隊內部 LLM 應用開發的參考範本",
+        "追蹤官方新功能的示範寫法"
+      ],
+      "quality": {
+        "docs": 3,
+        "tests": 1,
+        "activity": 5,
+        "comment": "資源彙整類,測試不適用。README 簡短但指引清楚(API key 設定、網站導覽),實際內容在筆記本與官網中。最近仍有推送,維護活躍,星數 78k 且今日上榜。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 4,
+      "verdict": "做 OpenAI API 開發的人幾乎必備的官方參考資料,雖非新專案,但值得收藏並定期翻閱。",
+      "_mode": "light"
+    }
+  },
+  "Genymobile/scrcpy": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-15": [
+        157800,
+        174,
+        13,
+        "Display and control your Android device",
+        "C"
+      ]
+    },
+    "last_analyzed": "2026-12-15",
+    "analysis": {
+      "one_liner": "scrcpy:以 USB 或 TCP/IP 顯示並控制 Android 裝置的輕量開源工具,免 root、裝置端無需安裝 App。",
+      "summary": "scrcpy 透過 adb 在裝置上啟動小型 server,將畫面與音訊以 H.264/H.265/AV1 串流到電腦端,以 SDL3 顯示並用 FFmpeg 解碼,同時可用鍵盤滑鼠控制裝置。支援錄影、相機鏡像、虛擬顯示器、UHID 模擬鍵鼠等功能,延遲低、畫質高,是 Android 螢幕鏡像領域的標竿專案。",
+      "category": "devtool",
+      "highlights": [
+        "免 root,裝置端僅需開啟 USB 偵錯",
+        "低延遲、高幀率,支援音訊轉發與螢幕錄影",
+        "支援相機鏡像、虛擬顯示器、UHID 實體鍵鼠模擬",
+        "以 C 實作,使用 SDL3 與 FFmpeg,跨 Windows/macOS/Linux",
+        "附有 README、FAQ、man page、shell 自動補全與多篇 doc 文件"
+      ],
+      "use_cases": [
+        "Android App 開發與除錯時在電腦上操作並錄製裝置畫面",
+        "產品展示、教學或直播時投影手機畫面",
+        "自動化測試中鏡像並控制實機",
+        "舊手機或螢幕損壞手機的遠端操作"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 3,
+        "activity": 5,
+        "comment": "程式碼風格一致,錯誤處理與資源釋放嚴謹(如 controller.c 的逐步清理)。app/tests 有 13 個 C 單元測試,涵蓋解析器、序列化、字串與資料結構,但未涵蓋 UI 與串流整合;CI 僅有 release.yml 負責建置發佈。專案持續維護,近期仍有推送。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "app/deps 下的 adb_windows.sh 等腳本會從外部網址(例如 dl.google.com)下載相依套件,並以 SHA256 校驗後解壓,屬建置時行為,使用者宜留意。",
+          "未發現 npm lifecycle 腳本、curl|bash 安裝模式、混淆程式碼或內嵌的大型編碼負載。",
+          "工具本質上透過 adb 取得裝置畫面與控制權限,使用時需開啟 USB 偵錯並授權電腦,屬功能所需,建議只在信任的電腦上授權。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "成熟、穩定且廣受信賴的 Android 鏡像工具,Android 開發者幾乎必備,強烈建議收藏與使用。",
       "_mode": "full"
     }
   }
