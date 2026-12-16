@@ -286,7 +286,7 @@
   },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
@@ -367,6 +367,13 @@
         9,
         "Kronos: A Foundation Model for the Language of Financial Markets",
         "Python"
+      ],
+      "2026-12-16": [
+        49453,
+        76,
+        8,
+        "Kronos: A Foundation Model for the Language of Financial Markets",
+        "Python"
       ]
     },
     "last_analyzed": "2026-12-14",
@@ -407,7 +414,7 @@
       "verdict": "金融時間序列基礎模型領域相當有份量的開源專案,有論文、權重與微調工具,值得量化或時序 AI 研究者關注;但預測結果不應直接視為投資依據。",
       "_mode": "full"
     },
-    "total_days_on_trending": 13,
+    "total_days_on_trending": 14,
     "consecutive_days_on_trending": 1
   },
   "Automattic/harper": {
@@ -829,8 +836,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1063,6 +1070,13 @@
         4,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-16": [
+        348295,
+        953,
+        9,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-06",
@@ -1103,8 +1117,8 @@
       "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
       "_mode": "full"
     },
-    "total_days_on_trending": 34,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 35,
+    "consecutive_days_on_trending": 1
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -1467,8 +1481,8 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-04",
-    "days_on_trending": 17,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-26": [
         261097,
@@ -1764,6 +1778,13 @@
         2,
         "An agentic skills framework & software development methodology that works.",
         "Shell"
+      ],
+      "2026-12-16": [
+        338516,
+        588,
+        6,
+        "An agentic skills framework & software development methodology that works.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-02",
@@ -1803,8 +1824,8 @@
       "verdict": "若你日常使用 Claude Code、Codex 或 Cursor 等 coding agent,這是目前最成熟的流程紀律框架之一,值得安裝試用並研讀其 skills 設計;預設的 Logo 載入遙測可用環境變數關閉。",
       "_mode": "full"
     },
-    "total_days_on_trending": 43,
-    "consecutive_days_on_trending": 17
+    "total_days_on_trending": 44,
+    "consecutive_days_on_trending": 1
   },
   "permissionlesstech/bitchat": {
     "first_seen": "2026-07-26",
@@ -14201,10 +14222,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 11,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 12,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14280,6 +14301,13 @@
         272301,
         671,
         10,
+        "The agent that grows with you",
+        "Python"
+      ],
+      "2026-12-16": [
+        273028,
+        672,
+        3,
         "The agent that grows with you",
         "Python"
       ]
@@ -19570,10 +19598,10 @@
   },
   "heygen-com/hyperframes": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-09-08": [
         45946,
@@ -19614,6 +19642,13 @@
         104206,
         1514,
         1,
+        "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "TypeScript"
+      ],
+      "2026-12-16": [
+        106755,
+        3193,
+        2,
         "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "TypeScript"
       ]
@@ -19712,10 +19747,10 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 6,
-    "consecutive_days_on_trending": 6,
-    "total_days_on_trending": 18,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 7,
+    "consecutive_days_on_trending": 7,
+    "total_days_on_trending": 19,
     "stars_history": {
       "2026-09-08": [
         20834,
@@ -19840,6 +19875,13 @@
         40325,
         1527,
         2,
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "JavaScript"
+      ],
+      "2026-12-16": [
+        41188,
+        968,
+        7,
         "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "JavaScript"
       ]
@@ -20210,10 +20252,10 @@
   },
   "openai/plugins": {
     "first_seen": "2026-09-09",
-    "last_seen": "2026-09-10",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-09-09": [
         5798,
@@ -20226,6 +20268,13 @@
         6198,
         498,
         9,
+        "OpenAI Plugins",
+        "JavaScript"
+      ],
+      "2026-12-16": [
+        9207,
+        106,
+        11,
         "OpenAI Plugins",
         "JavaScript"
       ]
@@ -37037,10 +37086,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -37074,6 +37123,13 @@
         9961,
         601,
         2,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-16": [
+        16068,
+        1685,
+        1,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -38897,10 +38953,10 @@
   },
   "twobirdsfly/Hentai-Park": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-13": [
         9836,
@@ -38920,6 +38976,13 @@
         14964,
         3377,
         7,
+        "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "TypeScript"
+      ],
+      "2026-12-16": [
+        17302,
+        2654,
+        5,
         "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "TypeScript"
       ]
@@ -39134,14 +39197,21 @@
   },
   "horizon-rust/horizon": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-16",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-15": [
         12912,
         85,
+        4,
+        "Minecraft 26.3 rewritten in Rust.",
+        "Rust"
+      ],
+      "2026-12-16": [
+        14002,
+        1216,
         4,
         "Minecraft 26.3 rewritten in Rust.",
         "Rust"
@@ -39330,6 +39400,22 @@
       "star_rating": 5,
       "verdict": "成熟、穩定且廣受信賴的 Android 鏡像工具,Android 開發者幾乎必備,強烈建議收藏與使用。",
       "_mode": "full"
+    }
+  },
+  "danieldaeschle/rusty-teams": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-16": [
+        1876,
+        621,
+        10,
+        "A fast, native Microsoft Teams chat client.",
+        "Rust"
+      ]
     }
   }
 }
