@@ -836,8 +836,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1077,6 +1077,13 @@
         9,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-17": [
+        349608,
+        1313,
+        5,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-06",
@@ -1117,8 +1124,8 @@
       "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
       "_mode": "full"
     },
-    "total_days_on_trending": 35,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 36,
+    "consecutive_days_on_trending": 2
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -19598,10 +19605,10 @@
   },
   "heygen-com/hyperframes": {
     "first_seen": "2026-09-08",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 7,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 8,
     "stars_history": {
       "2026-09-08": [
         45946,
@@ -19649,6 +19656,13 @@
         106755,
         3193,
         2,
+        "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "TypeScript"
+      ],
+      "2026-12-17": [
+        108575,
+        2118,
+        3,
         "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "TypeScript"
       ]
@@ -20252,10 +20266,10 @@
   },
   "openai/plugins": {
     "first_seen": "2026-09-09",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-09-09": [
         5798,
@@ -20275,6 +20289,13 @@
         9207,
         106,
         11,
+        "OpenAI Plugins",
+        "JavaScript"
+      ],
+      "2026-12-17": [
+        10093,
+        620,
+        1,
         "OpenAI Plugins",
         "JavaScript"
       ]
@@ -27427,15 +27448,22 @@
   },
   "jamwithai/production-agentic-rag-course": {
     "first_seen": "2026-10-04",
-    "last_seen": "2026-10-04",
+    "last_seen": "2026-12-17",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-10-04": [
         9403,
         193,
         17,
+        "",
+        "Python"
+      ],
+      "2026-12-17": [
+        10900,
+        173,
+        9,
         "",
         "Python"
       ]
@@ -37086,10 +37114,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -37130,6 +37158,13 @@
         16068,
         1685,
         1,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-17": [
+        17948,
+        2614,
+        6,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -39197,10 +39232,10 @@
   },
   "horizon-rust/horizon": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-15": [
         12912,
@@ -39213,6 +39248,13 @@
         14002,
         1216,
         4,
+        "Minecraft 26.3 rewritten in Rust.",
+        "Rust"
+      ],
+      "2026-12-17": [
+        14817,
+        1040,
+        8,
         "Minecraft 26.3 rewritten in Rust.",
         "Rust"
       ]
@@ -39404,10 +39446,10 @@
   },
   "danieldaeschle/rusty-teams": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-17",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-16": [
         1876,
@@ -39415,6 +39457,93 @@
         10,
         "A fast, native Microsoft Teams chat client.",
         "Rust"
+      ],
+      "2026-12-17": [
+        2611,
+        825,
+        2,
+        "A fast, native Microsoft Teams chat client.",
+        "Rust"
+      ]
+    }
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-17": [
+        71303,
+        753,
+        4,
+        "from vibe coding to agentic engineering - practice makes claude perfect",
+        "HTML"
+      ]
+    }
+  },
+  "Zaneris/passenger": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-17": [
+        1896,
+        523,
+        7,
+        "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "C#"
+      ]
+    }
+  },
+  "vllm-project/vllm-ascend": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-17": [
+        3365,
+        6,
+        10,
+        "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "Python"
+      ]
+    }
+  },
+  "aquasecurity/trivy": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-17": [
+        40487,
+        48,
+        11,
+        "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "Go"
+      ]
+    }
+  },
+  "gofiber/fiber": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-17": [
+        40688,
+        33,
+        12,
+        "⚡️ Express inspired web framework written in Go",
+        "Go"
       ]
     }
   }
