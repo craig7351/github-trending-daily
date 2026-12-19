@@ -836,8 +836,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 3,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 4,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1091,6 +1091,13 @@
         2,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-19": [
+        352062,
+        1243,
+        1,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-06",
@@ -1131,8 +1138,8 @@
       "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
       "_mode": "full"
     },
-    "total_days_on_trending": 37,
-    "consecutive_days_on_trending": 3
+    "total_days_on_trending": 38,
+    "consecutive_days_on_trending": 4
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -1495,8 +1502,8 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-26": [
         261097,
@@ -1806,6 +1813,13 @@
         11,
         "An agentic skills framework & software development methodology that works.",
         "Shell"
+      ],
+      "2026-12-19": [
+        340443,
+        712,
+        8,
+        "An agentic skills framework & software development methodology that works.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-02",
@@ -1845,8 +1859,8 @@
       "verdict": "若你日常使用 Claude Code、Codex 或 Cursor 等 coding agent,這是目前最成熟的流程紀律框架之一,值得安裝試用並研讀其 skills 設計;預設的 Logo 載入遙測可用環境變數關閉。",
       "_mode": "full"
     },
-    "total_days_on_trending": 45,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 46,
+    "consecutive_days_on_trending": 2
   },
   "permissionlesstech/bitchat": {
     "first_seen": "2026-07-26",
@@ -20280,10 +20294,10 @@
   },
   "openai/plugins": {
     "first_seen": "2026-09-09",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-09-09": [
         5798,
@@ -20317,6 +20331,13 @@
         11243,
         1248,
         1,
+        "OpenAI Plugins",
+        "JavaScript"
+      ],
+      "2026-12-19": [
+        12004,
+        1136,
+        3,
         "OpenAI Plugins",
         "JavaScript"
       ]
@@ -29827,10 +29848,10 @@
   },
   "php/php-src": {
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-24",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-10-23": [
         41160,
@@ -29843,6 +29864,13 @@
         41564,
         716,
         2,
+        "The PHP Interpreter",
+        "C"
+      ],
+      "2026-12-19": [
+        41984,
+        24,
+        4,
         "The PHP Interpreter",
         "C"
       ]
@@ -39504,10 +39532,10 @@
   },
   "shanraisshan/claude-code-best-practice": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-17": [
         71303,
@@ -39520,6 +39548,13 @@
         72512,
         1265,
         3,
+        "from vibe coding to agentic engineering - practice makes claude perfect",
+        "HTML"
+      ],
+      "2026-12-19": [
+        73586,
+        1184,
+        7,
         "from vibe coding to agentic engineering - practice makes claude perfect",
         "HTML"
       ]
@@ -39550,10 +39585,10 @@
   },
   "vllm-project/vllm-ascend": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-19",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-17": [
         3365,
@@ -39561,15 +39596,22 @@
         10,
         "Community maintained hardware plugin for vLLM on Huawei Ascend",
         "Python"
+      ],
+      "2026-12-19": [
+        3511,
+        22,
+        12,
+        "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "Python"
       ]
     }
   },
   "aquasecurity/trivy": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-17": [
         40487,
@@ -39582,6 +39624,13 @@
         40809,
         369,
         8,
+        "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "Go"
+      ],
+      "2026-12-19": [
+        41103,
+        323,
+        11,
         "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "Go"
       ]
@@ -39612,10 +39661,10 @@
   },
   "google-gemini/gemini-skills": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-18": [
         5955,
@@ -39623,21 +39672,99 @@
         4,
         "Skills for the Gemini API, SDK and model/agent interactions",
         "Python"
+      ],
+      "2026-12-19": [
+        6581,
+        718,
+        5,
+        "Skills for the Gemini API, SDK and model/agent interactions",
+        "Python"
       ]
     }
   },
   "commaai/openpilot": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-19",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-18": [
         65329,
         218,
         7,
         "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "Python"
+      ],
+      "2026-12-19": [
+        65842,
+        719,
+        6,
+        "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "Python"
+      ]
+    }
+  },
+  "Leonxlnx/cinetic": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-19": [
+        4026,
+        677,
+        2,
+        "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "TypeScript"
+      ]
+    }
+  },
+  "unitycatalog/unitycatalog": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-19": [
+        4020,
+        68,
+        9,
+        "Open, Multi-modal Catalog for Data & AI",
+        "Java"
+      ]
+    }
+  },
+  "fastrepl/anarlog": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-19": [
+        10570,
+        24,
+        10,
+        "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "Rust"
+      ]
+    }
+  },
+  "NVIDIA/physicsnemo": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-19": [
+        3824,
+        38,
+        13,
+        "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
         "Python"
       ]
     }
