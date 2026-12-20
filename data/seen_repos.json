@@ -836,8 +836,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 4,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 5,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1098,6 +1098,13 @@
         1,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-20": [
+        353069,
+        1170,
+        5,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-06",
@@ -1138,8 +1145,8 @@
       "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
       "_mode": "full"
     },
-    "total_days_on_trending": 38,
-    "consecutive_days_on_trending": 4
+    "total_days_on_trending": 39,
+    "consecutive_days_on_trending": 5
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -5634,10 +5641,10 @@
   },
   "antirez/ds4": {
     "first_seen": "2026-08-03",
-    "last_seen": "2026-10-05",
+    "last_seen": "2026-12-20",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-08-03": [
         19998,
@@ -5657,6 +5664,13 @@
         23447,
         211,
         16,
+        "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "C"
+      ],
+      "2026-12-20": [
+        24865,
+        77,
+        9,
         "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "C"
       ]
@@ -12405,10 +12419,10 @@
   },
   "immich-app/immich": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-08-20",
+    "last_seen": "2026-12-20",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-08-18": [
         111163,
@@ -12421,6 +12435,13 @@
         111876,
         128,
         10,
+        "High performance self-hosted photo and video management solution.",
+        "TypeScript"
+      ],
+      "2026-12-20": [
+        122326,
+        165,
+        12,
         "High performance self-hosted photo and video management solution.",
         "TypeScript"
       ]
@@ -29631,16 +29652,23 @@
   },
   "sickn33/agentic-awesome-skills": {
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-21",
+    "last_seen": "2026-12-20",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-10-21": [
         48093,
         83,
         13,
         "AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,600+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.",
+        "Python"
+      ],
+      "2026-12-20": [
+        52163,
+        91,
+        3,
+        "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "Python"
       ]
     },
@@ -39661,10 +39689,10 @@
   },
   "google-gemini/gemini-skills": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-18": [
         5955,
@@ -39679,15 +39707,22 @@
         5,
         "Skills for the Gemini API, SDK and model/agent interactions",
         "Python"
+      ],
+      "2026-12-20": [
+        7096,
+        464,
+        13,
+        "Skills for the Gemini API, SDK and model/agent interactions",
+        "Python"
       ]
     }
   },
   "commaai/openpilot": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-18": [
         65329,
@@ -39702,19 +39737,33 @@
         6,
         "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "Python"
+      ],
+      "2026-12-20": [
+        66204,
+        382,
+        6,
+        "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "Python"
       ]
     }
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-19": [
         4026,
         677,
+        2,
+        "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "TypeScript"
+      ],
+      "2026-12-20": [
+        5329,
+        1319,
         2,
         "Cinematic launch films and motion design from code, directed by your coding agent.",
         "TypeScript"
@@ -39739,10 +39788,10 @@
   },
   "fastrepl/anarlog": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-19": [
         10570,
@@ -39750,21 +39799,115 @@
         10,
         "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "Rust"
+      ],
+      "2026-12-20": [
+        11097,
+        595,
+        7,
+        "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "Rust"
       ]
     }
   },
   "NVIDIA/physicsnemo": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-20",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-19": [
         3824,
         38,
         13,
         "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "Python"
+      ],
+      "2026-12-20": [
+        4130,
+        304,
+        8,
+        "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "Python"
+      ]
+    }
+  },
+  "google/GNM": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-20": [
+        2957,
+        351,
+        1,
+        "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "Python"
+      ]
+    }
+  },
+  "HiveForensics-AI/knolo-core": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-20": [
+        463,
+        21,
+        4,
+        "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "JavaScript"
+      ]
+    }
+  },
+  "0x4m4/hexstrike-ai": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-20": [
+        15752,
+        299,
+        10,
+        "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "Python"
+      ]
+    }
+  },
+  "seemoo-lab/openhaystack": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-20": [
+        14962,
+        128,
+        11,
+        "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "Swift"
+      ]
+    }
+  },
+  "HKUDS/Vibe-Trading": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-20": [
+        40712,
+        78,
+        14,
+        "\"Vibe-Trading: Your Personal Trading Agent\"",
         "Python"
       ]
     }
