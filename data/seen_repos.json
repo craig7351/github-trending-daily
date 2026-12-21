@@ -3668,7 +3668,7 @@
   },
   "1jehuang/jcode": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-08-01",
+    "last_seen": "2026-12-21",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-30": [
@@ -3680,6 +3680,13 @@
         527,
         12,
         "The most RAM efficient harness",
+        "Rust"
+      ],
+      "2026-12-21": [
+        23060,
+        180,
+        5,
+        "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "Rust"
       ]
     },
@@ -3717,7 +3724,7 @@
       "verdict": "效能訴求鮮明且數據詳實,若在意多 session 資源消耗或想嘗試代理人記憶機制,值得一試,但競品眾多、長期穩定性仍待觀察。",
       "_mode": "light"
     },
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "consecutive_days_on_trending": 1
   },
   "grokability/snipe-it": {
@@ -5641,10 +5648,10 @@
   },
   "antirez/ds4": {
     "first_seen": "2026-08-03",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-08-03": [
         19998,
@@ -5671,6 +5678,13 @@
         24865,
         77,
         9,
+        "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "C"
+      ],
+      "2026-12-21": [
+        25047,
+        202,
+        6,
         "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "C"
       ]
@@ -12419,10 +12433,10 @@
   },
   "immich-app/immich": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-08-18": [
         111163,
@@ -12442,6 +12456,13 @@
         122326,
         165,
         12,
+        "High performance self-hosted photo and video management solution.",
+        "TypeScript"
+      ],
+      "2026-12-21": [
+        122975,
+        682,
+        11,
         "High performance self-hosted photo and video management solution.",
         "TypeScript"
       ]
@@ -18116,10 +18137,10 @@
   },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-09-03",
-    "last_seen": "2026-10-27",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 18,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 19,
     "stars_history": {
       "2026-09-03": [
         14721,
@@ -18244,6 +18265,13 @@
         89256,
         2297,
         11,
+        "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "Python"
+      ],
+      "2026-12-21": [
+        131520,
+        659,
+        14,
         "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "Python"
       ]
@@ -21624,10 +21652,10 @@
   },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-09-13",
-    "last_seen": "2026-10-24",
+    "last_seen": "2026-12-21",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-09-13": [
         3598,
@@ -21661,6 +21689,13 @@
         8492,
         226,
         6,
+        "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "Python"
+      ],
+      "2026-12-21": [
+        12964,
+        188,
+        9,
         "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
         "Python"
       ]
@@ -29652,10 +29687,10 @@
   },
   "sickn33/agentic-awesome-skills": {
     "first_seen": "2026-10-21",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-10-21": [
         48093,
@@ -29668,6 +29703,13 @@
         52163,
         91,
         3,
+        "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "Python"
+      ],
+      "2026-12-21": [
+        52784,
+        613,
+        7,
         "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "Python"
       ]
@@ -34899,10 +34941,10 @@
   },
   "ag-ui-protocol/ag-ui": {
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-18",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-11-15": [
         17371,
@@ -34929,6 +34971,13 @@
         19999,
         1445,
         10,
+        "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "TypeScript"
+      ],
+      "2026-12-21": [
+        23346,
+        57,
+        4,
         "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
         "TypeScript"
       ]
@@ -39749,10 +39798,10 @@
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-19": [
         4026,
@@ -39765,6 +39814,13 @@
         5329,
         1319,
         2,
+        "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "TypeScript"
+      ],
+      "2026-12-21": [
+        6886,
+        1369,
+        3,
         "Cinematic launch films and motion design from code, directed by your coding agent.",
         "TypeScript"
       ]
@@ -39788,10 +39844,10 @@
   },
   "fastrepl/anarlog": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-19": [
         10570,
@@ -39804,6 +39860,13 @@
         11097,
         595,
         7,
+        "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "Rust"
+      ],
+      "2026-12-21": [
+        11782,
+        533,
+        10,
         "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "Rust"
       ]
@@ -39834,14 +39897,21 @@
   },
   "google/GNM": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-20": [
         2957,
         351,
+        1,
+        "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "Python"
+      ],
+      "2026-12-21": [
+        4242,
+        1240,
         1,
         "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "Python"
@@ -39850,15 +39920,22 @@
   },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-21",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-20": [
         463,
         21,
         4,
+        "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "JavaScript"
+      ],
+      "2026-12-21": [
+        821,
+        327,
+        2,
         "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "JavaScript"
       ]
@@ -39909,6 +39986,54 @@
         14,
         "\"Vibe-Trading: Your Personal Trading Agent\"",
         "Python"
+      ]
+    }
+  },
+  "google-research/harness2": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-21": [
+        30917,
+        352,
+        8,
+        "",
+        "Python"
+      ]
+    }
+  },
+  "openhackai/OpenHack": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-21": [
+        2956,
+        511,
+        12,
+        "The #1 Open Source Pentest Harness",
+        "TypeScript"
+      ]
+    }
+  },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-21": [
+        936,
+        42,
+        13,
+        "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "Assembly"
       ]
     }
   }
