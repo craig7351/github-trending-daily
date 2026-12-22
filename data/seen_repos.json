@@ -2077,8 +2077,8 @@
   },
   "affaan-m/ECC": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-11-19",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-26": [
         233308,
@@ -2266,6 +2266,13 @@
         15,
         "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "JavaScript"
+      ],
+      "2026-12-22": [
+        326318,
+        616,
+        9,
+        "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "JavaScript"
       ]
     },
     "last_analyzed": "2026-11-18",
@@ -2306,8 +2313,8 @@
       "verdict": "想系統化強化 Claude Code / Codex 工作流的人值得關注,內容龐大且維護活躍。建議先挑選需要的 skills 與 hooks,不要一次全部安裝。",
       "_mode": "full"
     },
-    "total_days_on_trending": 28,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 29,
+    "consecutive_days_on_trending": 1
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-07-27",
@@ -3668,8 +3675,8 @@
   },
   "1jehuang/jcode": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-30": [
         13456,
@@ -3686,6 +3693,13 @@
         23060,
         180,
         5,
+        "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "Rust"
+      ],
+      "2026-12-22": [
+        23440,
+        442,
+        10,
         "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "Rust"
       ]
@@ -3724,8 +3738,8 @@
       "verdict": "效能訴求鮮明且數據詳實,若在意多 session 資源消耗或想嘗試代理人記憶機制,值得一試,但競品眾多、長期穩定性仍待觀察。",
       "_mode": "light"
     },
-    "total_days_on_trending": 3,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 4,
+    "consecutive_days_on_trending": 2
   },
   "grokability/snipe-it": {
     "first_seen": "2026-07-30",
@@ -8138,10 +8152,10 @@
   },
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-08-10",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-22",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-08-10": [
         61192,
@@ -8175,6 +8189,13 @@
         71598,
         256,
         4,
+        "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "Python"
+      ],
+      "2026-12-22": [
+        78145,
+        137,
+        14,
         "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
         "Python"
       ]
@@ -18137,10 +18158,10 @@
   },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 19,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 20,
     "stars_history": {
       "2026-09-03": [
         14721,
@@ -18272,6 +18293,13 @@
         131520,
         659,
         14,
+        "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "Python"
+      ],
+      "2026-12-22": [
+        133163,
+        1640,
+        4,
         "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "Python"
       ]
@@ -32848,10 +32876,10 @@
   },
   "scenario-labs/skills": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-06",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-11-05": [
         2439,
@@ -32864,6 +32892,13 @@
         3058,
         667,
         11,
+        "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "Python"
+      ],
+      "2026-12-22": [
+        5685,
+        115,
+        8,
         "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "Python"
       ]
@@ -39798,10 +39833,10 @@
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-19": [
         4026,
@@ -39821,6 +39856,13 @@
         6886,
         1369,
         3,
+        "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "TypeScript"
+      ],
+      "2026-12-22": [
+        8851,
+        1926,
+        1,
         "Cinematic launch films and motion design from code, directed by your coding agent.",
         "TypeScript"
       ]
@@ -39844,10 +39886,10 @@
   },
   "fastrepl/anarlog": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-19": [
         10570,
@@ -39867,6 +39909,13 @@
         11782,
         533,
         10,
+        "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "Rust"
+      ],
+      "2026-12-22": [
+        12543,
+        793,
+        5,
         "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "Rust"
       ]
@@ -39897,10 +39946,10 @@
   },
   "google/GNM": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-20": [
         2957,
@@ -39915,15 +39964,22 @@
         1,
         "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "Python"
+      ],
+      "2026-12-22": [
+        6660,
+        1839,
+        2,
+        "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "Python"
       ]
     }
   },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-20": [
         463,
@@ -39936,6 +39992,13 @@
         821,
         327,
         2,
+        "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "JavaScript"
+      ],
+      "2026-12-22": [
+        1199,
+        471,
+        12,
         "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "JavaScript"
       ]
@@ -39975,15 +40038,22 @@
   },
   "HKUDS/Vibe-Trading": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-20": [
         40712,
         78,
         14,
+        "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "Python"
+      ],
+      "2026-12-22": [
+        41705,
+        311,
+        6,
         "\"Vibe-Trading: Your Personal Trading Agent\"",
         "Python"
       ]
@@ -40007,15 +40077,22 @@
   },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-22",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-21": [
         2956,
         511,
         12,
+        "The #1 Open Source Pentest Harness",
+        "TypeScript"
+      ],
+      "2026-12-22": [
+        4091,
+        1134,
+        3,
         "The #1 Open Source Pentest Harness",
         "TypeScript"
       ]
@@ -40034,6 +40111,70 @@
         13,
         "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
         "Assembly"
+      ]
+    }
+  },
+  "NVIDIA/garak": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-22": [
+        11894,
+        678,
+        7,
+        "the LLM vulnerability scanner",
+        "Python"
+      ]
+    }
+  },
+  "HuskerMinion/techo5": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-22": [
+        1722,
+        159,
+        11,
+        "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "Go"
+      ]
+    }
+  },
+  "deepseek-ai/3FS": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-22": [
+        11603,
+        396,
+        13,
+        "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "C++"
+      ]
+    }
+  },
+  "MengTo/Skills": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-22": [
+        12454,
+        505,
+        15,
+        "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "HTML"
       ]
     }
   }
