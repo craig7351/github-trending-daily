@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-23",
+    "analyzed": 10,
+    "cached": 0,
+    "deferred": 10,
+    "top_name": "google/GNM",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-22",
     "analyzed": 0,
     "cached": 0,

@@ -1314,8 +1314,8 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-11-18",
-    "days_on_trending": 5,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-26": [
         12965,
@@ -1416,47 +1416,54 @@
         3,
         "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "Go"
+      ],
+      "2026-12-23": [
+        59995,
+        63,
+        9,
+        "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "Go"
       ]
     },
-    "last_analyzed": "2026-11-14",
+    "last_analyzed": "2026-12-23",
     "analysis": {
-      "one_liner": "阿里巴巴開源的 AI 程式碼審查 CLI,結合確定性流程與 LLM Agent,產出行級精準的 review 評論。",
-      "summary": "Open Code Review(ocr)源自阿里內部的 AI code review 助手,以 Go 撰寫。它讀取 Git diff,將相關檔案打包成子 Agent 並行審查,Agent 可讀檔、搜尋程式庫取得上下文,並由獨立的定位與反思模組校正評論位置與內容。支援 OpenAI/Anthropic 相容端點,並提供 Claude Code、Codex、Cursor、Kimi 等外掛與 GitHub Action、ACP 轉接層。",
+      "one_liner": "阿里巴巴開源的 AI 程式碼審查 CLI,以確定性流程搭配 LLM Agent,產出行級審查意見。",
+      "summary": "Open Code Review(指令為 `ocr`)以 Go 撰寫,讀取 Git diff 或完整檔案,由可自行設定的 LLM 透過工具呼叫取得上下文,再產出行級審查意見。它用工程邏輯處理檔案挑選、分組、規則比對與留言定位,目的是改善通用型 Agent 審查時常見的漏看檔案、行號飄移與品質不穩。另提供委派模式,讓現有的 coding agent 自行審查,OCR 端不需另外設定 API 金鑰。",
       "category": "devtool",
       "highlights": [
-        "混合架構:檔案選擇、打包、規則比對由確定性程式負責,Agent 只負責動態決策與上下文檢索,避免純 Skill 式審查漏檔與行號漂移",
-        "README 自述在 AACR-Bench(200 個真實 PR、10 種語言)上,相同模型下 Precision/F1 高於通用 Agent,token 用量約 1/9(屬官方自述數據)",
-        "多平台整合:npm 全域安裝、Claude Code/Codex/Cursor/Kimi 外掛、GitHub Action、IDE 擴充(VS Code、IDEA)與 ACP 轉接",
-        "工程成熟度高:Go 測試檔超過 340 個、14 個 CI workflow(含 CodeQL、action pin 驗證),標示 OpenSSF Gold",
-        "install.sh 安裝流程會比對 sha256 校驗,並提供多語系文件與官網"
+        "混合架構:檔案挑選、相關檔案分組與規則比對由確定性流程負責,動態取得上下文交給 Agent,各分組以獨立 context 的子代理審查",
+        "除了 diff 審查(工作區、分支區間、單一 commit),也支援 `ocr scan` 整檔掃描,中斷的工作階段可續跑",
+        "支援 Claude Code、Codex、Cursor 等代理的 Skills 與外掛,並提供 CI/CD 整合、SARIF 輸出與 MCP 擴充",
+        "抽樣的檔案讀取程式碼有防路徑穿越與符號連結跳脫、避免開啟具名管道、git 參數加上 `--end-of-options` 等防護",
+        "OpenTelemetry 遙測預設關閉,需自行啟用"
       ],
       "use_cases": [
-        "在 CI/PR 流程中自動產生行級 code review 評論",
-        "在本機以 ocr review 於提交前審查 workspace 或分支差異",
-        "用 ocr scan 稽核不熟悉的程式庫或無 diff 的目錄",
-        "在 Claude Code 等編碼 Agent 內以外掛或委派模式整合審查"
+        "在 CI 流程中對 PR/MR 自動產生行級審查意見",
+        "開發者提交前,在本機檢查已暫存與未暫存的變更",
+        "接手陌生程式庫時,用整檔掃描稽核特定目錄",
+        "已訂閱 coding agent 的團隊,用委派模式套用固定的審查流程與規則"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件完整(多語系 README、官網、CONTRIBUTING、GOVERNANCE、SECURITY、ASSURANCE_CASE、ROADMAP)。測試檔數量龐大(cmd 與 acp 下共 340 個以上 *_test.go,另有 JS 測試),CI 涵蓋多個 workflow。最近推送為 2026-11-13,維護活躍。本次未深入逐一閱讀核心原始碼,品質判斷主要依據專案結構、測試與 CI 配置。"
+        "comment": "README 清楚,另有完整文件站與多語版本。Go 單元測試與端對端測試檔案數量很多,涵蓋主要模組;CI 包含多條工作流程與 CodeQL。最後推送為分析前一天,維護活躍。以上僅為靜態閱讀與抽樣,未實際執行測試;README 中的基準成效為專案方自行公布,建議用自家程式庫驗證。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "package.json 定義 postinstall(node scripts/install.js),安裝 npm 套件時會執行;腳本僅允許 HTTPS 下載,從 GitHub Releases 取得對應平台的二進位檔,並設有 sha256sum.txt 校驗設定,同時提供各平台的 optionalDependencies 套件",
-          "README 與 install.sh 註解提供 curl -fsSL https://open-codereview.ai/install.sh | sh 以及 Windows 的 irm ... | iex 安裝方式,屬常見模式;install.sh 會下載 release 二進位並比對 sha256,同時也建議使用者先下載檢視再執行",
-          "install.sh 支援 OCR_GITHUB_MIRROR 環境變數,指定後會從第三方鏡像網域下載,腳本已警告其校驗完整性無法保證,使用者若設定需自行留意",
-          "工具本身會把程式碼 diff 與檔案內容送往使用者設定的 LLM 端點,使用前宜確認所選供應商的資料政策"
+          "透過 npm 安裝時,背景更新機制預設啟用:執行 `ocr` 時(間隔約 18 分鐘)會查詢 npm registry,有新版即自動執行 `npm i -g` 升級。安裝文件有說明,可設定 `OCR_NO_UPDATE` 停用;重視版本鎖定或供應鏈管控的環境建議停用。",
+          "npm 的 `postinstall` 腳本在平台套件未提供執行檔時,會從 GitHub Releases 下載二進位檔並比對 SHA-256;校驗檔與執行檔來自同一發布來源。",
+          "文件提供 `curl | sh` 與 `irm | iex` 安裝方式。`install.sh` 會驗證校驗碼,安裝目錄不可寫入時會使用 sudo;若設定 `OCR_GITHUB_MIRROR`,二進位檔與校驗檔都改由該鏡像下載,腳本會顯示警告。",
+          "原生審查模式會將變更檔案及 Agent 讀取的程式碼內容送往所設定的 LLM 端點,審查私有程式碼前應確認資料政策。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "架構設計務實、工程品質與文件都相當完整的 AI code review 工具,對有 CI 審查或 Agent 整合需求的團隊值得優先試用;效能數據為官方自述,建議自行以內部程式碼驗證。",
+      "star_rating": 5,
+      "verdict": "值得關注:工程紮實、測試完整,確定性流程搭配 Agent 的設計很值得 AI 研發人員參考;導入公司環境前,建議先關閉自動更新並確認 LLM 端點的資料政策。",
       "_mode": "full"
     },
-    "total_days_on_trending": 16,
-    "consecutive_days_on_trending": 5
+    "total_days_on_trending": 17,
+    "consecutive_days_on_trending": 1
   },
   "anthropics/claude-cookbooks": {
     "first_seen": "2026-07-26",
@@ -3675,8 +3682,8 @@
   },
   "1jehuang/jcode": {
     "first_seen": "2026-07-30",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 3,
     "stars_history": {
       "2026-07-30": [
         13456,
@@ -3700,6 +3707,13 @@
         23440,
         442,
         10,
+        "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "Rust"
+      ],
+      "2026-12-23": [
+        23746,
+        338,
+        12,
         "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "Rust"
       ]
@@ -3738,8 +3752,8 @@
       "verdict": "效能訴求鮮明且數據詳實,若在意多 session 資源消耗或想嘗試代理人記憶機制,值得一試,但競品眾多、長期穩定性仍待觀察。",
       "_mode": "light"
     },
-    "total_days_on_trending": 4,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 5,
+    "consecutive_days_on_trending": 3
   },
   "grokability/snipe-it": {
     "first_seen": "2026-07-30",
@@ -7467,10 +7481,10 @@
   },
   "google/skills": {
     "first_seen": "2026-08-09",
-    "last_seen": "2026-11-08",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-08-09": [
         16924,
@@ -7513,44 +7527,50 @@
         3,
         "Agent Skills for Google products and technologies",
         "Python"
+      ],
+      "2026-12-23": [
+        26734,
+        117,
+        5,
+        "Agent Skills for Google products and technologies",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-11-06",
+    "last_analyzed": "2026-12-23",
     "analysis": {
+      "one_liner": "Google 官方的 Agent Skills 集合，讓 AI 代理學會正確操作 Google Cloud、Ads、Analytics 等產品。",
+      "summary": "這個儲存庫收錄 200 多個 Agent Skills（SKILL.md、參考文件與輔助腳本），涵蓋 GKE、BigQuery、Agent Platform、資安營運與廣告 SDK 等主題，也打包了含 MCP 伺服器的外掛。它要解決的是通用程式代理缺乏 Google 產品最新操作知識與除錯流程的問題，可用 `npx skills add google/skills` 挑選安裝。",
       "category": "ai-ml",
-      "one_liner": "Google 官方的 Agent Skills 集合,涵蓋 Google Cloud、GKE、BigQuery、Ads、SecOps 等上百項產品技能,可讓 Claude Code、Codex 等 AI 代理直接載入。",
-      "summary": "google/skills 是 Google 官方維護的 Agent Skills 倉庫,每個技能由 SKILL.md、references 文件與部分輔助 Python/Shell 腳本組成,讓 AI 代理能正確操作 Google 產品,減少 gcloud 指令與 API 的幻覺。可透過 `npx skills add google/skills` 安裝,也提供 Claude Code、Codex、Antigravity 的 plugin marketplace 設定。",
       "highlights": [
-        "涵蓋範圍極廣:GKE、BigQuery、Spanner、Cloud Run、Gemini/Agent Platform、SecOps、Ads SDK、Well-Architected Framework 等上百個技能",
-        "gcloud 技能內建防護:強制先執行 `gcloud help <leaf>` 驗證語法、強制 --dry-run、--quiet 與資料縮減旗標,並列出禁止自動執行的危險指令清單(IAM、delete、billing、kms 等)",
-        "同時提供 Claude Code(.claude-plugin)、Codex、Antigravity 的 plugin marketplace 與 MCP 設定,跨代理工具相容",
-        "許多技能附帶輔助腳本與對應單元測試(如 agent-platform-alert-configuration、assuredworkloads-frameworks-navigator)",
-        "Apache-2.0 授權,Google 官方背書,上榜首日即約 22k stars"
+        "涵蓋面很廣：AI/ML、GKE、資料庫、資安、可觀測性、廣告 SDK 與 Well-Architected 框架都有對應技能",
+        "除了操作教學，也有大量情境式除錯手冊，例如 GKE TPU/GPU 節點異常、slice 建立失敗與容量不足",
+        "支援 Claude Code、Codex、Antigravity CLI 等代理工具，外掛內附 Google 的遠端 MCP 伺服器設定",
+        "部分技能附有 Python／Shell 腳本與單元測試，不只是 Markdown 說明",
+        "每週排程的 CI 會檢查文件連結，並自動分類 404 與提出修正建議"
       ],
       "use_cases": [
-        "讓 Claude Code 或其他代理在 GCP 上安全地產生與執行 gcloud 指令",
-        "建立 GKE / BigQuery / Cloud SQL 的營運、疑難排解與成本優化自動化流程",
-        "參考 Google 官方 SKILL.md 寫法,設計自家企業的 Agent Skills",
-        "在 SecOps 或 IAM 場景中以代理輔助告警分流、威脅獵捕與權限診斷"
+        "讓程式代理協助部署、調校與排查 Google Cloud 上的 AI/ML 工作負載（Agent Platform、GKE 推論與 TPU）",
+        "團隊以代理輔助處理 GCP 維運，例如 IAM、告警設定、日誌查詢與成本分析",
+        "自行撰寫內部 Agent Skills 時，作為結構與寫法的參考範本"
       ],
       "quality": {
         "docs": 4,
-        "tests": 3,
+        "tests": 2,
         "activity": 5,
-        "comment": "README 有完整技能索引、安裝與更新說明,各技能文件結構一致且內容紮實(gcloud SKILL.md 規則明確)。部分腳本有 *_test.py,但並非全面覆蓋;CI 僅見連結檢查(link-checker)工作流,沒有測試的 CI。最近仍持續推送,更新頻繁。"
+        "comment": "README 安裝說明清楚並附完整技能索引；抽查的腳本有授權標頭、docstring 與清楚的結構。部分腳本附有 *_test.py，但 .github/workflows 中只看到連結檢查，沒有執行測試的 CI。最近推送時間為 2026-12-22，維護活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "技能目錄中含有多個 Shell 與 Python 腳本(如 apigee-agent-gateway-governance 的 deploy_proxy.sh、teardown_vector_search.sh),會呼叫 gcloud 並對 GCP 資源進行部署或移除;代理執行前建議先檢視內容並確認專案與權限範圍",
-          "plugin 的 .mcp.json 會連線至 https://developerknowledge.googleapis.com/mcp,並從環境變數 DEVELOPERKNOWLEDGE_API_KEY 讀取 API 金鑰,屬 Google 官方網域;使用者需自行管理該金鑰",
-          "產生 .gitmodules 引用多個 GoogleCloudPlatform 組織下的外部 plugin 子模組,拉取子模組時會引入其他倉庫內容,需另行信任評估",
-          "安裝方式為 `npx skills add google/skills`,會透過 npm 下載並執行第三方 CLI 工具(skills),屬常見做法,使用者應知悉",
-          "未發現混淆程式碼、內嵌大型 base64 內容或 install-time 生命週期腳本"
+          "gcloud 技能的 attribution.md 要求代理在執行 gcloud、REST 或 MCP 指令時加上使用來源標記（環境變數或 User-Agent）；文件說明標記只含技能名稱與版本、不含使用者資料，使用者可要求停用",
+          "Genkit 相關技能文件提供 `curl -sL cli.genkit.dev | bash` 的安裝方式，會下載並直接執行遠端腳本",
+          "部分技能指示使用未鎖定版本的遠端套件，例如 `npx -y firebase-tools@latest`，以及從 GitHub 以 `pipx install git+...` 安裝 Google Ads MCP",
+          "agent-platform-deploy 的 config_gcloud_cli.sh 會建立並切換本機的 gcloud 設定檔，執行後需留意目前作用中的專案與帳號",
+          "外掛設定會連線到 Google 的遠端 MCP 伺服器（*.googleapis.com）；另有多個以 git submodule 引用的外部外掛儲存庫，其內容不在本次檢視範圍"
         ]
       },
       "star_rating": 4,
-      "verdict": "Google 官方出品、內容量大且品質整齊的 Agent Skills 資源庫,對使用 GCP 搭配 AI 代理的工程師很值得收藏;gcloud 防護規則更是可借鏡的範本。",
+      "verdict": "如果你在用 Google Cloud 或 Gemini 平台開發 AI，很值得挑選需要的技能安裝；不用 Google 生態系的話，仍可當作撰寫 Agent Skills 的參考。",
       "_mode": "full"
     }
   },
@@ -22739,10 +22759,10 @@
   },
   "earendil-works/pi": {
     "first_seen": "2026-09-16",
-    "last_seen": "2026-10-04",
+    "last_seen": "2026-12-23",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-09-16": [
         105712,
@@ -22762,6 +22782,13 @@
         112159,
         408,
         14,
+        "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "TypeScript"
+      ],
+      "2026-12-23": [
+        128540,
+        321,
+        16,
         "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "TypeScript"
       ]
@@ -39833,10 +39860,10 @@
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-19": [
         4026,
@@ -39865,6 +39892,13 @@
         1,
         "Cinematic launch films and motion design from code, directed by your coding agent.",
         "TypeScript"
+      ],
+      "2026-12-23": [
+        10445,
+        1949,
+        19,
+        "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "TypeScript"
       ]
     }
   },
@@ -39886,10 +39920,10 @@
   },
   "fastrepl/anarlog": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-19": [
         10570,
@@ -39916,6 +39950,13 @@
         12543,
         793,
         5,
+        "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "Rust"
+      ],
+      "2026-12-23": [
+        13267,
+        802,
+        15,
         "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "Rust"
       ]
@@ -39946,10 +39987,10 @@
   },
   "google/GNM": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-20": [
         2957,
@@ -39971,7 +40012,48 @@
         2,
         "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "Python"
+      ],
+      "2026-12-23": [
+        8214,
+        2312,
+        2,
+        "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "Google 開源的參數化 3D 人體模型生態系,涵蓋高擬真頭部模型、全身模型預覽版,以及單目影像重建工具。",
+      "summary": "GNM(Generative aNthropometric Model)是一套參數化統計 3D 人體模型(3DMM),用於電腦視覺、圖學與生成式 AI 中的人體幾何與外觀表示。目前釋出 GNM Head、GNM Body 預覽版,以及可將 RGB 影像或單目影片轉為 3D 頭部網格的 GNM Head Prediction,採 Apache 2.0 授權,可商用。",
+      "category": "ai-ml",
+      "highlights": [
+        "GNM Head 包含可控制的皮膚、眼球、牙齒與舌頭幾何,並支援語意參數取樣,另有技術報告(arXiv 2607.23687)",
+        "GNM Body 預覽版整合全身、頭部與雙手,將骨架與軟組織身分特徵解耦,支援表情與關節姿勢",
+        "形狀模型支援 NumPy、JAX、PyTorch、TensorFlow 四種後端",
+        "感知套件可從不受限的 RGB 影像或單目影片擬合出具表情的 3D 頭部網格",
+        "Apache 2.0 寬鬆授權,README 明示非商業與商業用途皆適用"
+      ],
+      "use_cases": [
+        "數位人與虛擬分身的臉部、身體建模與動畫製作",
+        "從單張照片或影片進行 3D 臉部重建與表情追蹤研究",
+        "以參數化取樣產生合成人體資料,供電腦視覺模型訓練",
+        "需要可商用授權人體模型的 AR/VR 或遊戲產品原型開發"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,涵蓋套件說明、各平台安裝前置需求與引用格式。本次僅依 README 評估,未檢視程式碼;README 顯示有 Linux、macOS、Windows 的 CI 與 Lint 徽章,但無法確認測試覆蓋程度。最近推送於 2026-12-21,近期持續發布新元件,熱度高。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "安裝方式為 git clone 後執行 pip install -e \".[all]\",README 未出現 curl | bash 類的遠端指令執行方式;本次未進行原始碼層級審查。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "做數位人、臉部重建或 3D 人體研究的團隊值得立即關注,可商用授權是一大優勢;全身模型仍為預覽版,且需 Python 3.12 以上。",
+      "_mode": "light"
     }
   },
   "HiveForensics-AI/knolo-core": {
@@ -40038,10 +40120,10 @@
   },
   "HKUDS/Vibe-Trading": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-20": [
         40712,
@@ -40056,15 +40138,60 @@
         6,
         "\"Vibe-Trading: Your Personal Trading Agent\"",
         "Python"
+      ],
+      "2026-12-23": [
+        42422,
+        838,
+        6,
+        "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "以自然語言驅動的金融研究與交易 AI Agent，整合多市場回測、模擬交易、券商連接器與 MCP。",
+      "summary": "Vibe-Trading 是 HKUDS 開發的 Python 專案（搭配 FastAPI 後端與 React 前端），讓使用者用對話方式完成策略研究、回測、因子分析與模擬交易。它把分散的資料源、各市場交易規則與 LLM Agent 整合在同一套 CLI、Web 與 MCP 介面中。",
+      "category": "ai-ml",
+      "highlights": [
+        "回測引擎涵蓋中國 A 股、台股、韓股、印度、加密貨幣、外匯、期貨與選擇權等市場",
+        "提供 CLI、Web UI、REST API 與 MCP server 多種使用方式，可接到既有的 Agent 工作流程",
+        "agent/tests 下有超過 1,000 個測試檔，CI 包含 Linux、macOS、Windows 的雜湊鎖定依賴檢查",
+        "對 LLM 產生的策略程式設有 AST 驗證、精簡環境變數與子程序隔離；Docker 設定採唯讀檔案系統、移除多數權限，且只綁定本機埠",
+        "更新非常頻繁，README 附技術報告（arXiv）與七種語言版本"
+      ],
+      "use_cases": [
+        "用自然語言快速驗證交易想法並回測，包含台股策略",
+        "研究金融領域 Agent 的工具載入、記憶與多 Agent 協作設計",
+        "透過 MCP 為現有的 AI Agent 加上市場資料與回測能力",
+        "策略上線前以模擬帳戶或影子帳戶追蹤後續表現"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件完整，有多語系 README、分主題指南與安全政策；測試數量多，並有多個 CI 工作流程，本次未實際執行測試。抽查的回測設定驗證、Docker 與相依套件設定寫得嚴謹，註解清楚交代設計理由。功能面廣且改版快，採用時建議固定版本並留意變更紀錄。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "回測與模擬交易會在本機以 exec 執行使用者或 LLM 產生的 Python 策略程式（agent/backtest/runner.py、agent/src/paper/matching/strategy_exec.py）。程式有 AST 驗證與環境隔離，但 SECURITY.md 仍提醒子程序可連網，執行前應先檢視策略內容",
+          "Docker 映像預設以非 root 身分執行；docker-compose.yml 註解說明此情況下無法切換到 vibe-sandbox 帳號，改以 Landlock 限制。實際隔離效果會受主機環境影響",
+          "Hooks 功能會以 shell=True 執行 hooks.json 中設定的指令，並帶入完整環境變數（agent/src/product/resources/hooks.py），只應放入自己信任的指令",
+          "專案含券商連接器與實盤相關功能，.env 中會放 LLM 與券商金鑰；對外開放 8899 埠前應設定 API_AUTH_KEY",
+          "本次僅抽查部分檔案；在搜尋範圍內未發現 curl 直接接 shell 的安裝方式、npm 安裝生命週期腳本或長串 base64 內容"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注：工程完成度高、支援台股回測，適合研究金融 Agent 架構；若要接真實券商帳戶，請先在隔離環境以模擬模式充分驗證。",
+      "_mode": "full"
     }
   },
   "google-research/harness2": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-21": [
         30917,
@@ -40072,15 +40199,58 @@
         8,
         "",
         "Python"
+      ],
+      "2026-12-23": [
+        32444,
+        510,
+        8,
+        "",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "Google 研究團隊發布的「遞迴代理 harness 優化」框架:不改模型權重,讓 agent 的提示詞、工具、記憶等周邊系統自行迭代改良。",
+      "summary": "Harness² 是隨 arXiv 論文發布的研究程式碼,目標是讓 agent 面對設計階段沒看過的任務時,也能改良自己的 harness。任務層級以「提案、試跑、組合」流程,在沒有標準答案回饋下比較執行結果並改良;跨任務層級則累積採用過的 harness 與經驗。支援 OpenCode 與 Codex 執行器,以及 JobBench、LAB、WorkBuddy-Bench 三套基準。",
+      "category": "ai-ml",
+      "highlights": [
+        "開放八種可編輯的 harness 元件:系統提示詞、護欄、記憶、工具說明、子代理、技能、腳本與外掛",
+        "提供平行(探索較廣)與循序(改良較深)兩種遞迴模式,預算以 --k 控制",
+        "README 宣稱單步即可讓 GLM-5 與 Gemini 3.5 Flash 在三套基準上超越原始 harness,例如 WorkBuddy-Bench 最多提升 11.5 分(作者自述,本次未重現)",
+        "內建免模型憑證的本機 demo(harness2-demo),可先了解流程",
+        "程式中有防止評分結果與答案外洩到改良階段的檢查,外部依賴固定在指定 commit"
+      ],
+      "use_cases": [
+        "研究 agent harness 自動優化或自我改良方法",
+        "在 JobBench、LAB、WorkBuddy-Bench 上重現論文或做基準比較",
+        "參考「提案、試跑、組合」的對比式改良流程,套用到自家 agent 系統"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 3,
+        "activity": 3,
+        "comment": "README 與 docs/ 下的安裝、基準、實驗指南清楚,也主動說明網路存取與成本風險。抽看的核心程式具型別註記與完整 docstring,錯誤處理細緻。tests/ 有 15 個測試檔,偏重失敗情境與回歸,但未看到 CI 設定。最後推送日為 2026-11-02,屬論文配套程式碼。需 Linux、Python 3.12、Node.js、Google Cloud,完整重現門檻偏高。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "執行器以略過權限確認與停用沙箱的參數啟動 agent CLI(如 --dangerously-bypass-approvals-and-sandbox、--dangerously-skip-permissions),README 也註明執行器網路存取不受限;建議在隔離的虛擬機或容器中執行,且避免放置敏感資料與憑證",
+          "harness2-setup 會從外部下載基準工具、npm 套件與 Hugging Face 資料集,並套用專案內的修補檔;所讀的 git 依賴流程固定在指定 commit,資料集則取執行當下的最新版本並記錄版號",
+          "WorkBuddy 的 OpenCode Dockerfile 於建置時透過 npm 安裝套件(含 postinstall),並以 curl 下載 ripgrep 壓縮檔,該步驟未見校驗碼比對",
+          "harness2-bridge 預設只綁定 127.0.0.1;文件指示 WorkBuddy 搭配 Codex 時改綁 0.0.0.0,雖有隨機金鑰保護,仍建議用防火牆限制來源"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "做 agent harness 或自我改良研究的人值得細讀;只想拿來即用的話,環境與 API 成本門檻較高,且應在隔離環境執行。",
+      "_mode": "full"
     }
   },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-21": [
         2956,
@@ -40095,7 +40265,53 @@
         3,
         "The #1 Open Source Pentest Harness",
         "TypeScript"
+      ],
+      "2026-12-23": [
+        5010,
+        1089,
+        10,
+        "The #1 Open Source Pentest Harness",
+        "TypeScript"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "在本機執行的 AI 資安掃描器,結合原始碼審查與 Docker 沙箱內的網站滲透測試,並提供瀏覽器儀表板與 CLI。",
+      "summary": "OpenHack 用你自己的 AI 供應商(OpenAI、Anthropic、Morph、相容端點,或 Codex/Claude Code 訂閱)掃描原始碼,並可對已授權的網站做滲透測試。它讓多個代理分工審查、質疑並驗證每個發現,再產生 PoC,藉此減少單次 LLM 掃描的雜訊;掃描紀錄與發現存放在本機,但需要的原始碼片段會送到所選的 AI 供應商。",
+      "category": "security",
+      "highlights": [
+        "原始碼掃描與黑箱滲透測試合一,發現需經獨立代理驗證或重現,並附 PoC",
+        "滲透測試沙箱設計扎實:內部網路加出口代理白名單、移除所有 capabilities、唯讀檔案系統、非 root 使用者",
+        "支援多種模型來源,含本機 vLLM、Ollama 與 Codex/Claude Code 訂閱(訂閱目前只能做原始碼掃描,不能滲透測試)",
+        "提供單一執行檔,下載會驗證 SHA-256,macOS 版本經簽章與公證,並可設定花費上限",
+        "非破壞性模式下以程式規則拒絕刪表、關機等指令,並在請求中加上可辨識的 engagement 標頭"
+      ],
+      "use_cases": [
+        "開發團隊在發版前對自家程式碼做 AI 輔助安全審查",
+        "對自有或已取得授權的測試環境執行自動化滲透測試",
+        "研究多代理分工、交叉驗證與沙箱隔離的 agent harness 設計",
+        "以 --fail-on 結束碼將掃描整合進腳本流程"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 詳盡,清楚交代資料流向、遙測與限制。TypeScript 與 Python 引擎都有大量測試,CI 在 Linux 與 macOS 跑型別檢查、測試、建置與相依稽核;但在 .github 工作流程中沒有找到 pytest,Python 引擎測試似乎未納入 CI。抽查的程式碼結構清楚、註解說明設計理由,錯誤處理周延。最近一次推送為 2026-12-22。本評估僅閱讀程式碼,未實際執行或驗證偵測效果。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "滲透測試的 runner 容器會掛載主機的 /var/run/docker.sock 以管理其他容器,該容器等同擁有主機 Docker 的高權限;代理執行指令的容器本身則有多項隔離限制",
+          "README 建議以 curl -fsSL https://install.openhack.com | sh 安裝;倉庫內的 install.sh 僅從 GitHub Releases 下載,並比對 SHA-256 後安裝到使用者目錄,不需 sudo。實際由該網址提供的內容建議自行先檢視",
+          "獨立執行檔版本預設會在安裝與更新時向 telemetry.openhack.com 傳送版本、作業系統、處理器類型與隨機 ID,可用 OPENHACK_TELEMETRY=0、DO_NOT_TRACK=1 或設定關閉",
+          "儲存的 API 金鑰以明文放在本機 credentials.json(在支援的系統上限制為擁有者可讀)",
+          "掃描時必要的原始碼片段與路徑會送往所選的遠端 AI 供應商,敏感專案應先設定 .openhackignore 或改用本機模型端點",
+          "非破壞性防護以正規表示式比對指令,無法涵蓋所有破壞性手法;請僅對已授權且建議為非正式環境的目標測試"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:工程品質與沙箱設計都有參考價值,適合做 AI 資安與 agent harness 研究;導入前請留意 Docker socket 權限、資料外送與 AGPL-3.0 授權義務。",
+      "_mode": "full"
     }
   },
   "ZigZagBoi1/V14.00-v14.23-Research": {
@@ -40116,10 +40332,10 @@
   },
   "NVIDIA/garak": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-22": [
         11894,
@@ -40127,7 +40343,50 @@
         7,
         "the LLM vulnerability scanner",
         "Python"
+      ],
+      "2026-12-23": [
+        12525,
+        1025,
+        7,
+        "the LLM vulnerability scanner",
+        "Python"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "NVIDIA 開源的 LLM 弱點掃描器,用大量探針對模型或 LLM 應用做自動化紅隊測試。",
+      "summary": "garak 是命令列工具,檢測 LLM 或 LLM 應用是否會被誘導出提示注入、越獄、資料外洩、幻覺、有害內容等失效行為,定位類似 LLM 領域的 nmap/Metasploit。它以 generator、probe、detector、buff、harness、evaluator 等外掛組成,可接本地模型、各大雲端 API,以及任意 REST/WebSocket 端點,並輸出 JSONL 報告與命中紀錄。",
+      "category": "security",
+      "highlights": [
+        "README 表示有超過 190 個探針,並以 OWASP LLM Top 10、AVID、CWE、EU AI Act 等標籤分類,方便對照合規需求",
+        "支援 Hugging Face、Ollama、llama.cpp 本地模型,以及 OpenAI、Anthropic、Bedrock、NIM、LiteLLM 與通用 REST 端點",
+        "外掛架構清楚,各類別都有 base 類別,自訂探針或偵測器的門檻不高",
+        "REST generator 支援 mTLS、proxy、JSONPath 解析回應,參數驗證完整,適合接企業內部服務",
+        "測試檔涵蓋各類外掛,Linux CI 跑 Python 3.11–3.14 與 x86/ARM,另有 Windows 與 macOS 工作流程"
+      ],
+      "use_cases": [
+        "LLM 產品上線前做紅隊測試與弱點盤點",
+        "更換模型、調整 system prompt 或 guardrail 後做安全回歸比較",
+        "對內部 RAG 或 Agent 服務的 REST API 做黑箱掃描",
+        "研究越獄與提示注入手法,或開發自訂探針與偵測器"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README、FAQ 與線上參考文件完整;測試涵蓋面廣且跨平台跑 CI;最後推送在分析日前一天,維護活躍。抽樣的核心程式結構清楚、註解與錯誤處理到位。套件分類仍標示為 Alpha,且依賴多而重(torch、transformers 及多家 SDK),建議安裝在獨立環境。本次僅靜態閱讀,未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "garak/buffs/paraphrase.py 的 Fast paraphrase buff 預設啟用 trust_remote_code=True,並指定 Hugging Face 上的 custom_generate 儲存庫;啟用此 buff 時會下載並執行遠端程式碼,程式中未見固定版本 (revision) 的設定",
+          "此工具內建對抗性提示,執行時也會下載模型或資料集;建議只掃描自己擁有或已獲授權的目標,並注意掃描紀錄可能含有害內容",
+          "儲存庫含一個二進位檔 garak/data/confidence_intervals/confidence_intervals.pkl;在 garak 套件的 Python 程式中搜尋未見引用,本次未檢視其內容,不建議自行以 pickle 載入"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "做 LLM 應用或模型安全的團隊很值得立即試用,是成熟度高、維護活躍的紅隊掃描工具;建議在隔離環境執行。",
+      "_mode": "full"
     }
   },
   "HuskerMinion/techo5": {
@@ -40148,10 +40407,10 @@
   },
   "deepseek-ai/3FS": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-22": [
         11603,
@@ -40159,15 +40418,59 @@
         13,
         "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "C++"
+      ],
+      "2026-12-23": [
+        12133,
+        568,
+        3,
+        "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "C++"
       ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "DeepSeek 開源的高效能分散式檔案系統，結合 SSD 與 RDMA，支援 AI 訓練與推論的 I/O 負載。",
+      "summary": "3FS 是以 C++ 為主、搭配 Rust 元件的分散式檔案系統，採分離式儲存架構與 CRAQ 鏈式複寫提供強一致性，解決訓練資料讀取、checkpoint 寫入與 LLM KVCache 的共享儲存瓶頸。本次分析的 vnext 分支相較 main 新增糾刪碼（EC）與專用的 KVCache 用戶端。",
+      "category": "infra",
+      "highlights": [
+        "README 揭露的自家生產環境數據：240 節點叢集讀取峰值 4.67 TiB/s；300 節點 KVCache 叢集平均讀取 6.3 TiB/s（本次分析未實測）",
+        "提供 FUSE、USRBIO（使用者空間環形 I/O）、原生檔案系統與 blob 用戶端等多種存取介面",
+        "以 CRAQ 保證強一致性，中繼資料服務無狀態，後端使用 FoundationDB 等交易型 KV 儲存",
+        "vnext 分支新增糾刪碼，KVCache 用戶端透過 chunk API 直接存取儲存服務",
+        "附論文、Docker 建置環境、systemd 與 Grafana 部署指引，以及 ASan／TSan 建置預設"
+      ],
+      "use_cases": [
+        "大規模模型訓練的資料集隨機讀取與高吞吐平行 checkpoint",
+        "LLM 推論服務以 SSD 叢集作為 KVCache，擴充 DRAM 之外的快取容量",
+        "具備 NVMe SSD 與 RDMA 網路的 AI 叢集共享儲存層",
+        "研究分散式儲存、RDMA 與非同步 C++ 系統設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 4,
+        "comment": "README 詳盡，涵蓋硬體需求、建置、測試與部署，各元件另有說明文件。tests/ 下有數百個 C++ 測試檔（含端到端測試），但本次未執行，簽出內容中也未看到 .github/workflows CI 設定；部分整合測試需要 RDMA、FoundationDB 等環境。抽看的儲存服務程式碼對逾時、取消、重複請求與並行上限有細緻處理。最近推送為 2026-12-21。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "產生的伺服器設定檔預設使用固定且公開的 HTTP 驗證權杖 'hf3fs-default-http-token'（預設權限為唯讀 ro）；WebUI 文件已提醒正式環境務必更換",
+          "儲存節點的管理操作驗證（admin_auth.enabled）在程式中預設為關閉，原始碼註解指出應在所有相關元件支援使用者驗證後啟用",
+          "docker/Dockerfile.build-env 會下載 rustup 與 uv 的安裝腳本並在建置映像時執行；採 HTTPS，但該段未見對腳本做雜湊校驗",
+          "抽查的 CMake 相依套件下載（Boost、FoundationDB、libfuse、Arrow、libpqxx）皆有固定的 SHA256 校驗"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "做 AI 訓練或推論基礎設施的人很值得關注；但建置與部署門檻高（建議約 32 GiB 記憶體、60 GiB 磁碟，效能發揮仰賴 RDMA 與 SSD 叢集），上線前記得更換預設權杖並檢視驗證設定。",
+      "_mode": "full"
     }
   },
   "MengTo/Skills": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-23",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-22": [
         12454,
@@ -40175,6 +40478,202 @@
         15,
         "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "HTML"
+      ],
+      "2026-12-23": [
+        13166,
+        920,
+        11,
+        "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "HTML"
+      ]
+    }
+  },
+  "NVIDIA/NOCA": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        8779,
+        2518,
+        1,
+        "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "NVIDIA 開源的電腦操作代理（computer-use agent）研究工具組，可從單一終端機指揮多台隔離 VM 執行桌面、瀏覽器與終端機任務。",
+      "summary": "NOCA 由 Go 寫的 CLI、以 Pydantic AI 建構的 Python 代理，以及裝在目標機器上的控制服務組成。代理在 NVIDIA OpenShell 沙箱內執行，與被操作的機器分離，讓研究者能比較不同模型，並檢視工具核准、操作紀錄與結果，研究如何安全地讓 AI 操作電腦。官方定位為實驗性研究工具。",
+      "category": "ai-ml",
+      "highlights": [
+        "分為規劃、執行、評估三種代理角色，規劃與執行可分別接不同的 OpenAI 相容端點，也支援 MCP 工具",
+        "代理沙箱與目標機器分離，模型供應商憑證由 CLI 的路由器保管，不放進沙箱，並提供可設定的工具核准機制",
+        "README 自述的評測成績：搭配 Claude Opus 5.5 在 OSWorld 1.0 完整成功率 88.1%，OSWorld 2.1 為 44.4%（含部分得分 83.0%）",
+        "工程紀律完整：CI 包含 govulncheck、golangci-lint、認知複雜度檢查，搜尋到大量 Go 與 Python 測試函式",
+        "附可重現的範例任務與論文引用資訊，授權為 Apache-2.0（第三方元件另有各自條款）"
+      ],
+      "use_cases": [
+        "研究電腦操作代理的安全控制，例如沙箱政策、憑證隔離與工具核准",
+        "在多台 VM 上平行跑 OSWorld、WebArena 等評測，比較不同模型組合",
+        "以自然語言自動化桌面應用、網頁與 shell 混合的多步驟任務原型",
+        "作為自建代理系統的架構參考，特別是稽核紀錄與任務生命週期設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 4,
+        "comment": "文件涵蓋快速上手、架構、CLI 參考與安全說明，另有 Fern 文件站。測試與 CI 配置扎實，抽樣的 Python、Go 與服務驗證程式碼結構清楚、註解到位。最近推送時間為今天；專案仍屬實驗階段（代理套件版本 0.1.0）。本次僅靜態抽樣，未實際執行測試或重現評測數據。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "文件提供以 curl 下載 GitHub release 中的 install-agent-skill.sh 並直接交給 sh 執行的安裝方式，建議先下載檢視再執行",
+          "CLI 安裝腳本 scripts/install.sh 會下載壓縮檔並以 SHA-256 檢查碼驗證；下載來源可由環境變數 NOCA_INSTALL_BASE_URL 覆寫，檢查碼取自同一來源",
+          "目標機器上的 Chromium 啟動腳本使用 --no-sandbox、--remote-allow-origins=*、--password-store=basic 等參數，且登入資料會保留在設定檔中，建議只用於隔離的測試機，不要登入重要帳號",
+          "瀏覽器控制服務監聽 0.0.0.0；HTTP 請求需 Bearer token，未設定 token 時回傳 503 拒絕服務，仍建議限制目標機器的網路存取範圍"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得 AI 代理研發人員關注：架構完整、重視隔離與稽核，但導入需準備 OpenShell 沙箱與目標 VM，且評測數據仍應自行驗證。",
+      "_mode": "full"
+    }
+  },
+  "kalil0321/reverse-api-engineer": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        7843,
+        324,
+        4,
+        "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-23",
+    "analysis": {
+      "one_liner": "擷取網站的網路流量,讓 AI 代理自動產生有型別的 API 客戶端程式碼。",
+      "summary": "Reverse API Engineer 由使用者或 AI 代理操作瀏覽器,把流量錄成 HAR,再交給 LLM 產生 Python、TypeScript、Go 等 10 種語言的 API 客戶端。它省去手動開 DevTools、複製 cURL、拼湊程式的工夫,支援 Claude、Codex、Cursor、Copilot、OpenCode 等多種後端。",
+      "category": "devtool",
+      "highlights": [
+        "三種模式:手動瀏覽、AI 代理自動瀏覽,以及用既有擷取結果重新產生程式",
+        "支援多種 AI 後端,可選擇輸出語言,也能一併產生 CLI 與 MCP server",
+        "隔離模式(isolated)會先把憑證與個資替換掉,只用本機 Ollama 模型產生客戶端",
+        "產生後會掃描寫死的憑證,並要求機密只放在 .env",
+        "測試程式約有 1,800 個測試函式,CI 涵蓋三種作業系統與三個 Python 版本"
+      ],
+      "use_cases": [
+        "為沒有公開 API 的網站快速建立內部資料擷取客戶端",
+        "在 Claude Code 或 Codex 等代理工作流程中,透過附帶的 skill 自動產生 API 整合程式",
+        "分析自家 Web 應用實際呼叫的端點,產生客戶端或 MCP server 原型",
+        "研究代理式瀏覽器自動化與多後端 Agent SDK 的整合寫法"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 詳細說明各後端、隔離模式與限制,另有文件網站與範例。CI 包含 ruff、mypy 與跨平台 pytest,GitHub Actions 版本以 commit SHA 固定。抽看的 node_packages.py 對路徑信任、安裝鎖定與例外處理考慮周到。最後推送時間就在今天。本次僅做靜態閱讀,未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "AI 代理多以免審核方式執行:代理模式使用 bypassPermissions、Codex 後端使用完整存取(無沙箱)、agy 後端帶 --dangerously-skip-permissions。代理讀取的是外部網站流量,建議在容器或隔離環境中使用",
+          "預設的 chrome-mcp 模式會操作使用者實際的 Chrome,沿用既有登入工作階段與 cookie,建議改用獨立的瀏覽器設定檔或測試帳號",
+          "擷取的 HAR 可能含 cookie、token 與個資,非隔離模式下流量會交給所設定的模型處理;處理有帳號的網站時應留意",
+          "手動模式含隱藏自動化特徵的 stealth 腳本(例如覆寫 navigator.webdriver);使用前應確認目標網站的服務條款與授權範圍",
+          "agent-browser 模式在 PATH 找不到該工具時,會執行 npm install -g 安裝指定版本;瀏覽器 MCP 套件也會自動安裝到 ~/.reverse-api/node(程式中帶 --ignore-scripts)",
+          "選用 Hermes 後端時,README 指示以 curl | bash 或 iex (irm …) 執行第三方安裝腳本",
+          "產生的客戶端程式會在本機執行,README 也提醒執行前應先檢查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:工程品質扎實、實用性高,但請在隔離環境使用,並只分析有權存取的網站。",
+      "_mode": "full"
+    }
+  },
+  "twbs/bootstrap": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        175396,
+        22,
+        13,
+        "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+        "JavaScript"
+      ]
+    }
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        167341,
+        432,
+        14,
+        "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "Python"
+      ]
+    }
+  },
+  "Jakubantalik/transitions.dev": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        7460,
+        127,
+        17,
+        "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+        "HTML"
+      ]
+    }
+  },
+  "vitejs/vite": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        84785,
+        42,
+        18,
+        "Next generation frontend tooling. It's fast!",
+        "TypeScript"
+      ]
+    }
+  },
+  "hacksider/Deep-Live-Cam": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-23": [
+        100663,
+        417,
+        20,
+        "real time face swap and one-click video deepfake with only a single image",
+        "Python"
       ]
     }
   }
