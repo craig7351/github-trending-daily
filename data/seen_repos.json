@@ -649,7 +649,7 @@
   },
   "ruvnet/RuView": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-24",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
@@ -681,6 +681,13 @@
         103458,
         172,
         8,
+        "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "Rust"
+      ],
+      "2026-12-24": [
+        110055,
+        649,
+        12,
         "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
         "Rust"
       ]
@@ -721,7 +728,7 @@
       "verdict": "WiFi 感測與邊緣 AI 領域相當有野心且文件完整的專案,值得關注;但準確度宣稱需自行驗證,建議先用實體硬體小規模測試。",
       "_mode": "light"
     },
-    "total_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "consecutive_days_on_trending": 1
   },
   "CoreBunch/Instatic": {
@@ -1314,8 +1321,8 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-23",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-26": [
         12965,
@@ -1423,6 +1430,13 @@
         9,
         "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "Go"
+      ],
+      "2026-12-24": [
+        60370,
+        414,
+        21,
+        "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "Go"
       ]
     },
     "last_analyzed": "2026-12-23",
@@ -1462,8 +1476,8 @@
       "verdict": "值得關注:工程紮實、測試完整,確定性流程搭配 Agent 的設計很值得 AI 研發人員參考;導入公司環境前,建議先關閉自動更新並確認 LLM 端點的資料政策。",
       "_mode": "full"
     },
-    "total_days_on_trending": 17,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 18,
+    "consecutive_days_on_trending": 2
   },
   "anthropics/claude-cookbooks": {
     "first_seen": "2026-07-26",
@@ -22759,10 +22773,10 @@
   },
   "earendil-works/pi": {
     "first_seen": "2026-09-16",
-    "last_seen": "2026-12-23",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-09-16": [
         105712,
@@ -22789,6 +22803,13 @@
         128540,
         321,
         16,
+        "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "TypeScript"
+      ],
+      "2026-12-24": [
+        128972,
+        526,
+        19,
         "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "TypeScript"
       ]
@@ -23761,10 +23782,10 @@
   },
   "n8n-io/n8n": {
     "first_seen": "2026-09-18",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-24",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-09-18": [
         204994,
@@ -23779,42 +23800,48 @@
         17,
         "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "TypeScript"
+      ],
+      "2026-12-24": [
+        215131,
+        139,
+        9,
+        "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-11-19",
+    "last_analyzed": "2026-12-24",
     "analysis": {
-      "one_liner": "具備原生 AI 能力的 fair-code 工作流程自動化平台,結合視覺化畫布與自訂程式碼,可自架或使用雲端。",
-      "summary": "n8n 是以 TypeScript 開發的工作流程自動化與 AI Agent 平台,提供視覺化節點畫布,並可嵌入 JavaScript、Python 與 npm 套件。它支援 OpenAI、Anthropic、Google 與開源模型,擁有 1500+ 整合與 9,000+ 範本,可從原型走到正式環境。採 Sustainable Use License(fair-code),原始碼公開且可自架。",
-      "category": "framework",
+      "one_liner": "n8n:fair-code 授權的工作流程自動化與 AI agent 平台,結合視覺化畫布與自訂程式碼,可自架或使用雲端。",
+      "summary": "n8n 讓使用者在視覺化畫布上建構工作流程與多步驟 AI agent,並可插入 JavaScript、Python 與 npm 套件。它用來把 AI 模型串接到既有系統(README 稱有 1500+ 整合),涵蓋從原型到正式上線的自動化需求。",
+      "category": "ai-ml",
       "highlights": [
-        "視覺化畫布結合自訂程式碼(JS/Python/npm),兼顧低程式碼與彈性",
-        "原生 AI 能力,支援多步驟 Agent、工具呼叫、人工審核與可觀測性",
-        "模型不鎖定,可切換 OpenAI、Anthropic、Google 或開源模型",
-        "1500+ 整合與 9,000+ 社群範本,可快速串接既有系統",
-        "支援 Docker 自架,具備角色權限與稽核記錄等企業功能,topics 亦含 MCP client/server"
+        "可串接 OpenAI、Anthropic、Google 或開源模型,切換供應商不需改架構",
+        "視覺化建構搭配 JavaScript、Python 與 npm 套件,兼顧開發速度與彈性",
+        "README 列出 1500+ 整合與 9,000+ 工作流程範本",
+        "支援自架部署,並提供角色權限、稽核軌跡、人工審核與可觀測性等企業功能",
+        "採 Sustainable Use License 與 Enterprise License,屬原始碼公開而非一般開源授權,商用前需確認條款"
       ],
       "use_cases": [
-        "建立企業內部 AI Agent 與 RAG 自動化流程",
-        "串接 SaaS、API 與資料庫的跨系統資料整合",
-        "自架處理敏感資料的自動化與通知流程",
-        "快速原型驗證 LLM 工作流並推向正式環境"
+        "快速打造串接內部系統與 LLM 的 AI agent 原型",
+        "在自有環境自架,處理含敏感資料的自動化流程",
+        "以工作流程串接多個 SaaS 與 API,取代零散的膠水腳本",
+        "設計含人工審核步驟的多階段 AI 流程"
       ],
       "quality": {
         "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構清楚,快速上手、資源連結與授權說明完整,細節則交由官方文件。測試品質僅依 README 評估,無法看到程式碼。最近仍有推送,且持續登上 trending,專案非常活躍。"
+        "comment": "README 結構清楚,有功能重點、快速安裝指令與文件、社群連結,細節需參閱外部文件。本次僅依 README 評估,未檢視原始碼與測試。最後推送時間為 2026-12-24,且今日上榜 trending,維護相當活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 提供 `curl -fsSL https://get.n8n.io | sh` 的一行安裝方式,執行前建議先檢視腳本內容,或改用文件中的手動 Docker 指令。",
-          "手動安裝使用官方 Docker 映像 docker.n8n.io/n8nio/n8n,並將資料掛載至 volume。",
-          "本評估僅根據 README,未進行原始碼層級的審查。"
+          "README 的快速安裝方式為 `curl -fsSL https://get.n8n.io | sh`,會直接執行遠端腳本;建議先下載檢視內容,或改用 README 同時提供的 Docker 手動部署方式",
+          "本次僅依 README 評估,未進行原始碼層級的安全審查"
         ]
       },
       "star_rating": 5,
-      "verdict": "成熟且活躍的 AI 工作流程自動化平台,值得 AI 研發工程師關注並試用。注意授權為 fair-code,並非 OSI 開源授權。",
+      "verdict": "值得關注:做 AI agent 與流程自動化的團隊很適合試用,但導入商用前應先確認 fair-code 授權限制。",
       "_mode": "light"
     }
   },
@@ -29808,10 +29835,10 @@
   },
   "vllm-project/vllm": {
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-10-21": [
         94437,
@@ -29826,42 +29853,49 @@
         2,
         "A high-throughput and memory-efficient inference and serving engine for LLMs",
         "Python"
+      ],
+      "2026-12-24": [
+        99416,
+        55,
+        8,
+        "A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-10-21",
+    "last_analyzed": "2026-12-24",
     "analysis": {
-      "one_liner": "高吞吐、省記憶體的開源 LLM 推論與服務引擎,以 PagedAttention 為核心,已成為業界事實標準之一。",
-      "summary": "vLLM 源自 UC Berkeley Sky Computing Lab,提供 LLM 推論與服務,具備 PagedAttention、連續批次處理、前綴快取、推測解碼與多種量化。支援 200 多種模型架構與 NVIDIA、AMD、Intel、TPU 等多樣硬體,並提供 OpenAI 相容 API,解決大模型部署成本高、吞吐低的問題。",
+      "one_liner": "高吞吐量、省記憶體的 LLM 推論與服務引擎,是自架模型服務的主流選擇之一。",
+      "summary": "vLLM 是源自 UC Berkeley Sky Computing Lab 的 LLM 推論與服務函式庫,現由社群共同維護。它以 PagedAttention、continuous batching 與 prefix caching 等技術,改善大型模型服務的吞吐量與 KV cache 記憶體使用效率,並提供 OpenAI 相容 API,方便部署。",
       "category": "ai-ml",
       "highlights": [
-        "PagedAttention 高效管理 KV cache,搭配連續批次、chunked prefill、prefix caching 提升吞吐",
-        "量化支援廣泛:FP8、MXFP4、NVFP4、INT4、GPTQ/AWQ、GGUF 等",
-        "支援 tensor、pipeline、data、expert、context 平行以及 prefill/decode 分離部署",
-        "OpenAI 相容 API,另支援 Anthropic Messages API 與 gRPC,並含 tool calling 與結構化輸出",
-        "硬體生態廣:NVIDIA、AMD、Intel、CPU,以及 TPU、Gaudi、Ascend 等外掛"
+        "以 PagedAttention 管理注意力 KV 記憶體,搭配 continuous batching、chunked prefill 與 prefix caching",
+        "README 表示支援 200 種以上 Hugging Face 模型架構,涵蓋 MoE、混合狀態空間、多模態、嵌入與分類模型",
+        "支援多種量化格式(FP8、INT8/INT4、GPTQ/AWQ、GGUF、NVFP4 等)與推測解碼(EAGLE、DFlash、n-gram)",
+        "支援 NVIDIA、AMD、Intel GPU 與多種 CPU,並可透過外掛支援 TPU、Gaudi、昇騰、Apple Silicon 等硬體",
+        "提供 OpenAI 相容 API、Anthropic Messages API、gRPC、多 LoRA,以及 prefill/decode/encode 分離部署"
       ],
       "use_cases": [
-        "自建生產級 LLM API 服務(取代或相容 OpenAI 介面)",
-        "在多 GPU 或 MoE 模型(DeepSeek、Qwen、GPT-OSS)上做高吞吐推論",
-        "LLM 推論效能研究與 kernel、量化、推測解碼實驗",
-        "多 LoRA 或多模態模型的統一部署"
+        "在自有 GPU 叢集部署開源 LLM,提供 OpenAI 相容的內部 API 服務",
+        "大量批次推論,例如離線資料生成、模型評測、嵌入向量計算",
+        "以張量、管線、資料、專家或上下文平行化,分散服務大型 MoE 模型",
+        "研究或比較推論最佳化技術,例如量化、推測解碼與 KV cache 管理"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構清楚,有完整文件站、部落格、論壇與 Slack,並附論文引用。最近推送在 2026-10-21,超過 2000 位貢獻者,專案非常活躍。測試部分僅憑 README 評估,無法查看程式碼。"
+        "comment": "README 結構清楚,功能、硬體支援、安裝方式與文件連結都很完整。最後推送時間為 2026-12-24,開發活躍。本次僅依 README 與中繼資料評估,未檢視程式碼,因此測試分數不代表實際測試品質。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 安裝方式為 `uv pip install vllm` 與 `vllm download-kernels`(下載預編譯 kernel),屬一般套件安裝流程,未見 curl | bash 模式",
-          "`vllm download-kernels` 會下載預編譯二進位檔,建議確認來源與版本",
-          "僅依 README 評估,未進行原始碼層級審查;安全問題通報走 GitHub Security Advisories"
+          "README 建議以 uv 或 pip 安裝套件,未出現 curl | bash 這類直接執行遠端腳本的指示",
+          "安裝步驟包含 `vllm download-kernels` 下載預編譯 kernel;README 未說明下載來源與驗證方式,對供應鏈要求嚴格的環境可先行確認",
+          "本次僅依 README 評估,未做原始碼層級審查"
         ]
       },
       "star_rating": 5,
-      "verdict": "LLM 推論服務領域的核心專案,做模型部署的工程師必須熟悉,值得持續關注。",
+      "verdict": "非常值得關注:只要工作涉及 LLM 部署或推論效能,vLLM 幾乎是必須熟悉的基礎工具。",
       "_mode": "light"
     }
   },
@@ -35859,10 +35893,10 @@
   },
   "sveltejs/svelte": {
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-19",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-11-17": [
         88994,
@@ -35884,38 +35918,45 @@
         10,
         "web development for the rest of us",
         "JavaScript"
+      ],
+      "2026-12-24": [
+        90230,
+        24,
+        5,
+        "web development for the rest of us",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-11-18",
+    "last_analyzed": "2026-12-24",
     "analysis": {
+      "one_liner": "以編譯器為核心的 UI 框架,將宣告式元件編譯成能精準更新 DOM 的高效 JavaScript。",
+      "summary": "Svelte 是網頁前端框架,透過編譯器把 .svelte 元件轉成 JavaScript,搭配細粒度的訊號式響應系統直接更新 DOM。它要解決的是以簡潔的宣告式語法開發 UI,同時兼顧執行效能的問題。這個 repo 是包含編譯器、執行期、測試與基準測試的 monorepo。",
       "category": "framework",
-      "one_liner": "Svelte 是以編譯器為核心的前端框架,將宣告式元件編譯成直接更新 DOM 的高效 JavaScript,並以 Runes 提供細粒度響應式。",
-      "summary": "Svelte 是一套 MIT 授權的 UI 框架,把 .svelte 元件在建置階段編譯成精簡的原生 JavaScript,而不是在執行期依賴大型虛擬 DOM。此 monorepo 包含編譯器(parse、analyze、transform 三階段)、client/server 執行期與基準測試,目前版本為 5.57.3,採用 Runes 響應式系統。",
       "highlights": [
-        "編譯器採 parse → analyze → transform 三階段架構,結構清晰,並公開 compile、compileModule、parse、preprocess、print 等 API",
-        "Svelte 5 的 Runes 響應式系統,附有 kairo、mol 等響應式基準測試,效能有量化追蹤",
-        "monorepo 使用 pnpm 與 changesets 管理版本,並提供 AGENTS.md 與 performance-investigation 技能檔供 AI 輔助開發",
-        "CI 在 Windows、macOS、Linux 與 Node 20/22/24 矩陣上以 vitest 搭配 Playwright 測試,另有無 async 模式的獨立測試任務",
-        "GitHub Actions 的第三方 action 以 commit SHA 固定版本,並限制最小權限"
+        "編譯器分為 parse、analyze、transform 三階段,架構清楚,並提供 preprocess 與 print 等 API",
+        "執行期以訊號(source、derived、effect)實作細粒度響應,原始碼以 JSDoc 標註型別,再用 TypeScript 檢查",
+        "CI 涵蓋 Windows、macOS、Ubuntu 與 Node 20/22/24,另有型別檢查、lint 與基準測試",
+        "CI 的 checkout action 以 commit SHA 固定版本,workflow 權限設定精簡",
+        "使用 changesets 管理版本變更,目前有多筆待發布的修正與效能調整"
       ],
       "use_cases": [
-        "建立效能敏感、打包體積小的 Web 應用或互動式前端",
-        "搭配 SvelteKit 開發全端網站與 AI 應用的前端介面",
-        "研究前端編譯器與細粒度響應式(signals)的實作",
-        "將元件編譯為 custom element,嵌入既有網站"
+        "開發重視效能與輸出體積的網頁應用或互動介面",
+        "製作可嵌入既有網站的元件或 Custom Element",
+        "建置 AI 產品或內部工具的前端,例如串流對話介面與資料儀表板",
+        "研究編譯器設計與訊號式響應系統的實作"
       ],
       "quality": {
         "docs": 4,
         "tests": 5,
         "activity": 5,
-        "comment": "此倉庫 README 很精簡,詳細文件放在 svelte.dev,但 CONTRIBUTING、AGENTS.md、型別註解(JSDoc)與 changeset 流程完整。測試以 vitest 為主,跨平台、跨 Node 版本執行。最近有推送,CI 完整(autofix、release、ecosystem-ci),維護相當活躍。"
+        "comment": "抽查的核心原始碼結構清楚、型別註解完整,關鍵邏輯附有說明。測試包含單元、執行期、瀏覽器與型別檢查,CI 配置完整,最近一次推送為 2026-12-23。根目錄 README 很精簡,主要教學文件導向 svelte.dev。本次為靜態抽樣檢視,未執行測試或建置;全庫的安裝指令樣式搜尋逾時,僅另行檢查了 .github 與套件的 scripts 目錄。"
       },
       "security": {
         "risk_level": "none",
         "findings": []
       },
       "star_rating": 5,
-      "verdict": "成熟且活躍的主流前端框架,程式碼品質與測試完整,值得前端或 AI 應用介面開發者持續關注與採用。",
+      "verdict": "成熟且持續活躍的主流前端框架,雖非新面孔,做網頁介面選型或研究編譯器設計都很值得關注。",
       "_mode": "full"
     }
   },
@@ -36036,15 +36077,22 @@
   },
   "appwrite/appwrite": {
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-24",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-11-19": [
         58227,
         232,
         12,
+        "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+        "TypeScript"
+      ],
+      "2026-12-24": [
+        59214,
+        34,
+        20,
         "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
         "TypeScript"
       ]
@@ -36245,10 +36293,10 @@
   },
   "solidjs/solid": {
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-24",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-11-19": [
         36583,
@@ -36256,42 +36304,48 @@
         18,
         "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
         "TypeScript"
+      ],
+      "2026-12-24": [
+        37183,
+        1,
+        4,
+        "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-11-19",
+    "last_analyzed": "2026-12-24",
     "analysis": {
+      "one_liner": "不用 Virtual DOM、靠編譯與細粒度響應式直接更新真實 DOM 的宣告式 UI 函式庫。",
+      "summary": "Solid 把 JSX 樣板在建置階段編譯成真實 DOM 操作,元件函式只執行一次,狀態改變時只重跑有依賴的部分,藉此省去 Virtual DOM diff 的成本。目前程式庫的主要套件版本為 2.0.x,提供非同步運算、樂觀更新、串流 SSR 與自訂渲染器等能力。",
       "category": "framework",
-      "one_liner": "以細粒度響應式取代 Virtual DOM 的 JSX 前端框架 Solid,目前主幹進行 2.0 版重構(含 Rust 編譯器)。",
-      "summary": "Solid 是宣告式的 JavaScript UI 函式庫,將 JSX 範本編譯成真實 DOM 操作,並以 signal 為基礎的細粒度響應式更新,元件函式只執行一次、不需 Virtual DOM diff。此 monorepo 目前為 2.0 開發版,包含 signals 核心、web 渲染、universal 自訂渲染器、Babel 外掛與 Rust 原生編譯器,並新增一等公民的非同步(Loading 邊界)、樂觀更新與 action 等原語。",
       "highlights": [
-        "元件只執行一次,響應式以表達式為單位更新真實 DOM,無 Virtual DOM 開銷",
-        "2.0 新增一等公民非同步計算、<Loading> 邊界、createOptimistic / createOptimisticStore 與 action 變更模型",
-        "更新於 microtask 批次處理,可用 flush() 同步互通;effect 分為 compute 與 apply 兩階段",
-        "monorepo 含 signals、web、universal、element、babel-plugin 及 Rust 編譯器(napi),並支援串流 SSR 與漸進式水合",
-        "測試極為密集:signals 套件單獨就有 470 多個測試檔,CI 另含 Babel 8 相容、lowered-show 矩陣、codspeed 效能與 size 檢查"
+        "細粒度響應式:只更新依賴變動狀態的 DOM 位置,元件本體只執行一次",
+        "非同步為一等公民:運算可直接回傳 Promise 或 AsyncIterable,搭配 <Loading> 邊界與 createOptimistic 樂觀更新",
+        "monorepo 涵蓋響應式核心、web 渲染器、Babel 外掛與 Rust 原生編譯器,也可用 @solidjs/universal 自訂渲染目標",
+        "測試檔案數量很多,CI 另外驗證 Babel 8 相容性,以及原生與 Babel 兩種編譯器的輸出路徑",
+        "響應式核心著重效能與 tree-shaking,例如未匯入的模組 hook 可被 minifier 移除"
       ],
       "use_cases": [
-        "需要高效能、低開銷的 Web 前端或儀表板,偏好 JSX 開發體驗",
-        "研究細粒度響應式、signals 與非同步排程設計的工程師",
-        "以 @solidjs/universal 為非 DOM 平台撰寫自訂渲染器",
-        "評估從 React 類框架遷移到無 Virtual DOM 方案"
+        "對渲染效能與打包體積敏感的 Web 前端,例如即時儀表板或高頻更新介面",
+        "需要串流呈現與樂觀更新的 AI 應用前端,例如以 AsyncIterable 顯示 LLM 逐字輸出",
+        "研究細粒度響應式系統與編譯器設計的參考實作",
+        "為非 DOM 平台撰寫自訂渲染器"
       ],
       "quality": {
         "docs": 4,
         "tests": 5,
         "activity": 5,
-        "comment": "README 簡潔且附編譯輸出說明,原始碼 JSDoc 詳盡,另有大量設計文件、計畫與 AGENTS.md / Cursor 規則。測試覆蓋極廣(以 issue 編號命名的回歸測試),CI 涵蓋建置、覆蓋率、Babel 8、效能基準與套件體積。最後推送為 2026-11-19,並使用 changesets 管理發佈,維護非常活躍。目前主幹為 2.0 開發版,API 可能仍在變動。"
+        "comment": "README 清楚,附範例與編譯結果對照,另有官方文件網站。測試涵蓋面廣,CI 包含多種編譯組合;最近推送時間為 2026-12-23,並有大量待發布的 changeset,開發很活躍。抽查的響應式核心註解詳盡、重視效能,但旗標與 hook 眾多,貢獻者的上手門檻偏高。"
       },
       "security": {
-        "risk_level": "none",
+        "risk_level": "low",
         "findings": [
-          "根目錄 package.json 有 preinstall(npx only-allow pnpm,強制使用 pnpm)與 postinstall(simple-git-hooks,註冊 pre-commit 掛鉤)兩個生命週期腳本,屬常見的開發流程設定;preinstall 會透過 npx 取得 only-allow 套件,貢獻者可留意。",
-          "release.yml 具備 contents/id-token/pull-requests 寫入權限並發佈至 npm,僅在 main 分支推送時觸發,為 changesets 標準發佈流程。",
-          "未發現 curl | bash、混淆程式碼、內嵌 base64 載荷或可疑相依套件名稱。"
+          "根目錄 package.json 設有 preinstall(執行 npx only-allow pnpm,會視需要下載套件)與 postinstall(執行 simple-git-hooks,安裝 Git pre-commit hook)。根套件標記為 private,主要影響 clone 原始碼進行開發的人。",
+          "packages/babel-plugin 的 package.json 設有 prepare 腳本,執行套件建置。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "成熟且極為活躍的前端框架,2.0 的非同步與樂觀更新設計值得前端與響應式系統工程師持續關注,但目前為開發中版本,正式專案宜等穩定版再採用。",
+      "star_rating": 5,
+      "verdict": "值得關注:成熟且活躍的前端框架,2.0 版的非同步與樂觀更新設計,對需要串流介面的 AI 產品開發特別有參考價值;從 1.x 升級前應先評估 API 差異。",
       "_mode": "full"
     }
   },
@@ -40490,15 +40544,22 @@
   },
   "NVIDIA/NOCA": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-23": [
         8779,
         2518,
         1,
+        "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "Python"
+      ],
+      "2026-12-24": [
+        11176,
+        2957,
+        18,
         "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "Python"
       ]
@@ -40543,15 +40604,22 @@
   },
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-23": [
         7843,
         324,
         4,
+        "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "Python"
+      ],
+      "2026-12-24": [
+        8616,
+        851,
+        17,
         "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "Python"
       ]
@@ -40615,14 +40683,21 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-24",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-23": [
         167341,
         432,
+        14,
+        "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "Python"
+      ],
+      "2026-12-24": [
+        168541,
+        1249,
         14,
         "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "Python"
@@ -40674,6 +40749,402 @@
         20,
         "real time face swap and one-click video deepfake with only a single image",
         "Python"
+      ]
+    }
+  },
+  "mlflow/mlflow": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        29453,
+        14,
+        1,
+        "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "開源的 AI 工程平台,涵蓋 Agent、LLM 與 ML 模型的追蹤、評估、監控、提示詞管理與 AI Gateway。",
+      "summary": "MLflow 是可自行架設的 AI 工程平台,協助團隊除錯、評估、監控並最佳化上線等級的 AI 應用,同時控管成本與模型存取權限。除了傳統 ML 的實驗追蹤、模型註冊與部署,也提供 LLM 與 Agent 所需的可觀測性、評估與提示詞管理功能。",
+      "category": "ai-ml",
+      "highlights": [
+        "基於 OpenTelemetry 的追蹤功能,README 表示超過 60 種框架可一行程式碼自動追蹤",
+        "內建 50 種以上評估指標與 LLM Judge,也可自訂,用於在上線前抓出品質退步",
+        "AI Gateway 提供 OpenAI 相容介面,支援速率限制、備援、護欄與 A/B 流量分配",
+        "提示詞版本管理與自動最佳化,並保留完整沿革",
+        "可用 Docker、Kubernetes 或任一雲端自行架設,採 Apache-2.0 授權"
+      ],
+      "use_cases": [
+        "追蹤並除錯 LLM 應用與多步驟 Agent 的執行過程、成本與品質",
+        "企業內部自架 LLMOps 平台,讓資料與追蹤紀錄留在自有基礎設施",
+        "傳統 ML/DL 的實驗追蹤、模型註冊與批次或即時部署",
+        "以統一閘道管理多家 LLM 供應商的金鑰、用量與存取權限"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有三步驟快速上手、功能說明、示範站與官方文件連結。測試分數僅依 README 評估,未檢視原始碼,不代表實際測試狀況。最後推送時間為 2026-12-24,維護十分活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供以 `curl -LsSf https://mlflow.org/wizard/setup.sh | sh` 執行設定精靈的安裝方式,該指令會直接執行遠端腳本;建議先下載檢視內容,或改用 README 另列的手動三步驟。",
+          "README 說明該精靈會啟動本機的 coding agent(Claude Code、Codex 或 OpenCode)在專案中加入追蹤程式碼,建議在乾淨的 Git 分支上執行並檢查變更。",
+          "本次僅依 README 評估,未進行原始碼層級的安全審查。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "值得關注:若需要可自架、同時涵蓋傳統 ML 與 LLM/Agent 的可觀測性與評估平台,MLflow 應列入優先評估名單。",
+      "_mode": "light"
+    }
+  },
+  "pydantic/pydantic": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        30139,
+        34,
+        2,
+        "Data validation using Python type hints",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "以 Python 型別提示驅動的資料驗證函式庫,快速且可擴充。",
+      "summary": "Pydantic 讓開發者用標準 Python 型別提示定義資料結構,並在執行期自動驗證與轉換輸入資料,例如將字串 '123' 轉為整數。它解決外部資料(API、設定檔、模型輸出等)格式不可靠的問題,且能與 linter 和 IDE 良好搭配。V2 是從頭重寫的版本,提供更多功能與效能改進,但有部分破壞性變更。",
+      "category": "library",
+      "highlights": [
+        "直接用 Python 型別提示定義資料模型,寫法簡潔,IDE 與 linter 支援良好",
+        "自動型別轉換,例如字串時間轉為 datetime、混合型別清單轉為整數清單",
+        "V2 為重寫版本,並內建 `pydantic.v1`,方便舊專案漸進升級",
+        "可透過 pip 或 conda-forge 安裝,採 MIT 授權",
+        "README 提供 llms.txt 連結,並附 CI 與覆蓋率徽章"
+      ],
+      "use_cases": [
+        "驗證 Web API 的請求與回應資料",
+        "解析 LLM 或 AI agent 的結構化輸出,確保欄位與型別正確",
+        "管理並驗證應用程式設定與外部匯入資料",
+        "將既有 Pydantic V1 專案分階段遷移到 V2"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 簡潔清楚,有範例、安裝方式、版本差異說明與完整文件連結。本評估僅根據 README,未檢視原始碼與測試;README 雖有 CI 與覆蓋率徽章,但無法確認實際內容。最後推送時間為 2026-12-22,且今日登上 trending,維護活躍。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 5,
+      "verdict": "Python 資料驗證的重要基礎函式庫,AI 研發工程師處理結構化資料時很值得掌握;若已在使用,本次上榜不需特別追蹤。",
+      "_mode": "light"
+    }
+  },
+  "apache/kafka": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        34448,
+        17,
+        3,
+        "Apache Kafka - A distributed event streaming platform",
+        "Java"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "Apache Kafka:開源的分散式事件串流平台,用於高效能資料管線與串流分析。",
+      "summary": "Apache Kafka 是以 Java/Scala 開發的分散式事件串流平台,用來解決系統之間大量資料的即時傳遞、整合與串流處理需求。README 指出已有數千家公司將它用於資料管線、串流分析、資料整合與關鍵任務應用;README 內容以原始碼建置、測試與啟動 broker 的開發者說明為主。",
+      "category": "infra",
+      "highlights": [
+        "Apache 軟體基金會專案,採 Apache-2.0 授權,累積約 3.4 萬顆星",
+        "以 Java 17 與 25 建置測試;clients 與 streams 模組以 Java 11 為編譯目標,利於相容既有環境",
+        "README 的啟動步驟以 --standalone 格式化儲存後即可執行 broker,也可用官方 Docker 映像一行啟動",
+        "開發流程工具完整:單元與整合測試、flaky 測試標記、覆蓋率報告、Checkstyle、Spotless、SpotBugs 與 JMH 效能基準"
+      ],
+      "use_cases": [
+        "建置微服務之間的事件驅動架構與非同步訊息傳遞",
+        "串接資料庫、日誌與分析系統的即時資料管線",
+        "使用 Kafka Streams 做即時串流運算與監控分析",
+        "為 AI/ML 系統即時供應特徵資料、收集推論日誌"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 對建置、測試、程式碼檢查與啟動方式說明詳盡,偏向貢獻者視角,入門教學則導向官方網站。測試分數僅依 README 評估,未檢視原始碼;README 顯示設有 CI 與 flaky 測試報告。最後推送時間為 2026-12-24,維護非常活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供的 Docker 啟動指令使用 apache/kafka:latest 標籤,正式環境建議固定版本號",
+          "本次僅依 README 評估,未進行原始碼層級的安全審查"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "事件串流領域的代表性基礎設施,做即時資料管線或 AI 資料系統都值得掌握;今日僅增 17 星,屬於成熟專案的穩定熱度,而非新消息。",
+      "_mode": "light"
+    }
+  },
+  "golang/go": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        138395,
+        45,
+        6,
+        "The Go programming language",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "Google 主導開發的開源程式語言 Go 的官方原始碼儲存庫(GitHub 鏡像)。",
+      "summary": "Go 是一套開源程式語言,目標是讓開發者輕鬆打造簡潔、可靠且高效率的軟體。此 GitHub 儲存庫是鏡像,正式的 Git 儲存庫位於 go.googlesource.com,README 主要提供下載安裝與貢獻指引。",
+      "category": "devtool",
+      "highlights": [
+        "成熟且廣泛採用的程式語言,GitHub 累積 138,395 顆星",
+        "提供官方二進位發行版,也支援從原始碼編譯安裝",
+        "採 BSD 風格授權(BSD-3-Clause)",
+        "README 指出有數千名貢獻者參與,最後推送時間為 2026-12-23",
+        "議題追蹤器僅用於錯誤回報與提案,一般提問另有指定管道"
+      ],
+      "use_cases": [
+        "開發後端服務、API 與微服務",
+        "撰寫跨平台命令列工具與基礎設施軟體",
+        "研究編譯器、執行期與標準函式庫的實作",
+        "向 Go 專案回報問題或貢獻程式碼"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 精簡清楚,涵蓋安裝與貢獻方式,詳細文件則放在 go.dev。本次僅依 README 與中繼資料評估,未檢視原始碼,測試分數不代表實際測試品質。最後推送時間為 2026-12-23,開發活躍。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 5,
+      "verdict": "Go 是值得長期關注的主流語言;本次上榜屬第 1 天、單日 +45 星,看不出有特定新消息,已熟悉 Go 的人不必特別追。",
+      "_mode": "light"
+    }
+  },
+  "dmlc/xgboost": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        29161,
+        5,
+        7,
+        "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "老牌且成熟的梯度提升樹(GBDT)函式庫,支援多語言、GPU 與分散式訓練,是表格資料建模的常用基準。",
+      "summary": "XGBoost 是以 C++ 為核心的梯度提升函式庫,提供 Python、R、JVM 等介面,用來高效解決分類、迴歸、排序等結構化資料問題。同一套程式可在單機執行,也能透過 Dask、Spark、Kubernetes 等環境做分散式訓練,README 稱可處理超過十億筆樣本。",
+      "category": "ai-ml",
+      "highlights": [
+        "測試涵蓋面廣:C++、Python、GPU、SYCL、分散式與跨平台模型相容性測試皆有,僅 C++ 測試目錄就有約千個測試案例",
+        "CI 完整:涵蓋 Windows、FreeBSD、ppc64le、ARM64 wheel、R、JVM 與 SYCL,並設有 OpenSSF Scorecard 工作流程",
+        "抽樣的 C++ 與 Python 原始碼結構清楚、註解與型別標註完整,並設定 clang-tidy、mypy、pylint、ruff",
+        "目前開發分支(3.6.0-dev)要求 Python 3.12 以上,Linux x86_64 / aarch64 版本相依 nvidia-nccl-cu13,升級前宜確認環境"
+      ],
+      "use_cases": [
+        "表格資料的分類、迴歸與排序模型,例如風險評分、需求預測、推薦排序",
+        "製造或網通設備資料的異常偵測與良率預測,作為深度學習方案的強力基準",
+        "超出單機記憶體的大型資料集,以 Dask、Spark 或外部記憶體模式訓練",
+        "需在 Python 訓練、再於 C/C++ 或 JVM 服務中推論的跨語言部署"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 本身精簡,主要文件放在 Read the Docs,原始碼內的 docstring 詳盡。測試與多平台 CI 完整,最近推送時間為 2026-12-23,維護活躍。本次僅抽樣閱讀少數檔案,未實際建置或執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "從原始碼建置時,cmake/CPMSetup.cmake 會在本機找不到 CPM.cmake 的情況下,從其 GitHub Releases 下載指定版本(0.43.1)並直接載入執行;該下載步驟未設定雜湊值驗證。離線或受管制的建置環境可透過 CPM_SOURCE_CACHE 預先放置檔案。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "做表格資料建模必備的成熟函式庫,值得納入工具箱;這次上榜的新增星數不多(今日 +5),並非新專案爆紅。",
+      "_mode": "full"
+    }
+  },
+  "electron/electron": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        124510,
+        17,
+        10,
+        "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-24",
+    "analysis": {
+      "one_liner": "用 JavaScript、HTML、CSS 打造跨平台桌面應用的成熟框架,底層整合 Chromium 與 Node.js。",
+      "summary": "Electron 讓開發者用網頁技術開發 Windows、macOS、Linux 桌面程式,不必為各平台分別撰寫原生 UI。README 指出 Visual Studio Code 等許多應用都使用它;儲存庫以 C++ 原生層(shell/)搭配 TypeScript 函式庫層(lib/)實作。",
+      "category": "framework",
+      "highlights": [
+        "提供 macOS、Windows、Linux 預建二進位檔,支援 x64 與 arm64,可用 npm 安裝為開發相依套件",
+        "測試完整:spec/ 下有大量依 API 劃分的 *.spec.ts,涵蓋 IPC、視窗、網路、安全警告、fuses 等",
+        "CI 規模大:.github/workflows 包含建置、測試、clang-tidy、覆蓋率、效能基準、發佈與 Scorecards 等流程",
+        "抽樣的原始碼(safeStorage、ipcMain)結構清楚,非同步與 V8 生命週期處理細心,關鍵處有註解",
+        "儲存庫附有 .claude/skills,用於 Chromium 與 Node 版本升級、PR 分類等維護工作,可作為大型專案導入 AI 輔助維運的參考"
+      ],
+      "use_cases": [
+        "為現有網頁前端或內部工具製作跨平台桌面版",
+        "開發需要存取本機檔案、硬體或系統功能的 AI 桌面用戶端,例如本機模型推論的操作介面",
+        "搭配 Electron Fiddle 快速做 API 實驗與原型驗證",
+        "研究超大型 C++/TypeScript 專案如何管理上游修補(Chromium、Node patches)與 CI"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件、測試與 CI 都很扎實,最近一次推送為 2026-12-23,維護相當活躍。本次僅靜態閱讀少量檔案,未實際建置或執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "npm 套件在找不到執行檔時(npm/index.js),會呼叫 install.js 透過 @electron/get 下載預建二進位檔並解壓縮;預設以隨附的 checksums.json 驗證。",
+          "若設定 electron_use_remote_checksums 環境變數或對應的 npm 設定,install.js 就不使用隨附的 checksums.json;另可用環境變數覆寫平台、架構與執行檔目錄,在 CI 或共用環境中宜留意。",
+          "儲存庫內的 .claude/settings.json 預先允許部分 Claude Code 操作免逐次確認,包括 Read(*)、git add/commit/am、tee 與 e build 等指令;用 AI 代理工具開啟此儲存庫前建議先檢視。",
+          "根目錄 package.json 的 preinstall 僅執行 process.exit(0),prepare 會執行 husky 設定 git hooks;這只影響在原始碼目錄安裝相依套件的開發者。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "跨平台桌面開發的成熟主流選擇,需要做桌面版 AI 工具時值得優先評估,但要接受內含 Chromium 帶來的體積與資源成本。",
+      "_mode": "full"
+    }
+  },
+  "eslint/eslint": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        27775,
+        4,
+        11,
+        "Find and fix problems in your JavaScript code.",
+        "JavaScript"
+      ]
+    }
+  },
+  "gohugoio/hugo": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        90863,
+        14,
+        13,
+        "The world’s fastest framework for building websites.",
+        "Go"
+      ]
+    }
+  },
+  "mongodb/mongo": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        28778,
+        7,
+        15,
+        "The MongoDB Database",
+        "C++"
+      ]
+    }
+  },
+  "keycloak/keycloak": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        38580,
+        23,
+        16,
+        "Open Source Identity and Access Management For Modern Applications and Services",
+        "Java"
+      ]
+    }
+  },
+  "mrdoob/three.js": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        122281,
+        150,
+        22,
+        "JavaScript 3D Library.",
+        "JavaScript"
+      ]
+    }
+  },
+  "evanw/esbuild": {
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-24": [
+        40312,
+        4,
+        23,
+        "An extremely fast bundler for the web",
+        "Go"
       ]
     }
   }
