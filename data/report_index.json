@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-25",
+    "analyzed": 10,
+    "cached": 4,
+    "deferred": 4,
+    "top_name": "earendil-works/pi",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-24",
     "analyzed": 10,
     "cached": 3,
