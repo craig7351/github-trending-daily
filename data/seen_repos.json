@@ -1321,8 +1321,8 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 3,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 4,
     "stars_history": {
       "2026-07-26": [
         12965,
@@ -1444,6 +1444,13 @@
         10,
         "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "Go"
+      ],
+      "2026-12-26": [
+        61270,
+        469,
+        4,
+        "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "Go"
       ]
     },
     "last_analyzed": "2026-12-23",
@@ -1483,8 +1490,8 @@
       "verdict": "值得關注:工程紮實、測試完整,確定性流程搭配 Agent 的設計很值得 AI 研發人員參考;導入公司環境前,建議先關閉自動更新並確認 LLM 端點的資料政策。",
       "_mode": "full"
     },
-    "total_days_on_trending": 19,
-    "consecutive_days_on_trending": 3
+    "total_days_on_trending": 20,
+    "consecutive_days_on_trending": 4
   },
   "anthropics/claude-cookbooks": {
     "first_seen": "2026-07-26",
@@ -2346,8 +2353,8 @@
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-07-27",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-27": [
         15052,
@@ -2422,6 +2429,13 @@
         14,
         "The best way to control Claude Code, Codex and more from any computer or phone",
         "TypeScript"
+      ],
+      "2026-12-26": [
+        112269,
+        1281,
+        15,
+        "The best way to control Claude Code, Codex and more from any computer or phone",
+        "TypeScript"
       ]
     },
     "last_analyzed": "2026-12-25",
@@ -2460,8 +2474,8 @@
       "verdict": "若你日常使用多種 coding agent,或想用手機遠端盯任務,這個高熱度的開源專案值得立即試用。",
       "_mode": "light"
     },
-    "total_days_on_trending": 11,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 12,
+    "consecutive_days_on_trending": 2
   },
   "nodejs/node": {
     "first_seen": "2026-07-27",
@@ -28633,10 +28647,10 @@
   },
   "BerriAI/litellm": {
     "first_seen": "2026-10-10",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-10-10": [
         60668,
@@ -28649,6 +28663,13 @@
         65774,
         75,
         11,
+        "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "Python"
+      ],
+      "2026-12-26": [
+        66051,
+        271,
+        13,
         "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "Python"
       ]
@@ -32943,10 +32964,10 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-11-05": [
         12491,
@@ -32961,44 +32982,50 @@
         17,
         "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "Python"
+      ],
+      "2026-12-26": [
+        18072,
+        950,
+        1,
+        "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-11-05",
+    "last_analyzed": "2026-12-26",
     "analysis": {
-      "one_liner": "以 AI 為核心的個人新聞雷達,自動聚合多來源、評分過濾並產出中英雙語每日簡報",
-      "summary": "Horizon 是 Python 專案,可從 RSS、Hacker News、Reddit、Telegram、X、GitHub、財經新聞等來源抓取內容。它依「profile」(評分標準加輸出格式)讓 LLM 分析、去重、補充背景與社群討論,再產生中英文 Markdown 簡報。成品可發佈到 GitHub Pages,也可透過 Email、微信、飛書或 webhook 推送,並提供 MCP 伺服器讓 AI 助理呼叫各階段。",
+      "one_liner": "可自架的 AI 新聞雷達,彙整 RSS、HN、Reddit 等多種來源,經 LLM 評分、去重與補充背景後,產出多語每日簡報。",
+      "summary": "Horizon 是一套 Python 資訊彙整工具,解決好內容散落各處、人工篩選耗時的問題。它用可自訂的 Processing Profiles(Markdown 提示詞加 JSON 區塊定義)決定各類內容的評分標準與輸出格式,並可發布到 GitHub Pages、Email、微信或 Webhook,也提供 MCP server 與 Agent Skill。",
       "category": "ai-ml",
       "highlights": [
-        "Profile 機制:用 Markdown prompt 加 JSON 定義各類內容(科技新聞、工程文章、AI 創作者素材)的評分與輸出,通常不必改 Python",
-        "支援約十種來源,並有多種 LLM 後端(README 列出 Claude、GPT、Gemini、DeepSeek、Ollama 等),程式碼含 Azure、ChatGPT 登入等客戶端",
-        "內建 MCP 伺服器與 Agent Skill,可讓 AI 助理設定來源並執行管線",
-        "輸出管道完整:Markdown、Pages、Email、微信、webhook,並有 Dockerfile 與 docker-compose 部署",
-        "src/url_security.py 提供 SSRF 防護;tests/ 目錄下有大量依模組劃分的測試檔"
+        "Processing Profiles 讓不同內容類型各有評分量表與輸出結構,自訂時不必改 Python 程式",
+        "支援 Hacker News、RSS、Reddit、Telegram、X、GitHub、OpenBB、GDELT、Google News 等來源,部分來源可一併抓取社群討論",
+        "流程完整:路由、評分、門檻過濾、主題去重、配額平衡到多語摘要,也能透過 MCP 分階段呼叫",
+        "全文擷取模組使用具 SSRF 防護的請求函式,逐次檢查轉址目標並限制回應大小",
+        "支援多家 LLM 供應商與 Ollama,符合資格的 ChatGPT 訂閱者可用官方登入方式免 API key 使用"
       ],
       "use_cases": [
-        "自建每日科技或 AI 新聞簡報,並推送到 Email、飛書或微信",
-        "追蹤特定領域(財經、工程部落格、AI 創作)時,用自訂 profile 過濾雜訊",
-        "讓 Claude 等 AI 助理透過 MCP 管理並執行新聞管線",
-        "作為多來源爬取加 LLM 評分去重的 pipeline 參考實作"
+        "AI 研發人員每天自動追蹤模型、論文與工程部落格的重點",
+        "團隊把篩選後的技術情報推送到飛書、Slack、Discord 等群組",
+        "架設個人或社群的每日簡報網站(GitHub Pages)或電子報",
+        "作為 LLM 內容評分、去重與加值流程的參考實作"
       ],
       "quality": {
         "docs": 5,
-        "tests": 4,
+        "tests": 5,
         "activity": 5,
-        "comment": "文件完整:README 有英、中、日三語,docs/ 另有設定、評分、擴充器、profile 等專文。原始碼依 ai、scrapers、extractors、services、mcp、storage 分層,結構清楚。tests/ 內有大量針對各模組的測試檔(本次只看到檔名清單,未逐一檢視內容)。pushed_at 距今僅約兩天,並有 deploy-docs 工作流程。每日摘要的工作流程目前是 .disabled,且未看到獨立的測試 CI 設定,這是小缺點。"
+        "comment": "文件完整,有英、中、日三語 README,以及設定、Profile、升級與 MCP 指南。tests/ 有超過 80 個測試檔,CI 會檢查 lockfile、跑 pytest 並建置套件,Actions 以 commit SHA 固定版本。抽看的核心程式分層清楚、型別標註完整。最後推送日為 2026-12-25,維護活躍。CI 只測 Python 3.12 與 3.13,但 Dockerfile 使用 3.11,這個版本沒有納入 CI 矩陣。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "Dockerfile 以 COPY --from=ghcr.io/astral-sh/uv:latest 取得 uv,使用浮動的 latest 標籤而非固定版本;映像最後以非 root 使用者(uid 10001)執行",
-          "此工具需要設定多組 API 金鑰與憑證(LLM、Email、webhook、微信),另有 Twitter cookies 文件與 ChatGPT 登入流程(chatgpt_auth.py);使用時請妥善保管 .env 與 data/config.json",
-          "在 src/ 中搜尋 curl 管線、eval、exec、subprocess 與 base64,僅發現 base64 用於 PKCE 挑戰碼與微信 nonce,未見混淆程式碼或內嵌的長 base64 酬載",
-          "README 建議以 npx skills add Thysrael/Horizon --skill horizon -g 安裝 Agent Skill,屬於從外部套件來源安裝,使用者可先檢視內容再安裝",
-          "src/url_security.py 提供 SSRF 防護,會拒絕 localhost 與非公開網路位址,屬於正面的防護措施"
+          "scripts/daily-run.sh 每次執行會先拉取並合併 origin/main 的最新版本,再安裝依賴、執行,最後推送到 gh-pages 分支。若用於排程,等於自動套用上游更新,建議改用自己的 fork 或固定版本。",
+          "src/common/url_security.py 會先解析網域並檢查 IP,之後由 httpx 另行連線,並未固定使用已檢查過的 IP。在對 SSRF 要求嚴格的環境,建議再加上網路層的對外連線限制。",
+          "Dockerfile 從 ghcr.io/astral-sh/uv:latest 複製 uv,未固定版本。",
+          "README 的贊助商區塊列出多個第三方 LLM API 轉接服務。若採用,API 金鑰與送出的內容會經過該第三方,使用前請自行評估。"
         ]
       },
       "star_rating": 4,
-      "verdict": "架構成熟、文件與測試紮實、持續活躍的 AI 新聞聚合工具,對想自建每日簡報或研究 MCP 與 profile 化 LLM 管線的工程師很值得關注。",
+      "verdict": "值得關注:功能完整、測試與文件扎實,很適合想自架 AI 情報簡報的研發人員試用,部署排程前先留意自動更新與 API 供應商的選擇。",
       "_mode": "full"
     }
   },
@@ -37243,10 +37270,10 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -37282,42 +37309,49 @@
         8,
         "The Open Standard for Generative UI",
         "TypeScript"
+      ],
+      "2026-12-26": [
+        26016,
+        354,
+        12,
+        "The Open Standard for Generative UI",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-12-06",
+    "last_analyzed": "2026-12-26",
     "analysis": {
-      "one_liner": "OpenUI 是一套開放標準的 Generative UI 框架,以精簡、串流優先的 OpenUI Lang 讓 LLM 直接生成可渲染的介面。",
-      "summary": "OpenUI 是全端、與框架無關的 Generative UI 框架,核心為 OpenUI Lang,一種為串流設計的精簡語言。開發者定義元件庫後可自動產生系統提示詞,並在 React、Vue、Svelte、Angular 中隨 token 漸進渲染。README 聲稱比 JSON 格式最多省 67% token,並附基準測試。",
+      "one_liner": "以精簡串流語言 OpenUI Lang 為核心的全端生成式 UI 框架,讓 LLM 輸出直接渲染成可互動介面。",
+      "summary": "OpenUI 讓開發者定義元件庫、由此自動產生系統提示詞,再把模型串流輸出的 OpenUI Lang 逐步渲染成 UI,解決 LLM 回應只能呈現純文字或 markdown 的限制。核心與框架無關,支援 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose,也能輸出成 Slack、Teams、Discord 等平台的原生互動訊息。",
       "category": "framework",
       "highlights": [
-        "OpenUI Lang 為串流優先的精簡語言,README 的基準測試顯示總 token 數比 Vercel JSON-Render 少約 52.8%、比 Thesys C1 JSON 少約 51.7%",
-        "核心與框架無關,提供 React、Vue、Svelte、Angular 執行環境,並有內建圖表、表單、表格等元件庫與聊天介面",
-        "可從允許的元件庫自動產生提示詞,並以 Zod 定義型別化元件契約,限制模型只能輸出已註冊元件",
-        "整合生態完整:LangChain/LangGraph(AG-UI)、assistant-ui、React Email、A2UI、CLI 腳手架與瀏覽器 bundle",
-        "MIT 授權,一行 npx 指令即可建立可運行的範例應用"
+        "OpenUI Lang 專為串流生成設計,README 宣稱 token 用量比 JSON 最多少 67%",
+        "由元件庫自動產生提示詞,限定模型只能使用允許的元件",
+        "支援多種 Web 與原生行動端渲染器,並可透過 channels 套件輸出到聊天平台",
+        "整合 LangChain/LangGraph、assistant-ui、AG-UI 與 A2UI 協定,另有 Python 伺服器套件",
+        "提供 CLI 一行指令建立可執行的範例專案,MIT 授權"
       ],
       "use_cases": [
-        "打造能依對話即時生成圖表、表單與儀表板的 AI 助理或 Copilot",
-        "在 LangChain/LangGraph agent 中以 AG-UI 串流輸出結構化介面",
-        "降低 Generative UI 場景的 token 成本與首屏延遲",
-        "用 LLM 生成電子郵件或嵌入式小工具(CDN/iframe)"
+        "為 AI 助理或 Copilot 產品加入圖表、表單、表格等動態介面",
+        "讓 LangGraph 代理在前端串流呈現結構化結果",
+        "開發 Slack、Teams 等企業聊天機器人的互動卡片",
+        "以模型產生 Email 內容並匯出 HTML"
       ],
       "quality": {
         "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構清楚,有快速開始、流程圖、套件對照表與基準測試,並連到完整文件與 Playground。測試品質僅依 README 評估,未檢視原始碼(有 build CI 徽章)。最近才推送且今日趨勢明顯成長,專案活躍。"
+        "comment": "README 結構清楚,含快速上手、流程圖、套件總表與文件連結。測試部分僅依 README 評估,可見建置 CI 徽章,但未檢視原始碼與測試內容。最後推送為 2026-12-25,今日新增 354 顆星,活躍度高。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 的安裝方式為 npx @openuidev/cli@latest 與 npm install,屬一般套件管理流程,未出現 curl | bash 之類的做法",
-          "使用 @latest 會執行最新版 CLI,建議先確認套件來源與版本",
-          "僅依 README 評估,未進行原始碼層級審查"
+          "README 的安裝方式為 npm、npx、Swift Package Manager 與 Gradle 等套件管理工具;其中 `npx @openuidev/cli@latest` 會下載並執行最新版 CLI,重視可重現性者可改為指定版本。",
+          "README 列有可將事件批次傳送至 OpenUI Gateway 的託管可觀測性套件 observability-cloud,採用前宜確認傳送的資料內容。",
+          "本次僅依 README 評估,未進行原始碼層級審查。"
         ]
       },
       "star_rating": 4,
-      "verdict": "若你在做 Generative UI 或 agent 前端,這是值得優先試玩的框架,token 效率與多框架支援是亮點,但標準與生態仍待時間驗證。",
+      "verdict": "值得關注:若你正在做需要動態 UI 的 LLM 應用,建議實際試用,並以自己的模型與元件庫驗證 token 節省幅度及輸出穩定度。",
       "_mode": "light"
     }
   },
@@ -40723,10 +40757,10 @@
   },
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-23": [
         7843,
@@ -40745,6 +40779,13 @@
       "2026-12-25": [
         10004,
         986,
+        7,
+        "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "Python"
+      ],
+      "2026-12-26": [
+        11547,
+        1504,
         7,
         "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "Python"
@@ -40809,10 +40850,10 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-23": [
         167341,
@@ -40832,6 +40873,13 @@
         170038,
         1251,
         1,
+        "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "Python"
+      ],
+      "2026-12-26": [
+        171776,
+        1962,
+        6,
         "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "Python"
       ]
@@ -40969,15 +41017,22 @@
   },
   "mlflow/mlflow": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-24": [
         29453,
         14,
         1,
+        "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "Python"
+      ],
+      "2026-12-26": [
+        30309,
+        69,
+        5,
         "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "Python"
       ]
@@ -41365,15 +41420,22 @@
   },
   "google-gemini/demolab": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-25": [
         9393,
         560,
         2,
+        "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "JavaScript"
+      ],
+      "2026-12-26": [
+        10200,
+        870,
+        3,
         "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "JavaScript"
       ]
@@ -41434,10 +41496,10 @@
   },
   "pydantic/monty": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-26",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-25": [
         9859,
@@ -41445,7 +41507,49 @@
         16,
         "A secure Python sandbox, written in Rust, for code written by AI.",
         "Rust"
+      ],
+      "2026-12-26": [
+        10220,
+        294,
+        10,
+        "A secure Python sandbox, written in Rust, for code written by AI.",
+        "Rust"
       ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "Pydantic 團隊以 Rust 打造的 Python 沙箱,專門執行 AI 產生的程式碼。",
+      "summary": "Monty 是以 Rust 實作的沙箱直譯器,支援 Python 的一個子集,讓 LLM 產生的程式碼不必依賴容器就能執行,藉此降低延遲、複雜度與成本。沙箱內沒有檔案系統、環境變數與網路,只能透過宿主明確提供的函式與掛載目錄對外互動,並提供 Python、JavaScript/TypeScript 與 Rust 三種套件。",
+      "category": "ai-ml",
+      "highlights": [
+        "README 宣稱從執行中的 worker pool 取得新沙箱不到 1ms,沙箱服務則約 1500ms(專案自身數據,本次未實測)",
+        "能力採明確授予:宿主函式由呼叫端注入,掛載目錄預設為 overlay 模式,寫入只留在記憶體",
+        "以子行程 worker 隔離當機,pool 另支援透過 gRPC 連接遠端 worker",
+        "CI 包含 Rust 與 Python 測試、Miri、fuzzing 與覆蓋率,另有專門的掛載逃逸與安全性測試",
+        "附有威脅模型、漏洞通報政策,以及逐模組列出與 CPython 差異的限制文件"
+      ],
+      "use_cases": [
+        "AI Agent 的 Code Mode:讓模型寫 Python 串接多個工具呼叫,取代逐次的 tool call",
+        "需要低延遲、大量執行不受信任的短程式,但不想維運容器沙箱的後端服務",
+        "在 Node.js 或瀏覽器(WASM)環境中執行模型產生的 Python 邏輯"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件完整,涵蓋快速上手、安全模型、資源限制與相容性限制。抽樣的路徑安全、worker 傳輸與建置腳本程式碼,註解清楚說明設計理由,也有防禦性檢查。最近一次推送距今約一天,CI 流程完善。需留意它只支援 Python 子集,且 JavaScript 套件目前版本號為 1.8.0-beta.2。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "開發容器腳本 .devcontainer/setup.sh 在找不到 uv 時,會以 curl | sh 從 astral.sh 下載並執行安裝程式;此腳本用於開發環境佈建。同一腳本也會修改 ~/.bashrc,並在可免密碼 sudo 時寫入系統的 ld.so 設定。",
+          "官方文件提醒:'read-write' 掛載模式會把不受信任程式寫出的檔案寫入真實檔案系統。若掛載目錄位於 sys.path 等執行路徑上,宿主可能在 import 時執行到這些檔案。",
+          "SECURITY 文件指出主要風險來自注入沙箱的內容;提供給沙箱的宿主函式應視為對不受信任程式開放的介面來設計。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "很值得 AI Agent 開發者立即關注:定位明確、工程扎實,導入前請先確認所需的 Python 功能在支援範圍內。",
+      "_mode": "full"
     }
   },
   "x119/OpenIHU": {
@@ -41462,6 +41566,274 @@
         "Take control of your Volvo.",
         "Python"
       ]
+    }
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-26": [
+        77656,
+        2375,
+        2,
+        "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "Dart"
+      ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "把 DeepSeek Harness、Claude Code、Codex 等多種 coding agent 裝進手機的跨平台社群客戶端,可本機執行或遠端操控電腦。",
+      "summary": "DSH Go 是以 Flutter/Dart 開發的非官方開源客戶端,支援 Android、iOS、HarmonyOS、Windows、macOS 與 Linux。它讓使用者在同一介面操作多種 coding agent,可在手機本機跑引擎,或透過 SSH、區網閘道遠端控制電腦,解決離開座位後難以監看與指揮 agent 的問題。",
+      "category": "app",
+      "highlights": [
+        "支援 Claude Code、Codex、Gemini CLI、OpenCode、Qwen Code 及自訂 ACP agent,相容的 agent 可共用同一組 API key",
+        "Android、iOS、HarmonyOS 可在裝置本機執行 DSH 引擎,也能經 SSH 或區網閘道連到未安裝 DSH 的電腦",
+        "Agent Hive 可將多台裝置上的 agent 組成協作房間,提供任務看板、各席位權限與集中審批",
+        "內建外掛市集、MCP 伺服器管理,以及飛書、企業微信、釘釘、Notion、Linear 連接器",
+        "另有手機自動化控制、語音通話、Live2D 陪伴房間與寵物等功能,可用簡易模式隱藏陪伴類模組"
+      ],
+      "use_cases": [
+        "外出時用手機查看、插話引導或審批電腦上執行中的 coding agent",
+        "用單一介面管理多種 agent 與多台開發機、Linux 伺服器",
+        "在沒有電腦的情況下,於手機本機執行 agent 處理輕量任務",
+        "研究行動端 agent 客戶端與多 agent 協作的介面設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構完整,涵蓋功能、各平台安裝、原始碼建置與 FAQ,並提供六種語言版本及使用指南、架構文件連結。最近推送於 2026-12-24,今日新增 2375 星,熱度高。本次僅依 README 評估,未檢視原始碼,測試狀況無法確認。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "README 指出 iOS IPA 與 HarmonyOS HAP 未簽章,需自行簽署或側載;Android 以 APK 安裝",
+          "README 指出 macOS 版本未經 Apple 公證,首次啟動被阻擋後需在系統設定中手動允許",
+          "選用的手機控制功能會使用 Android 無障礙服務/Shizuku 等系統能力;README 稱密碼、付款等敏感步驟預設封鎖",
+          "應用程式會處理模型 API key 並可經 SSH 或區網連線到電腦,建議使用權限受限的金鑰與帳號",
+          "匿名彙總統計可在設定中關閉;README 稱不包含提示詞、對話、金鑰或檔案",
+          "本次僅依 README 判讀,未進行原始碼層級審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "若想用手機遙控或隨身執行 coding agent,很值得試用;但權限範圍大,導入工作環境前應先審查,並留意 AGPL-3.0 的授權義務。",
+      "_mode": "light"
+    }
+  },
+  "Gamer92000/echo-dot-assist": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-26": [
+        3764,
+        281,
+        8,
+        "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "C"
+      ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "把舊款 Amazon Echo 改造成不連 Amazon 雲端的 Home Assistant 本地語音衛星。",
+      "summary": "本專案保留 Echo 原廠的麥克風前端處理與喚醒詞引擎,改用 C 語言常駐程式 hassmic 取代 Alexa,以 ESPHome 或 Wyoming 協定接上 Home Assistant。它解決的是 DIY 語音助理遠場收音品質不佳、舊 Echo 又依賴雲端的問題,另支援多房音樂、藍牙喇叭與 BLE proxy。需要解鎖 bootloader 並寫入系統分割區,各機型支援成熟度不一。",
+      "category": "app",
+      "highlights": [
+        "沿用 Amazon 原廠的遠場收音與喚醒詞引擎,同時以防火牆限制 Amazon 程式對外連線,韌體更新也一併阻擋",
+        "支援 Echo Dot、Echo、Echo Show、Echo Input 多款機型,其中 Dot 4、Dot 5、Echo 4 仍屬需手動安裝的開發中狀態",
+        "更新包需通過簽章驗證,新版未通過自我測試會退回上一個可用版本",
+        "多台 Echo 可在區網內自行協調只由一台回應,另有 Drop In 對講、Music Assistant 多房音樂與實驗性外掛沙箱",
+        "README 明確揭露程式碼與文件由 AI(Claude)與作者對話產生、未經稽核,適合作為 AI 輔助開發嵌入式專案的觀察案例"
+      ],
+      "use_cases": [
+        "把閒置的舊 Echo 回收成 Home Assistant Assist 的房間語音終端",
+        "想要本地語音控制、不希望語音送往 Amazon 雲端的智慧家庭使用者",
+        "搭配 Music Assistant 建置多房音樂,或兼作藍牙喇叭與 Home Assistant 藍牙代理",
+        "研究嵌入式 Linux/Android 裝置改造、OTA 簽章更新與外掛沙箱設計"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件非常完整,含安裝、復原、安全威脅模型與 Wiki,但部分內容冗長、修補歷史夾雜其中,閱讀負擔偏高。tests/ 有大量模擬 Home Assistant 的整合測試,CI 分片執行並建置多機型,Actions 以 commit 固定版本。抽看 ota.c 與 statefile.c,註解詳盡,對斷電寫入與惡意連線等邊界情況有具體處理;最近推送為今天。僅抽樣檢視,且專案自述未經稽核、每款機型只在一台裝置上試過。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "安裝流程需解鎖 bootloader(使用第三方漏洞利用工具,依文件由使用者手動執行)並寫入系統分割區,README 警告可能導致裝置變磚",
+          "README 自述程式碼與文件由 AI 產生、未經稽核,防火牆或更新機制若有錯誤,裝置可能仍連網或在區網中暴露",
+          "依安全文件,解鎖後的 adb 是無需驗證的 root shell;Wi-Fi 上預設關閉,開啟期間區網內任何人都可取得 root",
+          "依安全文件,設定頁面使用純 HTTP;在 Home Assistant 納入裝置並設定金鑰之前,區網內任何人都能連線;Wyoming 模式則不加密也不驗證",
+          "建置與安裝腳本會從外部下載工具鏈、Magisk、鍵盤 APK 等;抽查到的 NDK、Zig、Magisk、鍵盤 APK 有固定 SHA-256,Kiosk Satellite 取最新版並依文件比對簽章憑證",
+          "儲存庫內含一個預先打包的 scripts/device/hassmic-home.apk,由 tools/mkhome.py 產生,該腳本說明其為不含程式碼的主畫面 APK"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "手上有支援型號舊 Echo 的 Home Assistant 使用者很值得關注,但請先讀安全文件,並接受變磚與未經稽核的風險。",
+      "_mode": "full"
+    }
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-26": [
+        9665,
+        83,
+        9,
+        "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "為 DeepSeek Harness 打造的終端機介面，可在同一套 TUI 中切換 DSH、Claude、Codex 等多種 coding agent 核心。",
+      "summary": "dsh-TUI 是以 TypeScript、React 與 Ink 風格渲染器開發的終端機介面外掛，用來操作 DeepSeek Harness 的 agent、工作階段與工具。它提供分割工作區、side-by-side diff、agent team 面板、工作階段匯入與外掛系統，並可透過 ACP 連接 Gemini、Qwen、OpenCode 等其他 agent。",
+      "category": "devtool",
+      "highlights": [
+        "以 /kernel 在 DSH、Claude、Codex 核心間切換，也支援多種 ACP agent",
+        "終端機內支援串流思考、分割 diff、滑鼠操作、Mermaid／LaTeX 與 Kitty／Sixel 圖片顯示",
+        "dsh-tui migrate 可用唯讀方式匯入 Claude Code、Codex 等工具的歷史工作階段",
+        "提供大量 verify 腳本、錄製資料的 golden 比對與多個 GitHub Actions 工作流程",
+        "中英雙語文件完整，另附 Windows 一鍵安裝程式與 npm 安裝方式"
+      ],
+      "use_cases": [
+        "使用 DeepSeek Harness，且偏好在終端機完成 coding agent 工作的開發者",
+        "想用單一介面操作多種 agent 後端、比較使用體驗的 AI 研發人員",
+        "研究終端機 UI 渲染、agent 轉接層與外掛架構的工程師"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 與中英文件完整。抽查的啟動器、餘額查詢與 star 功能，註解清楚，有錯誤處理、逾時控制與測試注入點。測試以大量自製 verify 腳本搭配 CI 建置門禁為主（本次僅靜態檢視，未實際執行）。最近推送時間為今日，版本迭代頻繁；peerDependencies 列出很長的版本清單，顯示需持續跟進上游變動。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "cordis.patch.yml 設定在 Windows 上使用 danger-full-access 沙箱模式，且核准策略為 never，agent 執行指令前不會詢問；README 已明確提醒。在含敏感憑證或不受信任的專案中使用前，建議先收緊權限。",
+          "提供 /star 類的一鍵功能，會使用本機已登入的 gh CLI 為本專案按 star；依程式註解，僅在使用者主動操作時執行。",
+          "外掛可由本機路徑、Git 網址或 npm 套件安裝，安裝第三方外掛前宜自行審查來源。",
+          "package.json 的生命週期腳本僅見 prepare（檢查 submodule 後編譯），未見 preinstall 或 postinstall。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "如果你在用 DeepSeek Harness 或想要多核心的 agent 終端介面，值得試用；Windows 使用者請先調整預設權限。",
+      "_mode": "full"
+    }
+  },
+  "armanlife/arman-vpn-client": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-26": [
+        2485,
+        340,
+        11,
+        "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "非官方的 Firefox VPN 跨平台用戶端,用自己的 Mozilla 帳號即可在 Android、Windows、macOS、Linux 上連線。",
+      "summary": "Arman VPN 是以 Go 核心搭配 Flutter 介面寫成的第三方 VPN 用戶端,透過 Mozilla 帳號使用 Fastly 基礎設施上的 HTTP/1.1、2、3 通道。它把這項服務帶到多個桌面與行動平台,另提供 Linux 伺服器核心、網頁管理面板、Docker 映像,以及在受限網路下的 TLS 分段與中繼等功能。此專案與 Mozilla 無任何隸屬或背書關係。",
+      "category": "app",
+      "highlights": [
+        "涵蓋 Android(含 Android TV)、Windows、macOS、Linux,另有無桌面的伺服器核心、Docker 映像與 OpenWrt 指南",
+        "網路技術內容豐富:使用 uTLS 模擬 Firefox TLS 指紋、支援 HTTP/3、分流、TUN 模式、ECH 與中繼備援",
+        "Go 核心有大量測試,CI 會執行 go vet、go test、flutter analyze/test,Linux 上還有實際 TUN 端對端測試",
+        "發行流程會產生 SHA-256 清單並以 ed25519 簽章,外部 WARP 引擎下載也固定了校驗值"
+      ],
+      "use_cases": [
+        "想在非官方支援的平台上,用自己的 Mozilla 帳號使用 Firefox VPN",
+        "在 Linux 伺服器或路由器上架設 SOCKS5/HTTP 代理,並用網頁面板管理",
+        "研究 Go 的 TUN、QUIC、TLS 指紋與跨平台系統代理實作",
+        "參考 Go 核心搭配 Flutter 介面的多平台打包與簽章更新流程"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 有英、簡中、俄、波斯文版本,下載、安裝與服務限制交代清楚。抽查的程式碼結構分明、註解詳盡,會說明設計取捨;測試涵蓋面廣,CI 完整,近期仍有推送。本次僅靜態閱讀部分檔案,未實際建置或執行測試。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "此為非官方用戶端,需以 Mozilla 帳號登入;使用前應自行評估將帳號交由第三方程式處理,以及是否符合 Mozilla 服務條款。",
+          "README 建議以 curl | bash 執行 main 分支上的 install.sh。腳本會用同一發行版的 SHA256SUMS.txt 校驗下載檔,但抓不到該清單時只顯示警告並略過校驗;在已讀的前 200 行中未見簽章驗證。",
+          "建置流程支援從另一個儲存庫取得「build profile」並注入程式碼(.github/actions/build-profile),該內容不在本儲存庫中。僅憑原始碼無法判斷官方發行檔是否包含它,重視可稽核性者可考慮自行建置。",
+          "當直接連 Mozilla Guardian API 失敗時,程式有自動中繼機制,中繼清單取自遠端 manifest,API 請求會經由清單中的中繼轉送。依程式註解,未具中繼授權的建置版本不會使用此中繼池。",
+          "建置時會下載 arman-org/Aether 發布的預編譯 WARP 引擎執行檔,並以固定的 SHA-256 校驗;其原始碼不在本儲存庫中。",
+          "README 所列的伺服器網頁面板網址為 HTTP;若要對外開放,建議搭配 SSH 通道或 TLS 反向代理。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "工程完成度高,Go 網路實作值得參考;實際使用前請留意非官方性質、帳號風險與發行檔可稽核性。",
+      "_mode": "full"
+    }
+  },
+  "0x0funky/agent-sprite-forge": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-26": [
+        7412,
+        142,
+        14,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-26",
+    "analysis": {
+      "one_liner": "讓 Claude Code、Codex、Grok、Antigravity 等代理把一句需求做成 2D 遊戲美術（角色、動作、地圖），甚至可在瀏覽器遊玩的小遊戲的 agent skills 套件。",
+      "summary": "這是一組 agent skills 加上確定性的 Python 工具：代理呼叫影像與影片生成模型產出角色定稿與動作片段，再由程式完成去背、對位、循環與重定時、像素化及引擎格式匯出。它主要解決 AI 生圖「像素不真、角色不一致、影格破損、難以直接進遊戲引擎」的問題。",
+      "category": "ai-ml",
+      "highlights": [
+        "從一張核可的定稿圖產出整套動作，含品質閘門、重拍、循環挑選與 animation.json、Godot、Aseprite 匯出",
+        "像素化流程以網格偵測、限定調色盤與二值透明度，把 AI 圖讀回成真正的像素圖",
+        "生成路由依序嘗試自備 API 金鑰、本機 Codex／Antigravity／Grok CLI，最後退回程式繪圖，並記錄花費帳本",
+        "v1.0 可做 HD-2D 頭目戰、有景深的橫向卷軸與俯視地圖，輸出單一 HTML 檔（前兩者的景深效果需 Blender）",
+        "tests/ 有大量 pytest 與 node 測試，文件也明列尚未驗證的部分"
+      ],
+      "use_cases": [
+        "獨立開發者或 game jam 快速產出 2D 角色動作、特效與地圖素材原型",
+        "做可在瀏覽器直接遊玩的展示 demo，用於提案或概念驗證",
+        "AI 研發人員參考如何設計 agent skill：以確定性工具和量測閘門約束生成模型的輸出"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 4,
+        "comment": "README 詳盡且有多語版本（含繁中），另有已知限制與驗證紀錄；缺點是 README 很長，版本更新內容多於上手說明。測試檔案涵蓋面廣（本次未實際執行），但 repo 中沒有 .github CI 設定，已知限制文件（標示為 0.4.0）也寫明測試僅在本機執行。最近推送為 2026-12-25，更新頻繁；未取得 issue 數據。抽樣的程式碼有逾時、錯誤處理與子程序以參數陣列呼叫等作法，品質良好。引擎匯入與跨平台仍多未驗證。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "工具會呼叫外部付費生成 API（OpenAI、Gemini、xAI、BytePlus、fal.ai），README 說明只要設定金鑰就不逐次詢問，且預設沒有花費上限；建議自行設定 --budget-usd 或 --max-calls",
+          "API 金鑰可放在環境變數或使用者設定資料夾的明文 config.json；README 表示金鑰不會被列印、記錄或傳給子程序（本次未逐一驗證）",
+          "工具會以子程序呼叫本機已登入的 Codex、Antigravity、Grok CLI 並使用其訂閱額度。Codex 路由帶唯讀沙箱參數；Antigravity 路由以 accept-edits 模式執行，程式註解指出該 CLI 沒有停用 shell 等工具的開關",
+          "安裝腳本 tools/install_skills.py 會替換代理 skills 目錄中的同名資料夾（文件說明會先備份）；抽查範圍內未見安裝時自動執行的腳本或 curl|bash 安裝方式"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注：它把生成模型接上可量測的後處理管線，工程扎實；但效果依賴付費或訂閱的生成服務，引擎匯入與跨平台仍需自行驗證。",
+      "_mode": "full"
     }
   }
 }

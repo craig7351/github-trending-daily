@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-26",
+    "analyzed": 8,
+    "cached": 7,
+    "deferred": 0,
+    "top_name": "pydantic/monty",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-25",
     "analyzed": 10,
     "cached": 4,
