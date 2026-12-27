@@ -1321,8 +1321,8 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 4,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 5,
     "stars_history": {
       "2026-07-26": [
         12965,
@@ -1451,6 +1451,13 @@
         4,
         "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "Go"
+      ],
+      "2026-12-27": [
+        61896,
+        433,
+        8,
+        "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "Go"
       ]
     },
     "last_analyzed": "2026-12-23",
@@ -1490,8 +1497,8 @@
       "verdict": "值得關注:工程紮實、測試完整,確定性流程搭配 Agent 的設計很值得 AI 研發人員參考;導入公司環境前,建議先關閉自動更新並確認 LLM 端點的資料政策。",
       "_mode": "full"
     },
-    "total_days_on_trending": 20,
-    "consecutive_days_on_trending": 4
+    "total_days_on_trending": 21,
+    "consecutive_days_on_trending": 5
   },
   "anthropics/claude-cookbooks": {
     "first_seen": "2026-07-26",
@@ -26294,10 +26301,10 @@
   },
   "anthropics/claude-code-action": {
     "first_seen": "2026-09-27",
-    "last_seen": "2026-09-27",
+    "last_seen": "2026-12-27",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-09-27": [
         9091,
@@ -26305,41 +26312,50 @@
         12,
         "",
         "TypeScript"
+      ],
+      "2026-12-27": [
+        11021,
+        253,
+        6,
+        "",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-09-27",
+    "last_analyzed": "2026-12-27",
     "analysis": {
+      "one_liner": "Anthropic 的 GitHub Action,讓 Claude Code 在 PR 與 Issue 中回答問題、審查程式碼並實作修改。",
+      "summary": "這是把 Claude Code 接進 GitHub Actions 的官方命名空間(anthropics)專案,可由 @claude 提及、指派、標籤或自訂 prompt 觸發,自動做 code review、issue 分類與修改程式碼。它在使用者自己的 runner 上執行,支援 Anthropic API、Amazon Bedrock、Google Vertex AI 與 Microsoft Foundry,省去團隊自行串接 LLM 與 GitHub API、處理權限控管的工作。",
       "category": "devtool",
-      "one_liner": "Anthropic 官方推出的 GitHub Action,讓 Claude Code 可以自動回覆 PR/Issue、進行程式碼審查並直接實作修改。",
-      "summary": "這是一個可放進 GitHub workflow 的 composite action,能依據事件類型(@claude 提及、issue 指派、標籤觸發等)自動偵測執行模式,呼叫 Claude Code SDK 在使用者自己的 runner 上執行程式碼審查、問答或實作修改,並將結果以留言、分支、結構化輸出等形式回寫到 GitHub。支援 Anthropic 原生 API、AWS Bedrock、Google Vertex AI、Microsoft Foundry 等多種驗證後端。",
       "highlights": [
-        "官方(Anthropic)維護,程式碼結構清晰,採 TypeScript + Bun,模組化程度高(entrypoints/github/mcp/modes 分層明確)",
-        "測試涵蓋面廣,test/ 目錄有 45+ 個測試檔涵蓋權限檢查、sanitizer、token、路徑驗證等安全相關邏輯",
-        "內建多層安全機制:寫入權限檢查(checkWritePermissions)、PR 分支的 .claude/.mcp.json 設定會從 base branch 還原以防止攻擊者透過 PR 注入設定、輸出內容會做 secrets redaction",
-        "CI workflow 數量多(ci.yml、release.yml、多個 test-*.yml),顯示持續整合與多情境測試被認真對待",
-        "文件完整,README 連結多份專屆文件(setup、security、faq、cloud-providers 等),並提供 v0.x 升級指南"
+        "依事件內容自動判斷執行模式:互動式回覆(tag)或依 prompt 自動化(agent)",
+        "支援多種認證方式,包含 API key、OAuth token 與 GitHub OIDC 工作負載身分聯合,可不必保存靜態金鑰",
+        "權限與不受信任輸入的防護相當細緻:寫入權限檢查、預設略過 fork PR、限制外部作者 PR 可執行的指令、清除隱藏字元與遮蔽機密",
+        "可透過 `--json-schema` 取得結構化輸出,直接作為後續 workflow 步驟的輸入",
+        "附多個可直接套用的 workflow 範例,涵蓋 PR 審查、issue 去重、CI 失敗自動修復等"
       ],
       "use_cases": [
-        "在企業或個人 repo 中設定 @claude 觸發,讓 Claude 自動回答 issue/PR 討論或提出修改建議",
-        "建立自動化 PR Code Review 流程,依路徑或標籤觸發客製化審查規則",
-        "串接 AWS Bedrock / Google Vertex / Microsoft Foundry,在企業合規要求下使用 Claude 進行 GitHub 自動化",
-        "Issue Triage 與自動標籤、排程維護等 DIY 自動化腳本"
+        "團隊 repo 的 PR 自動初審,依路徑或作者套用不同的審查規則",
+        "Issue 自動分類、貼標籤與去重",
+        "在 PR 或 Issue 留言 @claude,請它解釋程式碼或實作小型修正與重構",
+        "作為設計 LLM agent CI 整合時的安全防護參考實作"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件與測試都非常完整,程式碼分層清楚且有大量針對安全情境(權限繞過、路徑注入、secrets 洩漏)的專門測試與防護邏輯,反映出對供應鏈與 prompt injection 風險的高度重視。action.yml 內也有大量註解說明各種邊界情況與已知 issue 的因應方式,工程成熟度高。"
+        "comment": "文件完整,有設定、安全性、雲端供應商、遷移指南與範例。測試目錄約有上百個測試檔,CI 執行測試、型別檢查與格式檢查。抽看的權限檢查、內容清理與主程式進入點,結構清楚,註解多半說明設計理由。最後推送日為 2026-12-24,維護活躍。action.yml 的環境變數與 shell 處理偏複雜,二次開發需花時間理解。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "action.yml 與 src/entrypoints/run.ts 中會執行 `curl -fsSL https://claude.ai/install.sh | bash` 來安裝 Claude Code CLI,屬於常見的官方安裝腳本模式,但使用者應留意這代表 workflow 執行時會從外部網址下載並執行安裝腳本",
-          "action 支援 `allowed_non_write_users` 與 `allowed_bots` 設定為 '*' 以繞過寫入權限檢查,文件與程式碼中都有明確標示 SECURITY WARNING,若使用者誤設為 '*' 且套用於公開 repo,可能讓無寫入權限的外部使用者或任意 bot 觸發此 action"
+          "執行時會以 `curl -fsSL https://claude.ai/install.sh | bash` 安裝指定版本(2.1.358)的 Claude Code,見 `src/entrypoints/run.ts` 與 `base-action/action.yml`;抽看的安裝指令中未見對安裝腳本本身做雜湊驗證。可用 `path_to_claude_code_executable` 改用自備執行檔。",
+          "設定 `allowed_non_write_users` 時,Linux runner 上會嘗試以 sudo 安裝 bubblewrap 與 socat,並在適用的系統上將 `kernel.apparmor_restrict_unprivileged_userns` 設為 0;使用 self-hosted runner 者應留意此系統層級變更。",
+          "`allowed_non_write_users` 與 `allowed_bots='*'` 會放寬觸發者限制,專案文件已註明有 prompt injection 風險,建議僅用於權限很低的 workflow。",
+          "`show_full_output` 開啟後,完整工具執行結果會寫入 Actions 日誌,可能包含機密資訊;此選項預設關閉。"
         ]
       },
       "star_rating": 5,
-      "verdict": "官方維護、工程品質與安全考量都在水準之上,對於想在 GitHub 流程中導入 Claude Code 自動化的團隊,是值得立即嘗試的首選工具。",
+      "verdict": "值得關注:想把 AI 審查與自動修改導入 GitHub 流程的團隊可優先評估,但開放外部使用者觸發前,務必先讀安全性文件並收緊權限。",
       "_mode": "full"
     }
   },
@@ -32964,10 +32980,10 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-11-05": [
         12491,
@@ -32986,6 +33002,13 @@
       "2026-12-26": [
         18072,
         950,
+        1,
+        "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "Python"
+      ],
+      "2026-12-27": [
+        19617,
+        1276,
         1,
         "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "Python"
@@ -33684,10 +33707,10 @@
   },
   "meta/astryx": {
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-13",
-    "days_on_trending": 6,
-    "consecutive_days_on_trending": 6,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-11-08": [
         14531,
@@ -33730,42 +33753,50 @@
         10,
         "An open source design system that's fully customizable and agent ready",
         "TypeScript"
+      ],
+      "2026-12-27": [
+        37839,
+        183,
+        12,
+        "An open source design system that's fully customizable and agent ready",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-11-08",
+    "last_analyzed": "2026-12-27",
     "analysis": {
-      "one_liner": "Meta 開源的 React 19 + StyleX 設計系統,提供 150+ 元件,並針對人類與 AI 代理協作開發設計。",
-      "summary": "Astryx 是在 Meta 內部發展八年的設計系統,現已開源(Beta)。它提供 150+ 無障礙元件、主題、深色模式、模板與 CLI,使用者只需匯入預建 CSS 即可使用,不需要 build plugin。API、文件與 CLI 一併設計,讓開發者與 AI 助理能用同一套參考資料開發。",
+      "one_liner": "Meta 開源的設計系統,基於 React 19 與 StyleX,提供 150+ 無障礙元件,並主打讓開發者與 AI 代理用同一套工具建構介面。",
+      "summary": "Astryx 是在 Meta 內部發展約八年的設計系統,目前以 Beta 階段開源,包含元件、主題、深色模式、範本與 CLI。它以預先編譯的 CSS 搭配具型別的 React 元件,解決設計系統難以客製、綁定特定樣式工具,以及 AI 助理產生 UI 時只能靠猜的問題。",
       "category": "framework",
       "highlights": [
-        "Meta 內部八年經驗,README 稱支援 13,000+ 應用,150+ 元件並有完整 TypeScript 型別",
-        "無樣式綁定:StyleX 對使用者透明,可用 Tailwind、CSS Modules 或純 CSS 以 className 覆寫",
-        "主題以 CSS 自訂屬性覆寫實現,內建七款主題(neutral、butter、chocolate、matcha 等)",
-        "swizzle 指令可將元件完整原始碼匯出到專案自行維護",
-        "CLI 提供元件文件、模板、腳手架與 codemod,為 AI 代理而設計"
+        "README 稱其為 Meta 內部使用量最大的設計系統,支撐超過 13,000 個應用程式",
+        "對 AI 代理友善:CLI 的 init 指令會把使用指南寫入 AGENTS.md/CLAUDE.md",
+        "不綁定樣式方案:內部用 StyleX,使用者可用 Tailwind、CSS Modules 或原生 CSS 覆寫,且不需建置外掛",
+        "開放內部結構:底層元件直接匯出,並可用 swizzle 將元件完整原始碼匯出到自己專案中維護",
+        "主題以 CSS 自訂屬性覆寫實現,內建七套可客製主題"
       ],
       "use_cases": [
-        "為 React 19 專案建立可高度客製的企業級 UI 元件庫",
-        "讓 AI 編碼助理依據一致的慣例與 CLI 文件產生介面程式碼",
-        "需要深色模式與品牌主題的後台、資料表格與表單流程應用",
-        "研究大型設計系統的 API 慣例與 agent-ready 文件設計"
+        "React 19 專案需要快速建立一致且無障礙的內部工具或管理後台",
+        "搭配 Claude Code 等 AI 程式助理產生 UI,讓代理依固定慣例與文件使用元件",
+        "需要品牌化主題、但不想 fork 或層層包裝元件的產品團隊",
+        "作為研究「如何設計對 AI 代理友善的函式庫、文件與 CLI」的參考案例"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,涵蓋安裝、套件、原則、貢獻指南,並有文件站、Storybook 與 Sandbox。僅憑 README 評估,無法檢視測試程式碼;README 提及 Vitest 與 DOM 測試。最近有推送且熱度高,目前仍為 Beta。"
+        "comment": "README 結構完整,涵蓋安裝、套件說明、設計原則與貢獻指南,另有文件站與 Storybook 連結。測試評分僅依 README 判斷,未檢視原始碼;文中僅提及測試工具與 DOM 測試指令。最後推送時間為 2026-12-27,且今日登上 trending(+183 星),維護活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 安裝方式為標準 npm/pnpm/yarn 套件安裝,另可全域安裝 CLI(npm i -g),未見 curl | bash 類指令",
-          "未進行原始碼層級審查;CLI 會被 AI 代理呼叫,建議使用前確認套件來源與版本",
-          "部分套件(vega、charts)僅發佈於 @canary 標籤,尚無穩定版"
+          "安裝方式為一般的 npm/pnpm/yarn 套件安裝,README 未出現 curl | bash 類指令",
+          "CLI 的 init 指令會將指南寫入 AGENTS.md/CLAUDE.md,這些檔案會影響 AI 代理行為,建議執行後檢視變更內容",
+          "README 建議可選擇全域安裝 CLI,讓各程式代理都能辨識 Astryx;請依需求決定是否採用",
+          "本次僅依 README 評估,未進行原始碼層級審查"
         ]
       },
       "star_rating": 4,
-      "verdict": "來自 Meta 的成熟設計系統,主打 AI 代理友善與低綁定,對 React 團隊與 agent 工作流值得關注;但仍為 Beta,導入前宜評估穩定性。",
+      "verdict": "值得關注,尤其是它面向 AI 代理的 CLI 與文件設計;但目前仍是 Beta 且要求 React 19+,導入正式產品前應先小範圍試用。",
       "_mode": "light"
     }
   },
@@ -37270,10 +37301,10 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-12-05": [
         17192,
@@ -37314,6 +37345,13 @@
         26016,
         354,
         12,
+        "The Open Standard for Generative UI",
+        "TypeScript"
+      ],
+      "2026-12-27": [
+        26807,
+        938,
+        7,
         "The Open Standard for Generative UI",
         "TypeScript"
       ]
@@ -40757,10 +40795,10 @@
   },
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-23": [
         7843,
@@ -40787,6 +40825,13 @@
         11547,
         1504,
         7,
+        "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "Python"
+      ],
+      "2026-12-27": [
+        12910,
+        1380,
+        5,
         "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "Python"
       ]
@@ -40850,10 +40895,10 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-23": [
         167341,
@@ -40880,6 +40925,13 @@
         171776,
         1962,
         6,
+        "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "Python"
+      ],
+      "2026-12-27": [
+        173007,
+        1299,
+        3,
         "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "Python"
       ]
@@ -41420,10 +41472,10 @@
   },
   "google-gemini/demolab": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-25": [
         9393,
@@ -41436,6 +41488,13 @@
         10200,
         870,
         3,
+        "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "JavaScript"
+      ],
+      "2026-12-27": [
+        10786,
+        740,
+        9,
         "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "JavaScript"
       ]
@@ -41786,15 +41845,22 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-27",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-26": [
         7412,
         142,
         14,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2026-12-27": [
+        8046,
+        512,
+        2,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
       ]
@@ -41833,6 +41899,318 @@
       },
       "star_rating": 4,
       "verdict": "值得關注：它把生成模型接上可量測的後處理管線，工程扎實；但效果依賴付費或訂閱的生成服務，引擎匯入與跨平台仍需自行驗證。",
+      "_mode": "full"
+    }
+  },
+  "google/or-tools": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        15318,
+        207,
+        4,
+        "Google's Operations Research tools:",
+        "C++"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "Google 開源的組合最佳化工具套件,涵蓋限制規劃、線性規劃、車輛路徑與圖論演算法。",
+      "summary": "OR-Tools 是 Google 以 C++ 開發、提供 Python、C# 與 Java 介面的最佳化套件,用來解決排程、路徑規劃、裝箱與資源分配等組合最佳化問題。套件內含 CP-SAT、Glop、PDLP 等自家求解器,也可透過 MPSolver 與 MathOpt 串接商用或其他開源求解器。",
+      "category": "library",
+      "highlights": [
+        "內建 CP 與 CP-SAT 限制規劃求解器,以及 Glop、PDLP 兩種線性規劃求解器",
+        "提供旅行推銷員(TSP)、車輛路徑(VRP)、裝箱、背包與集合覆蓋等演算法",
+        "支援 C++、Python、C#、Java,並可由 PyPI、NuGet、Maven Central 取得套件",
+        "以 MPSolver 與 MathOpt 包裝商用及開源求解器,包含混合整數規劃",
+        "採 Apache-2.0 授權,支援 CMake 與 Bazel 建置,附大量多語言範例與 Notebook"
+      ],
+      "use_cases": [
+        "工廠生產排程、人員排班與任務指派",
+        "物流配送與車隊路徑規劃",
+        "運算資源、預算或產能的最佳分配",
+        "在 AI 系統中搭配模型預測結果,做帶限制條件的決策最佳化"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有元件地圖、建置方式與官方開發者文件連結;但仍保留「Make 舊版建置」段落,與前文所述 Makefile 已不提供互相矛盾,列出的測試平台版本也偏舊。測試評分僅依 README 判斷,未檢視原始碼。最近推送日為 2026-12-24,且今日登上 Trending,維護活躍。"
+      },
+      "security": {
+        "risk_level": "none",
+        "findings": []
+      },
+      "star_rating": 5,
+      "verdict": "值得關注:做排程、路徑或資源分配問題時,這是應優先評估的成熟開源工具,CP-SAT 尤其值得熟悉。",
+      "_mode": "light"
+    }
+  },
+  "future-agi/future-agi": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        6482,
+        906,
+        10,
+        "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "開源、可自架的 LLM/AI Agent 平台,把追蹤、評測、模擬、改進與閘道防護串成一個改善迴圈。",
+      "summary": "Future AGI 是以 Apache 2.0 授權釋出的端到端平台,涵蓋 Agent 的追蹤、評測、模擬測試、提示最佳化、閘道與護欄。它要解決的是:單靠更好的模型,無法得知哪些回答出錯、無法在使用者看到前驗證修正,也無法確認修正是否弄壞其他功能。可用官方雲端服務,或用 Docker 自架。",
+      "category": "ai-ml",
+      "highlights": [
+        "以「追蹤 → 評測 → 模擬 → 改進 → 防護」的迴圈整合各模組,共用追蹤、資料集與評測,可先從任一部分導入",
+        "追蹤功能建構於 OpenTelemetry,README 稱有 50 種以上框架的現成插樁,也支援語音通話與錄音",
+        "提供 Python、TypeScript、Java、Go、C# SDK;Python 可用 fi-instrument 啟動指令做免改程式碼的追蹤",
+        "模擬功能可用擬真使用者在測試環境中測試 Agent(文字與語音),並能從真實流量產生情境",
+        "內建閘道支援單一 API 串接多模型、路由與備援、快取、金鑰與預算管理、護欄及 MCP/A2A"
+      ],
+      "use_cases": [
+        "為正式環境的 LLM 應用或 Agent 建立可自架的追蹤與可觀測性,掌握成本與延遲",
+        "在 CI 或線上流量上自動評測,追蹤回答品質與回歸問題",
+        "上線前用模擬使用者對文字或語音 Agent 做壓力與情境測試",
+        "需要資料留在自有環境、同時想整合模型閘道與護欄的團隊"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,有迴圈架構說明、雲端與自架兩種快速上手步驟、硬體需求與預估安裝時間,並提供多語版本。測試分數僅依 README 評估,未檢視原始碼。最後推送日期為 2026-12-27,當日新增 906 顆星,活躍度與熱度都高。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "自架方式為 clone 儲存庫後執行本地安裝腳本(./bin/install 或 install.ps1),腳本會寫入 .env 機密、拉取約 800 MB 映像檔並執行資料庫遷移;建議執行前先檢閱腳本內容",
+          "使用 SDK 需設定 API 金鑰;自架時須另外指定 FI_BASE_URL 與 FI_TRACES_URL,否則 README 所示的預設端點為官方雲端",
+          "追蹤資料包含模型呼叫的輸入與輸出,導入前應確認隱私設定",
+          "本次僅依 README 評估,未做原始碼層級的審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:若你正在找可自架、一站整合 Agent 可觀測性與評測的方案,建議實際試裝,並拿它和現有工具比較自我改進迴圈的實際效果。",
+      "_mode": "light"
+    }
+  },
+  "sergebulaev/linkedin-skills": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        7280,
+        71,
+        11,
+        "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "給 Claude Code 與 Codex 使用的 12 個 LinkedIn 行銷技能包,協助撰寫貼文、留言與回覆,發布前需經使用者核准。",
+      "summary": "這是一套以 SKILL.md 指令搭配 Python 輔助程式組成的 LinkedIn 內容經營工具,涵蓋寫貼文、留言回覆、去除 AI 腔、內容排程、個人檔案優化與互動分析。預設只產生草稿供手動貼上,也可選擇串接 Apify 讀取資料、Publora 發布、Pixfaro 產圖,藉此解決 AI 文案不像本人、經營流程零散的問題。",
+      "category": "ai-ml",
+      "highlights": [
+        "個人規則檔 rubric、獨立情境的評審模式,以及從使用者修改中學習,新規則須經本人同意才寫入",
+        "分層後端設計:沒有任何 API 金鑰也能以手動複製貼上模式使用,金鑰為選配",
+        "離線測試涵蓋面廣(tests/ 下約 245 個測試函式),CI 另檢查憑證外洩、frontmatter 與文件連結",
+        "安全細節用心:.env 只載入白名單變數、發布用請求拒絕重新導向、有 SECURITY.md 與不可信內容處理指引",
+        "支援 Claude Code、Codex、OpenClaw、Hermes 等多種代理環境"
+      ],
+      "use_cases": [
+        "創辦人或個人品牌經營者用自己的語氣撰寫 LinkedIn 貼文與留言",
+        "行銷團隊規劃每週內容節奏與員工代言(employee advocacy)計畫",
+        "把部落格、推文串或影片逐字稿改寫成 LinkedIn 原生貼文",
+        "AI 工程師參考技能包結構、評審迴圈與 evals 的設計方式"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 詳盡,安裝步驟、費用、Windows 符號連結問題與疑難排解都有說明,但篇幅偏長且帶有自家與合作服務的推廣內容。抽查的用戶端、後端分派與環境載入程式碼結構清楚、註解充分。測試與 CI 完整(本次僅靜態閱讀,未實際執行),最近推送時間為 2026-12-23。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "選配的 DIY 後端會透過 subprocess(不經 shell)執行環境變數 LINKEDIN_SKILLS_CUSTOM_POSTER 指定的指令。此變數預設未設定,SECURITY.md 有揭露,且 .env 載入器不會讀入它。",
+          "啟用選配功能後,草稿、LinkedIn 網址等資料會送往第三方服務(Apify、Publora、Pixfaro)。AI 偵測測試工具設定金鑰後,也會把文字送往 GPTZero、Originality.ai 等服務,機密內容應避免使用。",
+          "讀取功能依賴 Apify 上的第三方 LinkedIn 擷取工具,使用者宜自行確認是否符合 LinkedIn 服務條款及個資相關規範。",
+          "發布前的核准機制屬於指令層面的約定,lib/approval.py 註明並非執行期強制;若代理環境權限寬鬆,且已設定發布金鑰,需留意。"
+        ]
+      },
+      "star_rating": 3,
+      "verdict": "有在經營 LinkedIn 的人值得試用;對 AI 研發而言,其規則學習、評審迴圈與測試做法值得參考,但並非必看。",
+      "_mode": "full"
+    }
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        6324,
+        930,
+        13,
+        "收录某些奇怪的视频。",
+        "JavaScript"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "收錄中國網路迷因相關「失傳影片」的 GitHub 影片典藏庫,附線上瀏覽網頁。",
+      "summary": "這個專案收集曾在網路爆紅成為梗、如今難以輕易找到的影片,作為網路文化存檔。影片直接存放在倉庫中,並透過 GitHub Pages 網頁依目錄選片播放,由 GitHub Actions 自動更新目錄。",
+      "category": "other",
+      "highlights": [
+        "收錄標準明確:曾爆紅成梗、難以輕易觀看、不涉及法律與政治紅線,且由倉庫擁有者認可",
+        "GitHub Actions 依實際檔案路徑自動更新目錄,移動、改名、刪除都會同步",
+        "網頁建置產物只含頁面與目錄索引,選片後才按需從倉庫讀取原片",
+        "大型檔案以分卷壓縮包方式存放,以避開 GitHub 的上傳大小限制",
+        "README 開頭警告光敏性癲癇、心臟病等患者不要點開影片"
+      ],
+      "use_cases": [
+        "查找或回顧中國網路早期的迷因影片",
+        "研究網路次文化與迷因演變的素材參考",
+        "參考用 GitHub Pages 加 Actions 自動產生影片目錄網站的做法"
+      ],
+      "quality": {
+        "docs": 3,
+        "tests": 1,
+        "activity": 4,
+        "comment": "資源彙整類,測試不適用。README 清楚說明收錄標準、觀看方式、分卷檔處理與投稿管道,但標示仍在建設中,且附的鏡像站說明可能已過時。最近推送為 2026-12-26,加上單日新增 930 星,近期熱度高。本評估僅依據 README 與中繼資料。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 提供第三方鏡像站連結,並自行註明不保證穩定、請勿在鏡像站登入帳號;建議優先使用 GitHub 原站",
+          "部分內容以分卷壓縮包提供下載,解壓前建議先掃描,並確認解出的是影片檔",
+          "README 警告影片可能造成驚嚇,光敏性癲癇或心臟病患者不應觀看",
+          "未標示授權條款,影片的再利用權利不明",
+          "本次僅審閱 README,未做原始碼或檔案層級檢查"
+        ]
+      },
+      "star_rating": 2,
+      "verdict": "適合對中國網路迷因考古有興趣的人瀏覽,但對 AI 研發工作幾乎沒有技術參考價值,可略過。",
+      "_mode": "light"
+    }
+  },
+  "opendatalab/MinerU": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        86324,
+        71,
+        14,
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "把 PDF、圖片與 Office 等複雜文件轉成 LLM 可直接使用的 Markdown／JSON 的文件解析工具",
+      "summary": "MinerU 解析 PDF、掃描影像、Office、EPUB、OFD 等格式，擷取文字、表格、公式與圖片，輸出結構化內容，解決 RAG 與 Agent 流程中複雜文件難以讀取的問題。它提供 CLI、Python SDK、本地文件庫（含搜尋與引用定位）、API 服務、WebUI 與 Agent Skill，可在 CPU 上本地推論，也支援 GPU 與 Apple Silicon 加速。",
+      "category": "ai-ml",
+      "highlights": [
+        "提供 flash、basic、standard、advanced 四種解析層級，可依品質、速度與硬體資源取捨",
+        "基本安裝包含 ONNX Runtime 與 llama.cpp，支援本地 CPU 推論；NVIDIA 高吞吐情境可改用 vLLM 或 LMDeploy",
+        "README 自述 Standard 層級在 OmniDocBench 1.6 得分 95.71（官方數據，本次分析未驗證）",
+        "內建 Agent Skill 與 Doclib 文件庫，支援分段閱讀、全文搜尋與引用原始頁面或區塊",
+        "授權為 Apache 2.0 加附加條款：月活超過 1 億或月營收超過 2000 萬美元需另取商業授權，對外線上服務須標示使用 MinerU"
+      ],
+      "use_cases": [
+        "為 RAG 知識庫批次轉換論文、報告、合約等 PDF 與 Office 文件",
+        "讓 AI Agent 分頁閱讀長文件，並附上可追溯的頁面或段落引用",
+        "在內網或離線環境部署文件 OCR 與解析服務，避免文件外傳",
+        "擷取掃描件中的表格與公式，作為訓練資料或後續分析之用"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "中英文 README 與文件站內容完整，單元測試涵蓋範圍很廣。CI 在三種作業系統與 Python 3.11–3.14 上執行，Linux 跑主要單元測試（Python 3.12 要求覆蓋率至少 58%），Windows 與 macOS 僅跑部分契約測試。抽讀的 URL 下載與遙測程式結構清楚、防護考量周到；最近推送時間為 2026-12-27，維護活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "Doclib 遙測預設啟用，端點為 mineru.net；程式內說明指出僅傳送彙總用量、環境類別與效能指標，不含文件內容、檔名、路徑、查詢字串或 API 金鑰。可設定 MINERU_TELEMETRY_DISABLED=1，或執行 mineru telemetry disable 關閉",
+          "遙測用的 app key 與 secret 直接寫在 mineru/doclib/telemetry/constants.py 原始碼中",
+          "內附的 pytorchocr 程式碼以 eval() 依設定名稱建立模型元件；若自行修改成讀取外部來源的設定檔，需留意此處",
+          "首次使用時會自動下載所需模型，離線或受管制環境應事先規劃模型來源"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "做 RAG 或文件類 Agent 的團隊很值得優先評估；公司導入前請先確認附加授權條款與遙測設定。",
+      "_mode": "full"
+    }
+  },
+  "agegr/pi-web": {
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-27": [
+        9301,
+        157,
+        15,
+        "Web UI for the pi coding agent",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-27",
+    "analysis": {
+      "one_liner": "pi coding agent 的本機網頁介面，可在瀏覽器裡接續對話、跑 agent、管理模型並檢視專案檔案。",
+      "summary": "Pi Web 是 pi coding agent 的瀏覽器 UI，以 Next.js 與 TypeScript 開發，和 pi CLI 共用本機設定與 session 檔。它把原本在終端機裡的對話管理、分支、Git worktree、檔案預覽與模型／外掛設定做成圖形介面，並提供 npm、Docker 及 Mac／Windows 桌面版。",
+      "category": "app",
+      "highlights": [
+        "與 pi CLI 共用 ~/.pi/agent 的 session、模型與登入資訊，終端機和瀏覽器可接續同一段工作",
+        "支援兩種對話分支、以 # 引用其他 session、Git worktree 切換與多種檔案格式預覽",
+        "預設只綁定 127.0.0.1，並有 Host／Origin 檢查、常數時間密碼比對與失敗退避機制",
+        "有大量單元與整合測試，CI 會跑 lint、型別檢查、測試與 Playwright e2e",
+        "提供繁體中文等多語介面，擴充套件還能在網頁上繪製互動卡片"
+      ],
+      "use_cases": [
+        "習慣用 pi agent，但想用圖形介面瀏覽、搜尋與分支歷史對話",
+        "透過 VPN 或 HTTPS 反向代理，從其他裝置操作家中或實驗室主機上的 agent",
+        "研究 coding agent Web UI 的設計與本機服務安全防護寫法"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚並有多語版本，另附 Docker、桌面版、整合介面與 ADR 等文件。抽查的驗證與請求防護程式結構清楚、註解說明了設計理由。測試涵蓋面廣且有 CI，最近推送時間為 2026-12-26。本次僅靜態閱讀，未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "能連上 Pi Web 的人即可透過 agent 在主機上執行指令（README 有明確警告）。預設綁定 127.0.0.1 且未設密碼，若要開放到區網或外部，需設定 PI_WEB_PASSWORD；密碼本身不加密連線，應搭配 HTTPS 或 VPN。",
+          "Dockerfile 的執行階段預設 PI_WEB_HOSTNAME=0.0.0.0，映像本身未設密碼。直接用 docker run 對外開埠時需自行設定密碼；Docker 文件提到的 Compose 設定則要求填入。",
+          "package.json 有 postinstall 腳本（bin/prepare-terminal.js），經檢視僅在 macOS 上替 node-pty 的 spawn-helper 補上執行權限。",
+          "README 的桌面版安裝說明需手動略過 macOS Gatekeeper（Open Anyway）或 Windows SmartScreen 警告，下載時應確認來源為官方 Release。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "如果你在用 pi agent，很值得試；即使不用，它的本機 agent Web UI 安全設計與測試做法也值得參考。",
       "_mode": "full"
     }
   }
