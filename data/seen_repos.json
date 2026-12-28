@@ -5574,10 +5574,10 @@
   },
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-08-03",
-    "last_seen": "2026-10-27",
+    "last_seen": "2026-12-28",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 8,
+    "total_days_on_trending": 9,
     "stars_history": {
       "2026-08-03": [
         64702,
@@ -5634,45 +5634,52 @@
         10,
         "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "Python"
+      ],
+      "2026-12-28": [
+        126720,
+        1913,
+        3,
+        "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-10-27",
+    "last_analyzed": "2026-12-28",
     "analysis": {
-      "one_liner": "讓 AI Agent 以單一 CLI 讀取並搜尋 Twitter、Reddit、YouTube、GitHub、B站、小紅書等平台的網路存取層,不需付費 API。",
-      "summary": "Agent Reach 是 Python CLI,把各平台背後的第三方工具(yt-dlp、bilibili-cli、OpenCLI、CloakBrowser 等)裝好並統一成 `agent-reach <渠道> <動作>` 介面,輸出 JSON 給 Claude Code、Cursor 等 Agent 使用。它補足 Agent 內建搜尋與網頁讀取碰不到的部分,包括需登入的平台、影片字幕與語音轉文字、中文平台,以及結構化資料。需要登入的渠道會使用專用瀏覽器,並從使用者 Chrome 複製該網站的登入狀態。",
-      "category": "ai-ml",
+      "one_liner": "讓 AI Agent 用單一 CLI 搜尋、讀取網頁、YouTube、GitHub、B站、小紅書、Reddit 等平台的工具整合層。",
+      "summary": "Agent Reach 是一套 Python CLI，以 JSON 輸出統一 14 個渠道的搜尋與讀取介面，並負責安裝、更新上游工具與 Agent skill。它解決一般 AI 網頁搜尋讀不到登入牆內容、影片字幕與中文社群資料的問題；需登入的平台會重用本機瀏覽器的登入狀態。",
+      "category": "cli",
       "highlights": [
-        "統一的 `agent-reach <渠道> <動作>` 介面,另有 `read <URL>` 依網址自動選渠道,涵蓋約 14 個渠道,分為預設、可選、實驗三級。",
-        "第三方工具安裝在 ~/.agent-reach/tools/ 下的私有 venv 或 npm prefix,不污染使用者 PATH,版本並鎖定(例如 yt-dlp==2026.8.19、boss-agent-cli 指向特定 commit)。",
-        "內附 Agent 技能文件(SKILL.md、capabilities、sessions 等),安裝方式是請 Agent 讀取 docs/install.md,由 Agent 自行完成設定。",
-        "tests/ 有約 28 個測試檔,涵蓋 URL 安全性、憑證清除、私有檔案寫入、各渠道契約等,並有 pytest 與 release 兩條 CI workflow。",
-        "中文平台(B站、小紅書、雪球、V2EX、小宇宙)支援完整,對台灣使用者有實用價值。"
+        "預設即可使用網頁、YouTube、GitHub、V2EX、B站，其他平台可按需加裝",
+        "安裝方式是把一句話貼給 Agent，由 Agent 依 docs/install.md 執行安裝與升級",
+        "第三方工具裝在 ~/.agent-reach 下的私有環境，多數標明固定版本；下載 Node.js 時會比對 SHA-256",
+        "測試檔案多，CI 涵蓋多個 Python 版本與 Windows、macOS，含 wheel 打包與舊版升級演練",
+        "對外部 URL 有公開位址檢查，可擋下 localhost、內網網域與非公開 IP"
       ],
       "use_cases": [
-        "讓 Claude Code 或 Cursor 等 Agent 搜尋 Reddit、X、小紅書並讀取貼文與留言",
-        "擷取 YouTube 與 B站字幕,或將 YouTube 與小宇宙播客轉成文字",
-        "在 Agent 工作流程中讀取 GitHub issue/PR、V2EX 討論與雪球行情等結構化資料",
-        "蒐集中文社群輿情與職缺資訊"
+        "讓 Claude Code、Codex、Cursor 等本機 Agent 抓取 YouTube 或 B站字幕並摘要",
+        "彙整 Reddit、V2EX、小紅書上的使用者評價，做產品或技術調研",
+        "用 Groq 或 OpenAI 金鑰把影片、播客轉成文字",
+        "作為參考範例，研究如何把多個爬取工具包成 Agent skill"
       ],
       "quality": {
-        "docs": 4,
-        "tests": 4,
+        "docs": 5,
+        "tests": 5,
         "activity": 5,
-        "comment": "README 完整(中英文)且有 SECURITY.md、CHANGELOG、CONTRIBUTING 與 Agent 技能文件。程式碼分成 channels、backends、runtime 三層,結構清楚,依賴與工具版本有鎖定。測試涵蓋面廣,另有 CI 與發佈驗收設定。最近一次推送是 2026-10-25,維護積極。部分功能(Twitter、Facebook、Instagram)標示為實驗性,可能因平台反爬而失效。"
+        "comment": "文件完整並有多國語言版本，另附安裝、疑難排解與安全政策。抽查的程式碼結構清楚、有型別標註與錯誤處理，CI 執行 pytest 與 mypy（本次僅靜態閱讀，未實際執行測試）。最近推送於 2026-12-24。多數功能依賴上游工具與各平台反爬政策，穩定性會受外部變動影響。"
       },
       "security": {
         "risk_level": "medium",
         "findings": [
-          "README 的安裝方式是請 Agent 讀取並執行 docs/install.md 的指示,Agent 會因此在本機執行命令;建議先自行閱讀該檔案內容,再決定是否授權 Agent 執行。",
-          "runtime/tools.py 在 Windows 上缺少 uv 時,會用 `powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"` 下載並執行官方安裝腳本。這是常見做法,但屬於執行外部下載內容。",
-          "需登入的渠道會把使用者 Chrome 中該網站的登入狀態(cookie)複製到 Agent Reach 專用瀏覽器,README 說明複製的通常是主賬號,並建議改用小號。使用者應留意帳號與憑證暴露的範圍。",
-          "會自動安裝第三方套件:pip 的 cloakbrowser、bilibili-cli,npm 的 @jackwener/opencli,另有一個釘在特定 commit 的 GitHub zip(boss-agent-cli)。這些上游程式碼不在本專案內,使用者需自行信任。",
-          "README 提醒 PyPI 上同名的 `agent-reach` 套件不是本專案,不應從 PyPI 安裝,只應依 install.md 使用 GitHub 來源,以避免裝錯套件。",
-          "本次檢視的程式碼中未見混淆程式碼、內嵌的長 base64 酬載或 npm 生命週期腳本。"
+          "需登入的渠道會透過瀏覽器擴充功能，讀取本機已連線瀏覽器中指定網站的 Cookie，並匯入專用瀏覽器設定檔；部分平台的 Cookie 會存到 ~/.agent-reach 設定檔。建議使用小號，並留意這等同授權 Agent 以該帳號存取。",
+          "安裝文件與 tools.py 會執行 astral.sh 的 uv 安裝腳本（curl | sh、irm | iex），該步驟未見雜湊驗證。",
+          "建議的安裝方式是讓 Agent 讀取 main 分支上的遠端 install.md 並自行執行指令，安裝來源為 releases/latest 的壓縮檔，內容會隨上游更新而改變；執行前宜先自行檢視。",
+          "加裝渠道時會下載第三方套件與瀏覽器元件，包含 CloakBrowser 的二進位瀏覽器（文件註明授權與本專案不同）、OpenCLI 擴充功能，以及指定 commit 的 GitHub 壓縮檔。",
+          "網頁讀取功能會把目標網址送到第三方服務 r.jina.ai 或 Exa，語音轉文字會使用 Groq 或 OpenAI；不宜用於敏感或內部網址與內容。",
+          "自動化存取社群平台可能違反各平台服務條款，帳號有被限制的風險。"
         ]
       },
       "star_rating": 4,
-      "verdict": "實用性高、工程品質扎實的 Agent 上網工具,特別適合需要存取中文平台或登入牆後內容的人。安裝與登入狀態複製都涉及較高權限,建議先看 install.md,並搭配小號使用。",
+      "verdict": "值得關注：工程品質扎實，很適合需要中文社群與影片內容的 Agent 工作流；使用登入型渠道前，請先評估 Cookie 重用與帳號風險，公司電腦尤其要留意。",
       "_mode": "full"
     }
   },
@@ -32980,10 +32987,10 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-11-05": [
         12491,
@@ -33009,6 +33016,13 @@
       "2026-12-27": [
         19617,
         1276,
+        1,
+        "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "Python"
+      ],
+      "2026-12-28": [
+        21048,
+        1579,
         1,
         "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "Python"
@@ -41472,10 +41486,10 @@
   },
   "google-gemini/demolab": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-25": [
         9393,
@@ -41495,6 +41509,13 @@
         10786,
         740,
         9,
+        "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "JavaScript"
+      ],
+      "2026-12-28": [
+        11305,
+        504,
+        7,
         "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "JavaScript"
       ]
@@ -41845,10 +41866,10 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-26": [
         7412,
@@ -41860,6 +41881,13 @@
       "2026-12-27": [
         8046,
         512,
+        2,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2026-12-28": [
+        9004,
+        770,
         2,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
@@ -41904,15 +41932,22 @@
   },
   "google/or-tools": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-27": [
         15318,
         207,
         4,
+        "Google's Operations Research tools:",
+        "C++"
+      ],
+      "2026-12-28": [
+        15963,
+        649,
+        5,
         "Google's Operations Research tools:",
         "C++"
       ]
@@ -42005,15 +42040,22 @@
   },
   "sergebulaev/linkedin-skills": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-27": [
         7280,
         71,
         11,
+        "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "Python"
+      ],
+      "2026-12-28": [
+        8077,
+        675,
+        4,
         "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "Python"
       ]
@@ -42111,15 +42153,22 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-27": [
         86324,
         71,
         14,
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "Python"
+      ],
+      "2026-12-28": [
+        87194,
+        963,
+        6,
         "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "Python"
       ]
@@ -42164,15 +42213,22 @@
   },
   "agegr/pi-web": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-28",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-27": [
         9301,
         157,
         15,
+        "Web UI for the pi coding agent",
+        "TypeScript"
+      ],
+      "2026-12-28": [
+        9524,
+        200,
+        11,
         "Web UI for the pi coding agent",
         "TypeScript"
       ]
@@ -42211,6 +42267,232 @@
       },
       "star_rating": 4,
       "verdict": "如果你在用 pi agent，很值得試；即使不用，它的本機 agent Web UI 安全設計與測試做法也值得參考。",
+      "_mode": "full"
+    }
+  },
+  "openai/whisper": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-28": [
+        116294,
+        204,
+        8,
+        "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-28",
+    "analysis": {
+      "one_liner": "OpenAI 開源的通用語音辨識模型,支援多語言轉錄、語音翻譯成英文與語言偵測。",
+      "summary": "Whisper 是以大規模弱監督資料訓練的 Transformer 序列到序列語音模型,單一模型即可處理多語言辨識、翻譯與語言辨別。本專案提供 PyTorch 推論程式、命令列工具 `whisper` 與 Python API,程式碼與模型權重皆採 MIT 授權。",
+      "category": "ai-ml",
+      "highlights": [
+        "提供 tiny 到 large 及 turbo 共六種尺寸;依 README,turbo 約需 6 GB VRAM,速度約為 large 的 8 倍(但不適用翻譯任務)",
+        "轉錄流程內建溫度回退、壓縮比與對數機率門檻、靜音判斷,並支援詞級時間戳記",
+        "安裝與使用簡單:pip 安裝後即可用 CLI 或幾行 Python 轉錄,需另行安裝 ffmpeg",
+        "下載模型後會做 SHA256 校驗;CI 以多組 Python 與 PyTorch 版本進行測試"
+      ],
+      "use_cases": [
+        "會議、訪談、Podcast 的離線逐字稿產生",
+        "影片字幕製作,利用詞級時間戳記對齊",
+        "將非英語語音翻譯成英文(需使用 turbo 以外的多語模型)",
+        "作為 ASR 研究與產品原型的比較基準"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 3,
+        "activity": 3,
+        "comment": "README、模型卡與函式 docstring 清楚完整,抽樣的核心程式結構易讀。測試涵蓋音訊、tokenizer、正規化、時間對齊與端到端轉錄,但 CI 的轉錄測試只跑 tiny 與 tiny.en。最後推送為 2026-08-31,距今約四個月,步調偏向維護。小細節:`load_model` 以字串比較 PyTorch 版本,遇到 1.9 這類版號可能誤判;`transcribe.py` 主迴圈也有註解自承寫法較難讀。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "模型權重於首次使用時從 openaipublic.azureedge.net 下載,並以網址內含的 SHA256 進行校驗;離線或受管制環境需事先準備權重",
+          "`load_model` 也接受本機 checkpoint 路徑;版本判斷為 1.13 以上時使用 `weights_only=True`,較舊的 PyTorch 則走一般反序列化載入,請只載入可信來源的檔案",
+          "音訊解碼會以參數清單(未經 shell)呼叫系統 PATH 中的 ffmpeg,處理外部上傳的檔案時建議保持 ffmpeg 為新版",
+          "pyproject.toml 的執行期相依套件多數未限定版本,正式部署建議自行鎖定版本"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "語音辨識領域的重要基準專案,做 ASR 相關研發很值得掌握;這次上榜僅第一天,重點在其成熟度而非新功能。",
+      "_mode": "full"
+    }
+  },
+  "yushui2022/Moltskin-Browser": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-28": [
+        1162,
+        227,
+        9,
+        "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-28",
+    "analysis": {
+      "one_liner": "以修補版 Chromium 打造的開源指紋瀏覽器，提供隔離環境、代理管理與 MCP 介面，讓 AI 代理操作多個瀏覽器身分。",
+      "summary": "Moltskin 是本地優先的反偵測指紋瀏覽器，每個視窗有獨立的設定檔目錄、指紋、Cookie 與代理，指紋修改以 C++ 修補檔實作在 Chromium 核心層。它用 Python（FastAPI）作本地服務，附 CLI、MCP 伺服器與 Playwright/CDP 串接，主要解決多帳號營運與 AI 代理自動化時的環境隔離問題。",
+      "category": "app",
+      "highlights": [
+        "公開 Chromium 核心修補檔（10 個主要修補加 1 個 V8 修補），涵蓋 Canvas、音訊、WebGL、字型、WebRTC 與自動化特徵隱藏",
+        "提供 MCP 伺服器（README 標示 71 個工具）、moltskin-browser CLI 與 Skill，可接 Claude Code、Codex、Cursor、Playwright",
+        "核心下載流程逐跳驗證重新導向網址並比對 SHA-256，解壓縮時阻擋路徑穿越與不安全的符號連結",
+        "本地 API 具分級 Scope 與每環境 ACL；機密資料加密儲存，主金鑰可交由 macOS Keychain 或 Windows DPAPI 保護",
+        "測試檔案數量多，CI 除 lint 與離線測試外，還排程在 macOS 與 Windows 上執行原生核心的指紋探測"
+      ],
+      "use_cases": [
+        "讓 AI 代理在彼此隔離的瀏覽器環境中執行網頁任務，登入、2FA 等步驟交由人工接手",
+        "跨地區、多環境的網站 QA 與 Playwright 自動化測試",
+        "瀏覽器指紋與隱私研究，參考 C++ 層修補的實作方式",
+        "在遵守各平台服務條款的前提下管理多組營運帳號"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README、架構與 API 文件、AI 快速上手指南和安全政策都很完整。抽查的核心下載與授權模組有明確的上限、驗證與邊界檢查。測試與 CI 覆蓋廣，最近一次推送為 2026-12-27。部分註解與錯誤訊息為簡體中文；各平台安裝包版本不一致（macOS 1.0.20、Windows 1.0.19、Linux 1.0.8）。本評估僅做靜態抽查，未實際執行測試或建置。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "實際執行的 Chromium 核心與安裝包是從 GitHub Releases 下載的預編譯二進位檔。下載流程會比對 SHA-256，儲存庫也附修補原始碼，但雜湊比對無法證明二進位檔與原始碼一致，有疑慮者可考慮自行編譯。",
+          "核心修補包含隱藏 webdriver 標記與 CDP 偵測特徵等反偵測功能，另有帳號養號（warmup）與社群發文工具。使用前應確認符合目標網站的服務條款與當地法規。",
+          "程式具備匯入本機 Chromium 系瀏覽器設定檔的功能，範圍涉及 Cookie、Login Data 等敏感資料，匯入前應確認來源與勾選項目。",
+          "在 Linux、無介面或指定 file 後端的環境，加密主金鑰會以權限 0600 的檔案存放在資料目錄中，複製或備份該目錄時需一併保護。",
+          "設計上可讓 AI 代理控制已登入的瀏覽器，包含讀寫 Cookie 與在頁面執行腳本。建議使用範圍受限的權杖，並留意網頁內容造成的提示注入風險。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "工程完成度高，值得做 AI 代理瀏覽器隔離或指紋研究的人關注；導入前請先評估預編譯核心的信任問題與反偵測用途的合規風險。",
+      "_mode": "full"
+    }
+  },
+  "HeyPuter/everything": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-28": [
+        14511,
+        1529,
+        10,
+        "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "JavaScript"
+      ]
+    }
+  },
+  "lusor-ai/lusor": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-28": [
+        1750,
+        58,
+        12,
+        "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-28",
+    "analysis": {
+      "one_liner": "讓 AI agent 操作真實 iPhone 與 Android 手機上 App 的開源工具組,可走本機連線或雲端手機。",
+      "summary": "Lusor 提供 CLI、TypeScript/Python SDK、MCP 伺服器與 Pi 擴充套件,讓 Claude、Codex、Cursor 等 agent 抓取畫面內容並操作手機 App,解決模擬器無法執行商店版與已登入 App 的問題。本機模式依 README 所述不需帳號;雲端手機、遠端 MCP 等託管功能需 Lusor 帳號,雲端 Android 手機每支每月 40 美元。",
+      "category": "devtool",
+      "highlights": [
+        "固定流程可用 `phone.*` 腳本執行,畫面變動時再交由 AI agent 接手;以帶世代編號的 `{ ref, seq }` 元素參照避免點到過期畫面上的元件",
+        "本機支援 Android(Wi-Fi、USB、模擬器)與 iPhone(WebDriverAgent,本機 CLI 需搭配 Mac 與 Xcode)",
+        "秘密值由 harness 內的 vault 解析後直接輸入裝置,程式註解載明不會進入模型、事件或日誌",
+        "附 App Skills(各 App 操作手冊)與 Kits(含暫停確認關卡、輸出 JSON Schema 的可執行任務範例),並有多種框架整合",
+        "README 宣稱正式版服務在 AndroidWorld 取得 116/116(Mobilerun 評分器),同時註明本 repo 的開源 CLI 與本機執行器未經評測"
+      ],
+      "use_cases": [
+        "在實體手機上做行動 App 的端對端 QA 與結帳流程冒煙測試",
+        "讓程式開發 agent 透過 MCP 或 CLI 讀取與操作手機畫面",
+        "對沒有公開 API 的 App 做資料擷取,例如比價或房源搜尋(須留意各 App 服務條款)",
+        "研究手機操作型 agent 的架構設計,例如元素參照機制與確定性腳本加 AI 備援"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 4,
+        "activity": 5,
+        "comment": "README 詳盡,另有 SECURITY、CONTRIBUTING、CHANGELOG 與韓文版。多個套件附測試,CI 涵蓋型別檢查、TypeScript 與 Rust 測試,GitHub Actions 以 commit SHA 固定版本,下載工具時有 SHA-256 校驗。抽查的 ADB 驅動與 vault 介面結構清楚、註解說明到位;最後推送時間很新。本次僅抽樣閱讀,未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "此工具可讓 AI agent 在已登入帳號的真實手機上讀取畫面與執行操作,建議使用測試機或測試帳號,並對下單、傳訊等動作保留人工確認",
+          "README 提供的一鍵設定提示詞會要求 agent 讀取外部網址 lusor.ai/agent-onboarding/SKILL.md 並據以設定;該內容可能隨時間變動,使用前建議先自行檢視",
+          "使用遠端 MCP 或雲端手機時,操作會經由 Lusor 的託管服務,處理敏感資料前應先確認其資料政策",
+          "`packages/format` 的 package.json 設有 `prepare` 腳本(執行 `npm run build`),從原始碼安裝時會自動建置;抽查範圍內未見 `postinstall` 或 curl 直接接 shell 的安裝指令"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:做手機操作 agent 或行動端自動化測試的團隊可先用本機 Android 模式試用,但不要把託管服務的評測成績直接視為開源版的表現。",
+      "_mode": "full"
+    }
+  },
+  "NVIDIA/warp": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-28": [
+        8080,
+        230,
+        13,
+        "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2026-12-28",
+    "analysis": {
+      "one_liner": "NVIDIA 出品的 Python 框架,把一般 Python 函式 JIT 編譯成可在 CPU 或 GPU 上執行、且支援微分的高效能運算核心。",
+      "summary": "Warp 讓開發者用 Python 撰寫物理模擬、機器人與幾何處理的運算核心,再 JIT 編譯到 CPU 或 CUDA GPU 執行,不必手寫 CUDA C++。核心支援自動微分,可與 PyTorch、JAX、Paddle 的機器學習流程串接。",
+      "category": "framework",
+      "highlights": [
+        "以 @wp.kernel 裝飾器撰寫核心,README 範例用約 20 行即可模擬一百萬個粒子",
+        "內建可微分機制(wp.Tape 記錄核心呼叫後做反向傳播),適合可微模擬與梯度最佳化",
+        "提供 FEM、幾何查詢(BVH、Mesh、Volume)、tile 運算等豐富元件與大量範例",
+        "PyPI 提供 Windows、Linux、macOS(Apple Silicon)的 wheel;macOS 僅支援 CPU,不支援 Metal",
+        "測試涵蓋面廣,另有 CI、CodeQL、覆蓋率回報與 asv 效能基準"
+      ],
+      "use_cases": [
+        "機器人與強化學習所需的大規模平行 GPU 物理模擬",
+        "可微分模擬:系統識別、軌跡最佳化,或結合 PyTorch/JAX 訓練模型",
+        "以 Python 開發自訂 CUDA 運算核心,例如幾何處理、粒子、流體或有限元素分析"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚,附線上文件、教學 notebook 與分類範例;測試依功能分目錄,數量龐大,CI 會執行測試並回報覆蓋率;最後推送時間為 2026-12-22,維護活躍。抽查的 tape.py 與建置腳本註解完整、錯誤處理明確。本次僅做靜態閱讀,未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "從原始碼建置時會下載外部工具:tools/packman/packmanconf.py 從 bootstrap.packman.nvidia.com 取得套件,安裝前由 install_package.py 比對 SHA-256",
+          "build_llvm.py 在特定情況(Intel Mac)會從 GitHub Releases 下載 7zz 執行檔覆蓋 packman 快取中的版本,版本固定且有 SHA-256 驗證",
+          ".gitlab/ci/asv-common.yml 以 curl 管線至 sh 的方式安裝 uv,屬 CI 環境設定,一般 pip 安裝使用者不會執行到"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "非常值得關注:做 GPU 模擬、機器人或可微分運算的 AI 研發工程師,建議直接 pip install warp-lang 試用。",
       "_mode": "full"
     }
   }

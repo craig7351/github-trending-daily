@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-28",
+    "analyzed": 5,
+    "cached": 7,
+    "deferred": 0,
+    "top_name": "openai/whisper",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-27",
     "analyzed": 8,
     "cached": 7,
