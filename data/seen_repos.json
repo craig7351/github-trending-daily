@@ -5574,10 +5574,10 @@
   },
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-08-03",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-08-03": [
         64702,
@@ -5639,6 +5639,13 @@
         126720,
         1913,
         3,
+        "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "Python"
+      ],
+      "2026-12-29": [
+        128641,
+        2232,
+        9,
         "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "Python"
       ]
@@ -32987,10 +32994,10 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-11-05": [
         12491,
@@ -33025,6 +33032,13 @@
         1579,
         1,
         "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "Python"
+      ],
+      "2026-12-29": [
+        22653,
+        1853,
+        2,
+        "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "Python"
       ]
     },
@@ -37509,10 +37523,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-18",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 8,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 9,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -37569,43 +37583,50 @@
         10,
         "Autonomous Hacking Agent for Red Team",
         "Python"
+      ],
+      "2026-12-29": [
+        28272,
+        1546,
+        4,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-12-07",
+    "last_analyzed": "2026-12-29",
     "analysis": {
-      "one_liner": "以 LangGraph 打造、含 16 個專業代理的開源自主紅隊滲透代理,在 Kali 沙箱中執行完整攻擊鏈。",
-      "summary": "Decepticon 是針對紅隊演練設計的自主式 AI 駭客代理,依 OPPLAN 與交戰規則(RoE)執行偵察、利用、提權、橫向移動與 C2 等完整攻擊鏈。它透過 Docker Compose 啟動 LiteLLM、Neo4j、LangGraph 與 Kali 沙箱,並提供 CLI/TUI、MCP 伺服器與 pip SDK。README 宣稱在 XBOW 驗證基準上通過 102/104,專案目前正在移植至 Rust,並準備推出桌面應用。",
+      "one_liner": "開源的自主紅隊 AI 代理,以終端機 CLI 搭配 Docker Compose 執行滲透測試作業。",
+      "summary": "Decepticon 是以 Python 開發的 LLM 紅隊代理,目標是讓攻擊性安全測試能自主進行。目前可安裝的正式版(README 提及 v2.2.2)提供終端機 CLI 與 Docker Compose 堆疊;專案同時正在移植到 Rust 並遷移至新的代理執行環境,桌面版尚未發布。",
       "category": "security",
       "highlights": [
-        "16 個依殺傷鏈階段劃分的專業代理,每個目標使用全新的上下文視窗",
-        "README 宣稱 XBOW 基準通過率 102/104(98.08%),並附與 Strix、PentestGPT 等工具的比較文件",
-        "在持久 tmux 會話中執行互動式工具(msfconsole、sliver-client、evil-winrm)",
-        "Kali 沙箱位於獨立網路,與管理平面隔離;BloodHound、Sliver、Ghidra 等按需啟動",
-        "支援多家模型供應商與訂閱 OAuth,可作為 MCP 伺服器供 Claude Code / Codex 使用,也提供 pip SDK"
+        "累積約 2.8 萬顆星,今日新增 1,546 顆,於 trending 排名第 4",
+        "以 Docker Compose 部署,支援 macOS、Linux、WSL2 與 Windows PowerShell",
+        "路線圖清楚標示各項目狀態:Rust 移植進行中、桌面版未發布、行動版尚未開始",
+        "規劃與另一專案 AutoBot 整合,形成攻防持續互動的安全系統(AutoBot 仍為預先發布版)",
+        "採 Apache-2.0 授權,提供英、韓、土耳其文 README 及獨立文件網站"
       ],
       "use_cases": [
-        "經授權的紅隊演練與自動化滲透測試研究",
-        "評測與比較 AI 滲透代理在 XBOW 等基準上的表現",
-        "研究多代理 LangGraph 架構與攻擊鏈知識圖譜",
-        "在 Claude Code 或 Codex 中以 MCP 整合攻擊性安全工具"
+        "在取得授權的滲透測試或紅隊演練中,輔助自動化偵察與攻擊流程",
+        "在隔離的靶機或 CTF 環境中研究 LLM 代理的攻擊能力與限制",
+        "藍隊以此模擬 AI 驅動的攻擊者,檢驗偵測與回應機制",
+        "AI 研發人員參考其代理架構(LangGraph 與遷移中的 Quantum Agent)"
       ],
       "quality": {
-        "docs": 5,
+        "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,涵蓋安裝、CLI 指令、架構、模型設定與基準測試,並連到詳細文件與 ADR。此評估僅依 README,未檢視程式碼與測試。最後推送時間為 2026-12-07,更新活躍;但專案正在移植到 Rust,後續方向可能有變。基準結果為作者自行公布,尚未獨立驗證。"
+        "comment": "README 對已發布版本與開發中原始碼的差異交代得很清楚,但徽章與路線圖占篇幅較多,且內部版本名詞密集,新手不易消化。測試分數僅依 README 評定,未檢視程式碼。最近一次推送為 2026-12-29,加上單日星數成長高,活躍度佳。"
       },
       "security": {
         "risk_level": "medium",
         "findings": [
-          "README 的安裝方式為 `curl -fsSL https://decepticon.red/install | bash`,Windows 為 `irm ... | iex`,會直接執行遠端腳本;建議先檢視腳本內容。",
-          "README 說明 LangGraph 透過 Docker socket 驅動沙箱,這類權限較高,建議在隔離的主機或虛擬機中運行。",
-          "此工具屬攻擊性安全工具,僅應用於已取得明確授權的目標與範圍。",
-          "本評估僅依 README,未進行原始碼層級審查。"
+          "README 的安裝方式為 `curl -fsSL https://decepticon.red/install | bash`,會直接執行遠端腳本;建議先下載並檢閱內容再執行。",
+          "Windows 安裝指令以 `irm` 開頭(README 內容在此截斷),若為直接執行遠端腳本,同樣建議先行檢閱。",
+          "本工具定位為自主攻擊代理,僅應用於已取得明確授權的目標,並建議在隔離環境中執行。",
+          "本次僅依 README 評估,未進行原始碼層級的審查。"
         ]
       },
       "star_rating": 4,
-      "verdict": "想研究自主式 AI 紅隊代理的人值得關注,文件完整且更新頻繁。請先檢視安裝腳本,並在隔離環境中,只對已授權的目標使用。",
+      "verdict": "值得資安與 AI 代理研發人員關注,但專案正處於 Rust 與執行環境大改版期間,建議先在隔離的授權環境中試用正式版。",
       "_mode": "light"
     }
   },
@@ -41866,10 +41887,10 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 4,
+    "consecutive_days_on_trending": 4,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-26": [
         7412,
@@ -41889,6 +41910,13 @@
         9004,
         770,
         2,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2026-12-29": [
+        10761,
+        1492,
+        1,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
       ]
@@ -41932,10 +41960,10 @@
   },
   "google/or-tools": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-27": [
         15318,
@@ -41948,6 +41976,13 @@
         15963,
         649,
         5,
+        "Google's Operations Research tools:",
+        "C++"
+      ],
+      "2026-12-29": [
+        16543,
+        605,
+        7,
         "Google's Operations Research tools:",
         "C++"
       ]
@@ -42040,10 +42075,10 @@
   },
   "sergebulaev/linkedin-skills": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-27": [
         7280,
@@ -42056,6 +42091,13 @@
         8077,
         675,
         4,
+        "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "Python"
+      ],
+      "2026-12-29": [
+        8938,
+        910,
+        11,
         "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "Python"
       ]
@@ -42153,10 +42195,10 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-27": [
         86324,
@@ -42169,6 +42211,13 @@
         87194,
         963,
         6,
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "Python"
+      ],
+      "2026-12-29": [
+        88334,
+        1071,
+        10,
         "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "Python"
       ]
@@ -42324,15 +42373,22 @@
   },
   "yushui2022/Moltskin-Browser": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-28": [
         1162,
         227,
         9,
+        "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "Python"
+      ],
+      "2026-12-29": [
+        1702,
+        532,
+        8,
         "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "Python"
       ]
@@ -42394,15 +42450,22 @@
   },
   "lusor-ai/lusor": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-28": [
         1750,
         58,
         12,
+        "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "TypeScript"
+      ],
+      "2026-12-29": [
+        2606,
+        920,
+        6,
         "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "TypeScript"
       ]
@@ -42447,15 +42510,22 @@
   },
   "NVIDIA/warp": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-29",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-28": [
         8080,
         230,
         13,
+        "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "Python"
+      ],
+      "2026-12-29": [
+        8695,
+        680,
+        5,
         "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
         "Python"
       ]
@@ -42494,6 +42564,60 @@
       "star_rating": 5,
       "verdict": "非常值得關注:做 GPU 模擬、機器人或可微分運算的 AI 研發工程師,建議直接 pip install warp-lang 試用。",
       "_mode": "full"
+    }
+  },
+  "thisnick/agent-wechat": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-29": [
+        3543,
+        841,
+        3,
+        "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "Rust"
+      ]
+    },
+    "last_analyzed": "2026-12-29",
+    "analysis": {
+      "one_liner": "以 Rust 打造的開源微信替代客戶端,提供桌面 App、CLI、HTTP API,並可接上 OpenClaw AI 智能體。",
+      "summary": "Agent WeChat 基於官方 Linux 版微信的實作,以 Rust 直接與微信伺服器通訊,不需執行官方 App,也不靠 RPA 或記憶體 Hook。桌面端、`wx` CLI、HTTP/WebSocket API 與 OpenClaw 外掛共用同一後端,用來解決微信難以程式化、自動化與接入 AI 代理的問題。官方聲明非騰訊出品,使用非官方客戶端可能導致帳號受限。",
+      "category": "app",
+      "highlights": [
+        "直接以純 Rust 實作通訊協定,README 表示不需 GUI 點擊、VNC 容器或 Windows DLL/記憶體 Hook",
+        "功能涵蓋廣:私訊與群組、多媒體、語音與視訊通話、朋友圈、收藏、轉帳與紅包",
+        "OpenClaw 官方外掛提供 21 個結構化工具,支援 DM/群組白名單(預設停用)",
+        "`wechat-protocol` crate 可編譯為 wasm32,能嵌入 Node.js/WebAssembly 或原生應用",
+        "內建模擬器與合成資料,不需帳號即可本機試用客戶端 UI"
+      ],
+      "use_cases": [
+        "讓 AI 智能體收發微信訊息、處理語音與附件",
+        "透過 CLI 或 HTTP/WebSocket API 做訊息自動化與事件串接",
+        "在 Rust 或 Node.js 應用中直接嵌入微信協定函式庫",
+        "離線檢視官方 Linux 版微信的設定檔資料"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構完整,附安裝方式、功能表、架構圖、限制說明與文件站連結,也有簡體中文版。測試分數僅依 README 評估,未檢視原始碼。最近推送日為 2026-12-28,今日新增 841 星,熱度高。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "README 說明此為非官方客戶端,微信可能限制使用此類客戶端的帳號",
+          "工具可存取完整微信帳號,包括訊息、聯絡人與轉帳收款功能;接上 AI 代理或架設伺服器時,應審慎設定白名單、API 權杖範圍與網路暴露",
+          "可就地讀寫官方 Linux 版微信設定檔,README 範例建議先備份並關閉官方 App",
+          "npm 全域安裝指令使用 `--allow-scripts`,允許該套件執行安裝腳本",
+          "本評估僅依 README,未做原始碼層級審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "若你想讓 AI 代理或自動化流程接上微信,很值得關注;但建議先用次要帳號測試,並評估帳號受限與服務條款風險。",
+      "_mode": "light"
     }
   }
 }
