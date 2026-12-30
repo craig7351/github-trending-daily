@@ -843,8 +843,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-20",
-    "days_on_trending": 5,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1112,48 +1112,53 @@
         5,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-30": [
+        360812,
+        1134,
+        8,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
-    "last_analyzed": "2026-12-06",
+    "last_analyzed": "2026-12-30",
     "analysis": {
-      "one_liner": "Matt Pocock 的日常 AI 編碼代理技能集(grill-me、tdd、to-spec 等),以 Markdown SKILL 形式提供,可裝為 Claude Code、Codex、Copilot 外掛。",
-      "summary": "這是一組小而可組合的 agent skills,針對「代理沒做對事、太囉唆、程式碼不能跑、架構變爛泥」四大失敗模式,提供 grilling 訪談、領域詞彙表(GLOSSARY.md)與 ADR、TDD、除錯迴圈、規格轉 ticket、實作與 code review 等流程。內容以 SKILL.md 為主,可作為外掛或透過 npx skills 安裝,適用任何模型與多種代理工具。",
+      "one_liner": "Matt Pocock 分享自用的 AI 程式代理技能集,把需求訪談、TDD、除錯與程式碼審查等工程紀律寫成可組合的 SKILL.md。",
+      "summary": "這是一組給 Claude Code、Codex、GitHub Copilot、Gemini CLI 等程式代理使用的技能(以 Markdown 指令為主,附少量 Shell 與 Node 腳本)。它針對代理常見的問題:沒做出使用者要的東西、回話冗長、程式跑不起來、架構逐漸失控,以小而可改的流程來處理,而不是用大型框架接管整個開發過程。",
       "category": "ai-ml",
       "highlights": [
-        "以 grill-me / grill-with-docs 先對齊需求,再建立共用語言(GLOSSARY.md)與 ADR,降低代理冗長與誤解",
-        "tdd、diagnosing-bugs、code-review 等技能把紅綠迴圈、除錯與雙軸審查寫成可重用紀律",
-        "支援 Claude Code、Codex、Copilot、Gemini CLI 與 npx skills 多種安裝方式",
-        "用 changesets 管理版本,並有 frontmatter 檢查 CI,維護流程規範",
-        "區分使用者觸發與模型觸發技能,設計邊界清楚、可自行改造"
+        "技能分成「使用者呼叫」的流程編排與「模型可自動呼叫」的紀律參考兩層,職責劃分清楚",
+        "diagnosing-bugs 要求先建立能重現問題的紅燈回饋迴圈才能提假設,並提醒遮蔽機密資訊,內容具體可執行",
+        "tdd 技能明列實作耦合、套套邏輯、mock 漂移等反模式,並要求先與使用者確認測試接縫",
+        "wizard 技能附完整的 bash 範本,處理隱藏輸入、.env 寫入與 GitHub secret 設定,寫法嚴謹",
+        "可用各代理的外掛機制或 skills.sh 安裝,並以 changesets 管理版本與變更紀錄"
       ],
       "use_cases": [
-        "為團隊的 Claude Code / Codex 工作流導入需求訪談與 TDD 規範",
-        "參考其寫法學習如何撰寫高品質 SKILL.md 與 agent 指引文件",
-        "將大型規格拆成 tracer-bullet tickets 並讓子代理平行實作",
-        "在既有程式碼庫定期執行架構改善掃描"
+        "用 grill-me 或 grill-with-docs 在動工前讓代理追問需求,並建立專案詞彙表與 ADR",
+        "團隊想讓程式代理遵循 TDD、系統化除錯與雙軸程式碼審查",
+        "把大型規格拆成票券,交由子代理分工實作",
+        "研究如何撰寫高品質的 SKILL.md、AGENTS.md 或 CLAUDE.md"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "文件完整,README 動機清楚、技能分類明確,另有 CONTRIBUTING、SCOPE、ADR、out-of-scope 紀錄。專案本質是提示詞內容,沒有傳統單元測試,僅以 CI 檢查 SKILL.md frontmatter;更新頻繁(changesets 多筆待發佈)。"
+        "comment": "README 說明完整,抽查的技能文件條理清楚,Shell 與 Node 腳本有註解並處理邊界情況。抽查範圍內未見自動化測試,僅有 frontmatter 與版本一致性檢查腳本;所讀的 CI 流程 release.yml 只處理版本發布。因檔案搜尋工具受限,未能完整列出目錄。最後推送為 2026-12-28,活躍度高。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "scripts/link-skills.sh 為維護者用的開發腳本,會在 ~/.claude/skills 與 ~/.agents/skills 建立符號連結,並會刪除同名的既有非連結目錄(rm -rf),執行前請留意",
-          "package.json 沒有 preinstall / postinstall / prepare 等生命週期腳本,相依套件僅有 changesets 與 yaml",
-          "技能內含 block-dangerous-git.sh 等 shell 範本,屬於技能內容,使用者需自行審視其行為",
-          "技能會指示代理執行 git、issue tracker 操作與 bash wizard,安裝後的實際影響取決於代理的權限設定",
-          "未發現 curl | bash、混淆程式碼、內嵌大段 base64 或已提交的二進位檔"
+          "scripts/link-skills.sh(註明僅供維護者開發使用)會在 ~/.claude/skills 與 ~/.agents/skills 建立符號連結,若有同名的非連結項目,會直接以 rm -rf 刪除,執行前應先備份自訂技能",
+          "README 提供的安裝方式包含 npx skills@latest 與會自動更新的外掛,技能內容即代理指令,重視可重現性者可依 README 說明鎖定安裝器版本與 commit SHA",
+          "package.json 未見 preinstall、postinstall 或 prepare 生命週期腳本"
         ]
       },
-      "star_rating": 4,
-      "verdict": "想強化 AI 編碼代理工作紀律的工程師值得關注,技能設計精實可改造,但本質是提示詞集合,效果需依自身流程驗證。",
+      "star_rating": 5,
+      "verdict": "很值得關注:內容精煉、容易取用和改寫,即使不整套安裝,也很適合當作設計代理技能的範本。",
       "_mode": "full"
     },
-    "total_days_on_trending": 39,
-    "consecutive_days_on_trending": 5
+    "total_days_on_trending": 40,
+    "consecutive_days_on_trending": 1
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -2554,8 +2559,8 @@
   },
   "pbakaus/impeccable": {
     "first_seen": "2026-07-27",
-    "last_seen": "2026-11-01",
-    "days_on_trending": 8,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-27": [
         50687,
@@ -2669,46 +2674,54 @@
         7,
         "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "Rust"
+      ],
+      "2026-12-30": [
+        133023,
+        561,
+        9,
+        "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "Rust"
       ]
     },
-    "last_analyzed": "2026-10-25",
+    "last_analyzed": "2026-12-30",
     "analysis": {
-      "one_liner": "為 AI 程式碼代理打造的設計技能包:1 個 skill、24 個指令與 62 條確定性偵測規則,對抗 AI 生成前端的千篇一律。",
-      "summary": "Impeccable 是一套給 Claude Code、Cursor、Codex、Gemini CLI 等 AI 編碼工具使用的設計指引,起源於 Anthropic 的 frontend-design skill。透過 `/impeccable init` 建立 PRODUCT.md,再用 polish、audit、critique 等 24 個指令統一設計詞彙。CLI 與瀏覽器擴充套件可執行不需 LLM 的偵測規則,用來避免 Inter 字體、紫藍漸層、卡片巢狀等常見 AI 設計痕跡。",
+      "one_liner": "給 AI 編碼代理用的設計指令集與偵測器,用來抓出並修掉千篇一律的「AI 味」介面。",
+      "summary": "Impeccable 是安裝在 Claude Code、Codex、Copilot 等編碼代理中的設計技能,提供 24 個指令(如 bolder、polish、critique、audit)讓使用者精準調整 UI。它另附 63 條確定性規則的偵測器,不需 LLM 或 API key,可在代理 hook、CLI/CI 或 Chrome 擴充功能中執行,解決 AI 產出介面風格雷同、品質不穩的問題。",
       "category": "devtool",
       "highlights": [
-        "支援極廣:Claude Code、Cursor、Codex、Gemini CLI、Copilot、Grok、Hermes、OpenCode 等十餘種工具",
-        "62 條確定性偵測規則,CLI 與瀏覽器擴充套件不需 LLM 或 API Key 即可執行",
-        "24 個指令形成共用設計詞彙(craft、shape、audit、polish、harden 等),另有 live 瀏覽器變體迭代模式",
-        "以 PRODUCT.md / DESIGN.md 分離長期產品事實與視覺方向,讓後續指令有穩定脈絡",
-        "安裝方式多元:npx 安裝器、Git submodule、Claude Code plugin、VS Code 擴充、手動複製"
+        "24 個設計指令,把「讓它更搶眼」這類模糊需求變成針對特定目標的操作手冊",
+        "63 條確定性偵測規則,不需 LLM 或 API key,支援 JSON、SARIF、GitHub 與 GitLab 報告格式,可接入 CI",
+        "設計 hook 會在代理編輯 UI 檔案後自動掃描,並在宣告完成前回饋問題",
+        "live 模式可在瀏覽器點選元素、即時切換變體,接受後寫回原始碼",
+        "支援多種編碼代理工具,init 與 document 指令會產生 PRODUCT.md 與 DESIGN.md 保持品牌一致"
       ],
       "use_cases": [
-        "讓 AI 生成的前端介面擺脫通用 SaaS 模板風格",
-        "在本機或 CI 以確定性規則檢查前端設計反模式",
-        "團隊以 submodule 統一管理跨工具的設計技能",
-        "對既有頁面進行 critique、audit、polish 的最後優化流程"
+        "用 AI 代理開發前端時,對既有頁面或元件做設計評審與迭代打磨",
+        "在 CI 中以偵測器把關 UI 品質與常見的 AI 風格問題",
+        "上線前檢查無障礙、效能、響應式與邊界情境",
+        "缺少專職設計師的工程團隊,用固定詞彙指揮代理調整版面與字體"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,涵蓋指令表、範例、多工具安裝與信任設定說明,並有官網與案例研究。僅憑 README 評估,無法檢視程式碼與測試。最近才推送,星數高且今日仍在趨勢榜,活躍度很高。"
+        "comment": "README 結構清楚,涵蓋安裝、指令、CI 整合、退出碼與注意事項。測試分數僅依 README 評估,未檢視原始碼。最後推送為 2026-12-29,且今日登上 trending,活躍度高。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 說明啟動器會在首次執行時下載一個獨立二進位檔到 ~/.impeccable/bin/,建議使用前確認來源與完整性。",
-          "安裝器可為 Claude Code、Cursor、Codex 等寫入專案層級的 hook 設定,README 指出 Codex 與 Grok 需使用者明確信任或核准後才會執行。",
-          "本評估僅依據 README,未進行原始碼層級審查。"
+          "安裝方式為 npx impeccable install,會將技能安裝到編碼工具,並可選擇啟用在代理編輯 UI 檔案後自動執行的 hook",
+          "README 指出技能使用的引擎二進位檔隨附提供,或首次下載至 ~/.impeccable/bin/",
+          "README 提醒 live 模式套用文案修改時,會以使用者權限執行 package.json 中選用的 impeccable:manual-edit-validate 腳本,在不熟悉的 repo 使用前應先檢查",
+          "本次僅依 README 評估,未做原始碼層級審查"
         ]
       },
       "star_rating": 4,
-      "verdict": "常用 AI 編碼工具做前端的人值得關注,可作為改善 AI 設計品質的實用工具包;安裝前留意二進位下載與 hook 設定。",
+      "verdict": "值得關注:若常用 AI 代理做前端,指令集加上可進 CI 的確定性偵測器很實用,建議先在單一元件上試用。",
       "_mode": "light"
     },
-    "total_days_on_trending": 17,
-    "consecutive_days_on_trending": 8
+    "total_days_on_trending": 18,
+    "consecutive_days_on_trending": 1
   },
   "permissionlesstech/bitchat-android": {
     "first_seen": "2026-07-27",
@@ -5574,10 +5587,10 @@
   },
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-08-03",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-08-03": [
         64702,
@@ -5646,6 +5659,13 @@
         128641,
         2232,
         9,
+        "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "Python"
+      ],
+      "2026-12-30": [
+        130266,
+        1676,
+        7,
         "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "Python"
       ]
@@ -10069,10 +10089,10 @@
   },
   "infiniflow/ragflow": {
     "first_seen": "2026-08-13",
-    "last_seen": "2026-08-15",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-08-13": [
         87550,
@@ -10094,38 +10114,51 @@
         10,
         "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
         "Go"
+      ],
+      "2026-12-30": [
+        96675,
+        280,
+        6,
+        "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "Go"
       ]
     },
-    "last_analyzed": "2026-08-13",
+    "last_analyzed": "2026-12-30",
     "analysis": {
-      "one_liner": "融合檢索增強生成(RAG)與 Agent 能力的開源企業級知識引擎",
-      "summary": "RAGFlow 是一套以「深度文件理解」為核心的開源 RAG 引擎,能將 Word、PPT、Excel、掃描檔、圖片等異質文件轉換為可追溯引用的知識庫,並內建 Agent 工作流(含瀏覽器操作、程式碼執行沙箱、多管道聊天整合)。專案正同時維護 Python 後端與逐步遷移中的 Go 版本(internal/ 目錄),並提供完整 Docker Compose 一鍵部署方案。",
+      "one_liner": "開源 RAG 引擎,結合深度文件解析、Agentic 檢索與知識編譯,為 LLM 應用與 AI Agent 提供可引用來源的上下文層。",
+      "summary": "RAGFlow 是以 Go 後端搭配網頁前端的企業級 RAG 平台,處理 PDF、Office、掃描檔、網頁等複雜資料的解析、切塊、檢索與引用標註。它要解決的是自建 RAG 時文件解析品質差、回答難以溯源、多步驟問題檢索不足等問題,可用 Docker Compose 自行部署,也有官方雲端服務。",
       "category": "ai-ml",
       "highlights": [
-        "模板式分塊 + 視覺化引用溯源,降低 LLM 幻覺,適合企業級知識庫場景",
-        "內建 Agent 能力:瀏覽器自動化、Python/JS 沙箱程式碼執行、MCP 支援、Feishu/Discord/Telegram 等多管道聊天整合",
-        "Python 與 Go 雙棧並行,Go 版本(internal/agent)測試覆蓋極為完整,幾乎每個檔案都有對應 _test.go",
-        "支援多種文件解析引擎(DeepDoc、MinerU、Docling)與可切換的向量檢索後端(Elasticsearch/Infinity)",
-        "11 種語言 README、活躍的 Discord/GitHub Discussions 社群,以及每日排程 CI 測試"
+        "DeepDoc 文件解析涵蓋版面分析、OCR 與表格辨識,搭配多種範本式切塊,切塊結果可視覺化並人工介入",
+        "Agentic RAG 提供 Low、Medium、High、Ultra 四種思考模式,支援多步驟檢索與證據驗證",
+        "知識編譯功能可產生 Wiki、圖譜、樹狀結構、心智圖、時間軸與 Skills 等知識產物",
+        "Go 測試檔數量龐大(僅 internal 下一層套件就超過 600 個),CI 另有授權檢查與 CodeQL 設定",
+        "提供多語系 README(含繁體中文),並支援多種文件引擎與資料庫後端"
       ],
       "use_cases": [
-        "企業內部知識庫問答與客服系統,需要可追溯引用來源以降低幻覺風險",
-        "需要處理複雜格式文件(掃描件、表格、多模態 PDF)的檢索增強生成應用",
-        "建構具備 Agent 能力(工具調用、程式碼執行、瀏覽器操作)的 LLM 應用工作流",
-        "需要與多種 LLM/向量庫/文件儲存(S3、MinIO、Confluence、Notion)整合的中大型部署場景"
+        "企業內部知識庫問答,需要回答附上可追溯的引用來源",
+        "大量掃描檔、合約、報表等複雜版面文件的解析與檢索",
+        "作為 AI Agent 的上下文與記憶層,透過 API 或 MCP 串接既有系統",
+        "研究 Agentic 檢索、引用對齊與知識編譯的實作方式"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件與多語系 README 非常完整,官方文件站、Roadmap、Contributing 指南齊全。測試覆蓋極廣:Go 內部套件幾乎每個檔案都配對 _test.go,Python 端也有 sandbox 安全測試、token chunker 測試等,CI 設有每日排程與 PR 測試流程並使用自架 runner。專案活躍度高,今日仍有推送紀錄,是長期維護且工程成熟度高的專案。"
+        "comment": "README 與部署文件詳盡且多語系;抽查的引用處理程式碼註解清楚,並以介面隔離嵌入模型以利測試。測試涵蓋廣,最後推送時間為昨日,維護非常活躍。本次僅靜態抽樣,未實際執行建置或測試。部署相依服務多、原始碼建置的工具鏈門檻偏高。"
       },
       "security": {
-        "risk_level": "none",
-        "findings": []
+        "risk_level": "medium",
+        "findings": [
+          "docker/.env 內含公開的預設密碼(例如多項服務使用 infini_rag_flow,ADMIN_DEFAULT_PASSWORD=admin),對外部署前應全部更換",
+          "CLI 的 HTTP 用戶端(internal/cli/http_client.go 與 common_command.go 多處)停用 TLS 憑證驗證,透過不受信任的網路連線遠端伺服器時需留意",
+          "Elasticsearch 用戶端(internal/engine/elasticsearch/client.go)的 TLS 設定同樣停用憑證驗證",
+          "文件提供 curl | sh 方式安裝 CLI;抽查的 install.sh 從 GitHub Releases 下載並以 SHA256SUMS 驗證檔案",
+          "Dockerfile_base 以 curl | bash 執行 NodeSource 安裝腳本;Dockerfile 使用 latest 標籤的建置映像,並預設採用 aliyun、hf-mirror、goproxy.cn 等鏡像來源,可依自身供應鏈政策調整"
+        ]
       },
       "star_rating": 5,
-      "verdict": "成熟穩健的頭部開源 RAG 專案,工程品質與測試覆蓋在同類專案中名列前茅,值得長期關注與試用。",
+      "verdict": "非常值得關注:成熟且活躍的開源 RAG 平台,適合做企業知識庫或 Agent 上下文層,但上線前務必更換預設密碼並檢查 TLS 設定。",
       "_mode": "full"
     }
   },
@@ -14425,10 +14458,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-16",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 12,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 13,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14513,43 +14546,50 @@
         3,
         "The agent that grows with you",
         "Python"
+      ],
+      "2026-12-30": [
+        277516,
+        390,
+        11,
+        "The agent that grows with you",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-12-11",
+    "last_analyzed": "2026-12-30",
     "analysis": {
-      "one_liner": "Nous Research 出品的「會自我進化」開源 AI Agent,內建學習迴圈、多平台訊息閘道,並可在各種終端後端執行。",
-      "summary": "Hermes Agent 是 Nous Research 開發的 Python AI Agent,主打內建學習迴圈:能從經驗自動建立並改進技能、跨對話搜尋記憶(FTS5 加 LLM 摘要),並透過 Honcho 建立使用者模型。可經由單一 gateway 在 Telegram、Discord、Slack、WhatsApp、Signal 與 CLI 對話,並支援 cron 排程、子代理平行化,以及 local、Docker、SSH、Modal、Daytona 等多種執行後端。模型不綁定,可用 Nous Portal、OpenRouter、OpenAI 或自架端點。",
+      "one_liner": "Nous Research 推出的自我改進型 AI 代理,具備長期記憶、自動生成技能,並可跨終端機、通訊軟體與手機使用。",
+      "summary": "Hermes Agent 是一套 Python 開發的通用 AI 代理,能記住使用者偏好、搜尋過往對話,並把複雜任務整理成可重複使用的技能。它不綁定特定模型供應商,可在筆電、伺服器或雲端沙箱上執行,解決一般聊天助理跨工作階段失憶、難以無人值守自動化的問題。",
       "category": "ai-ml",
       "highlights": [
-        "閉環學習:自動從複雜任務產生技能、使用中自我改進,並相容 agentskills.io 開放標準",
-        "單一 gateway 同時服務 Telegram、Discord、Slack、WhatsApp、Signal 與 CLI,跨平台對話連續",
-        "六種終端後端(含 Modal、Daytona 無伺服器休眠),從 $5 VPS 到 GPU 叢集皆可執行",
-        "模型無鎖定:hermes model 即可切換 Nous Portal、OpenRouter、OpenAI 或自訂端點",
-        "內建 cron 自然語言排程、子代理平行化,並提供軌跡生成與壓縮供模型訓練研究",
-        "支援原生 Windows、Linux、macOS、WSL2 與 Android Termux"
+        "閉環學習機制:代理自行整理記憶、任務後自動建立技能,並以 FTS5 搜尋加 LLM 摘要做跨工作階段回想",
+        "模型不鎖定:支援 Nous Portal、OpenRouter、OpenAI 與自訂端點,用 `hermes model` 即可切換",
+        "單一 gateway 行程串接 Telegram、Discord、Slack、WhatsApp、Signal 等,另有桌面版與手機 App",
+        "內建六種終端後端(本機、Docker、SSH、Modal、Daytona、Vercel Sandbox),並支援 cron 排程與子代理平行處理",
+        "支援批次軌跡生成與軌跡壓縮,可用於訓練下一代工具呼叫模型"
       ],
       "use_cases": [
-        "打造常駐雲端、可由手機訊息軟體遙控的個人 AI 助理",
-        "以自然語言排程每日報告、備份、週期性稽核等自動化任務",
-        "研究工具呼叫 Agent 的軌跡資料產生與訓練資料壓縮",
-        "需要在多家 LLM 供應商之間彈性切換的 Agent 開發與實驗"
+        "架在 VPS 上的個人常駐助理,透過通訊軟體或手機遠端交辦任務",
+        "以自然語言設定每日報告、夜間備份、每週稽核等無人值守排程",
+        "AI 研發團隊產生工具呼叫軌跡資料,供模型訓練與研究",
+        "研究代理的長期記憶與技能自我改進設計"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構完整,含安裝、疑難排解、指令對照表與完整文件站連結,並有多語系版本。測試品質僅憑 README 無法判斷,此項為保守評分。最近推送為 2026-12-11,星數約 27 萬且每日仍有成長,專案非常活躍。"
+        "comment": "README 結構完整,涵蓋多平台安裝、指令速查與疑難排解,並連到完整文件站。最後推送時間為 2026-12-30,當日新增 390 星,活躍度高。測試分數僅依 README 評估,未檢視原始碼。"
       },
       "security": {
-        "risk_level": "low",
+        "risk_level": "medium",
         "findings": [
-          "README 提供 curl | bash(Linux/macOS)與 iex (irm ...)(Windows PowerShell)的一行式安裝,會直接執行遠端腳本,建議先檢視腳本內容再執行。",
-          "Agent 具備終端執行、排程與多平台訊息閘道能力,部署時應留意 API 金鑰管理與權限範圍,建議在隔離環境(如 Docker)中使用。",
-          "README 說明 uv.exe 可能被防毒誤判並提供驗證方式;本評估僅依 README,未進行原始碼層級審查。"
+          "README 提供的安裝方式包含 `curl ... | bash` 與 PowerShell `iex (irm ...)`,會直接執行遠端腳本,建議先下載檢視再執行",
+          "README 針對防毒軟體誤判 `uv.exe` 的情況,提供將 Hermes `bin` 資料夾加入 Windows Defender 排除清單的指令;同段也附有雜湊與 attestation 驗證步驟,建議先驗證,並審慎評估是否排除整個資料夾",
+          "此代理可執行終端指令、無人值守排程並接收通訊軟體訊息,部署時建議採用隔離後端並限制存取權限",
+          "本次僅依 README 評估,未做原始碼層級的審查"
         ]
       },
       "star_rating": 5,
-      "verdict": "功能完整、文件齊全且極度活躍的自我進化 Agent 框架,值得 AI 研發工程師立即關注並試用;安裝前建議先檢視安裝腳本。",
+      "verdict": "值得關注:記憶、技能自學與多平台部署整合完整,適合 AI 研發者研究代理架構或實際部署,但上線前應做好權限隔離。",
       "_mode": "light"
     }
   },
@@ -32994,10 +33034,10 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 6,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 6,
+    "consecutive_days_on_trending": 6,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-11-05": [
         12491,
@@ -33038,6 +33078,13 @@
         22653,
         1853,
         2,
+        "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "Python"
+      ],
+      "2026-12-30": [
+        23792,
+        1197,
+        3,
         "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "Python"
       ]
@@ -37523,10 +37570,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 9,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -37588,6 +37635,13 @@
         28272,
         1546,
         4,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-30": [
+        30408,
+        2508,
+        2,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -41887,10 +41941,10 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 4,
-    "consecutive_days_on_trending": 4,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 5,
+    "consecutive_days_on_trending": 5,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-26": [
         7412,
@@ -41916,6 +41970,13 @@
       "2026-12-29": [
         10761,
         1492,
+        1,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2026-12-30": [
+        13037,
+        2086,
         1,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
@@ -42434,10 +42495,10 @@
   },
   "HeyPuter/everything": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-28": [
         14511,
@@ -42445,7 +42506,48 @@
         10,
         "We're rebuilding and open-sourcing the world’s software from scratch.",
         "JavaScript"
+      ],
+      "2026-12-30": [
+        17511,
+        692,
+        10,
+        "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "JavaScript"
       ]
+    },
+    "last_analyzed": "2026-12-30",
+    "analysis": {
+      "one_liner": "Puter 團隊發起的單一程式庫(monorepo)專案,目標是從零重寫並開源 Office、Slack、Photoshop、AutoCAD 等常見商用軟體的替代品。",
+      "summary": "The Everything Project 在一個 monorepo 中收錄多款網頁應用,涵蓋辦公、協作、創作工具與工程等類別,以提供免費開源的商用軟體替代方案。README 列出各 App 的線上試用與原始碼連結,本機以 Node.js 22.12 以上版本即可逐一啟動開發伺服器。本評估僅依據 metadata 與(已截斷的)README,未檢視原始碼。",
+      "category": "app",
+      "highlights": [
+        "涵蓋範圍極廣:試算表、文件、簡報、PDF、視訊會議、團隊聊天、影像與影片編輯、CAD 等",
+        "多數列出的 App 附有 puter.com 線上試用連結與對應原始碼目錄,可直接體驗",
+        "採 MIT 授權,利於二次開發與商業使用",
+        "啟動方式簡單:進入 src/[app-name] 後執行 npm install 與 npm run dev",
+        "上榜首日即 +692 星,累計約 1.75 萬星,關注度高"
+      ],
+      "use_cases": [
+        "尋找 Excel、Word、Photoshop 等商用軟體的開源替代品並線上試用",
+        "作為網頁版編輯器(試算表、白板、CAD、音訊或影片工具)的實作參考",
+        "以 MIT 授權的單一 App 為基礎,改造成內部工具"
+      ],
+      "quality": {
+        "docs": 3,
+        "tests": 2,
+        "activity": 4,
+        "comment": "README 的應用清單清楚、附試用與原始碼連結並提供多語版本;但從可見的內容看,上手說明很簡短,缺少架構、各 App 功能完整度與成熟度的介紹。測試分數僅依 README 評估,未檢視程式碼。最後推送日為 2026-12-18,距今約 12 天,加上上榜熱度,活躍度良好。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式為 git clone 後執行 npm install 與 npm run dev,會下載並執行第三方 npm 相依套件,建議先檢視各 App 的相依清單",
+          "本次僅依 README 評估,未進行原始碼層級的安全審查;在線上試用版輸入敏感資料前,建議先確認資料儲存與隱私政策"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注並挑幾款實際試用,但「取代所有商用軟體」目標極大,導入前應逐一驗證各 App 的功能完整度與穩定性。",
+      "_mode": "light"
     }
   },
   "lusor-ai/lusor": {
@@ -42568,15 +42670,22 @@
   },
   "thisnick/agent-wechat": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2026-12-30",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-29": [
         3543,
         841,
         3,
+        "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "Rust"
+      ],
+      "2026-12-30": [
+        5138,
+        1877,
+        4,
         "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "Rust"
       ]
@@ -42618,6 +42727,60 @@
       "star_rating": 4,
       "verdict": "若你想讓 AI 代理或自動化流程接上微信,很值得關注;但建議先用次要帳號測試,並評估帳號受限與服務條款風險。",
       "_mode": "light"
+    }
+  },
+  "shinyobjectz/raea": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-30": [
+        7800,
+        295,
+        5,
+        "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "TypeScript"
+      ]
+    },
+    "last_analyzed": "2026-12-30",
+    "analysis": {
+      "one_liner": "讓你的 AI 代理用 React/TypeScript 寫出影片、動態圖像、3D 場景與遊戲,並在自己的 GPU 上渲染的 Rust + Bevy 引擎。",
+      "summary": "raea(Render Anything Engine)讓 Claude、ChatGPT 或本地模型以 React 元件撰寫畫面內容,再由本機引擎渲染成影片、即時遊玩或匯出成遊戲。它提供代理技能、Claude 外掛,以及 `raea check` 這類自動檢查(文字被裁切、對比不足、凍格、響度),讓代理能自己看畫面並修正。授權為 FSL-1.1-ALv2,禁止做競品,各版本發布兩年後轉為 Apache-2.0。",
+      "category": "framework",
+      "highlights": [
+        "同一份 TSX 可渲染成影片、輸出單一畫格給代理檢視,或用 `raea play` 即時當遊戲執行",
+        "以 Rust + Bevy 渲染,支援 glTF、Gaussian splats,並可直接嵌入 React Three Fiber 或 three.js 場景",
+        "為 AI 代理設計:內建技能、Claude Code hooks 與畫面品質檢查,形成「渲染、檢視、修正」迴圈",
+        "提供 macOS(Apple Silicon)、Linux、Windows 版本,README 表示引擎免費且無需帳號,雲端等功能需付費方案",
+        "工程紀律明顯:Rust 原始碼中有大量單元測試,CI 含 gitleaks 密鑰掃描與依變更範圍決定的測試"
+      ],
+      "use_cases": [
+        "讓 AI 代理自動製作解說影片、產品宣傳片或動態圖像",
+        "以 TypeScript 快速做出 2D/3D 遊戲原型並匯出成獨立程式",
+        "研究「代理可自我驗證輸出」的工具設計方式",
+        "在本機 GPU 批次渲染影片,不依賴雲端渲染服務"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚,涵蓋安裝、範例、原始碼建置與目錄分層。抽查的 HTTP 模組、回報錯誤功能與 hook 腳本精簡且註解充分;Rust 程式中有約 1,900 個測試標記,CI 設定完整,最近推送時間為今日。README 也明言 App 目前仍不穩定,尤其是 Linux 與 Windows 版。本次僅抽樣閱讀,未建置或執行。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式為 `curl -fsSL https://raea.io/install | sh` 與 Windows 的 `irm https://raea.io/install.ps1 | iex`,會下載並直接執行遠端腳本;執行前建議先檢視內容,或改從 Releases 下載壓縮檔並核對 checksum。",
+          "依 README,安裝程式會將指令放到 `~/.raea`、連結到 `~/.local/bin`(Windows 則加入 PATH),並把代理技能加入 `~/.claude/skills`。",
+          "Claude 外掛的 hooks(skills/hooks/hooks.json)會在 Bash 指令前、每次工具呼叫後、回合結束、工作階段開始與使用者送出訊息時執行 `raea hook claude`,啟用前應了解其作用範圍。",
+          "`raea bug` 指令會將代理撰寫的錯誤描述送到 raea.io;送出前程式會以正規表示式遮蔽路徑、email 與疑似金鑰,但樣式比對無法保證涵蓋所有敏感內容,可先用 `--dry-run` 檢視。",
+          "抽查的 package.json 未發現 preinstall、postinstall、prepare 等生命週期腳本;儲存庫內含少量二進位檔(如 ecs.wasm、.bin 資料檔),本次未檢驗其內容。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注,特別是研究 AI 代理生成影音與遊戲的人;但 App 仍屬實驗階段,且 FSL 授權限制競品用途,商用前應先確認。",
+      "_mode": "full"
     }
   }
 }
