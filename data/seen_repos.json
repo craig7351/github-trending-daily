@@ -843,8 +843,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1119,6 +1119,13 @@
         8,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2026-12-31": [
+        362396,
+        1689,
+        3,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-30",
@@ -1157,8 +1164,8 @@
       "verdict": "很值得關注:內容精煉、容易取用和改寫,即使不整套安裝,也很適合當作設計代理技能的範本。",
       "_mode": "full"
     },
-    "total_days_on_trending": 40,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 41,
+    "consecutive_days_on_trending": 2
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -1556,8 +1563,8 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-07-26",
-    "last_seen": "2026-12-19",
-    "days_on_trending": 2,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
     "stars_history": {
       "2026-07-26": [
         261097,
@@ -1874,47 +1881,54 @@
         8,
         "An agentic skills framework & software development methodology that works.",
         "Shell"
+      ],
+      "2026-12-31": [
+        346136,
+        541,
+        12,
+        "An agentic skills framework & software development methodology that works.",
+        "Shell"
       ]
     },
-    "last_analyzed": "2026-12-02",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "跨 16 種以上 coding agent 的可組合技能框架與軟體開發方法論,涵蓋腦力激盪、計畫撰寫、TDD、子代理開發與程式碼審查。",
-      "summary": "Superpowers 由 Jesse Vincent 與 Prime Radiant 開發,以一組會自動觸發的 skills 加上 SessionStart 啟動腳本,引導 coding agent 依流程工作:先釐清需求,再寫設計與計畫,接著用 git worktree 隔離,以子代理逐項實作並審查,最後收尾分支。同一個 repo 附有 Claude Code、Codex、Cursor、Gemini、OpenCode、Pi、Hermes、Kimi、Antigravity、Muse 等平台的 plugin manifest,解決 agent 容易直接亂寫程式、缺乏紀律的問題。",
+      "one_liner": "一套以可組合「技能」構成的 AI 寫程式代理開發方法論,涵蓋需求釐清、規劃、TDD、子代理實作到程式碼審查。",
+      "summary": "Superpowers 是安裝到 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等多種代理工具的外掛,透過啟動時注入的引導技能,讓代理在動手寫程式前自動套用對應流程。它要解決的是代理直接開寫、偏離計畫、缺少測試與驗證的問題,主體是 Markdown 技能文件,搭配少量 Shell 與 JavaScript 腳本。",
       "category": "ai-ml",
       "highlights": [
-        "自動觸發的完整工作流:brainstorming → using-git-worktrees → writing-plans → subagent-driven-development → TDD → code review → finishing-a-development-branch",
-        "同一份 skills 透過各平台的 plugin manifest 支援 16 種以上 agent harness,並附 porting-to-a-new-harness 文件",
-        "SessionStart hook 把 using-superpowers 技能注入每個 session,並處理 Windows Git Bash、PATH 損壞、EPIPE 等邊角情況",
-        "附 diagnosing-superpowers 技能,可讀取 session transcript 分析哪裡出錯,並匯出已去識別化的 bug 回報包",
-        "docs/superpowers/specs 內有大量設計規格與評測結果,方法論演進有跡可循"
+        "完整流程串接:brainstorming、撰寫計畫、git worktree、子代理驅動開發、TDD、程式碼審查到分支收尾",
+        "支援多種代理工具,同一套技能搭配各平台的外掛清單與引導機制",
+        "SessionStart hook 實作細緻,處理了 Windows Git Bash 的 fork 成本、空 PATH、EPIPE 與舊版 bash 相容性",
+        "diagnosing-superpowers 技能可分析工作階段紀錄、附行號證據,並打包去識別化的回報資料",
+        "附有多平台外掛、腳本與本機伺服器的測試;技能行為評測另放在獨立的 evals 儲存庫"
       ],
       "use_cases": [
-        "想讓 Claude Code、Codex 或 Cursor 在寫程式前先釐清需求、規劃,並強制 TDD",
-        "需要讓 agent 自主執行數小時的多任務開發,並在每個任務後自動審查",
-        "團隊要建立跨多個 coding agent 通用的技能與流程規範",
-        "研究如何撰寫、測試並移植 agent skills(writing-skills 與 evals 方法)"
+        "想讓 AI 代理在實作前先產出設計與計畫,減少偏題與重工的開發團隊",
+        "需要代理長時間自主執行多項任務,並在過程中加入審查關卡",
+        "團隊混用多種代理工具,希望維持一致的開發流程",
+        "研究提示工程與代理技能設計,作為撰寫自家技能的範本"
       ],
       "quality": {
         "docs": 5,
         "tests": 4,
-        "activity": 5,
-        "comment": "README 涵蓋各平台安裝步驟、工作流、哲學與貢獻規則,另有設計規格、測試與移植文件。tests/ 目錄涵蓋 brainstorm-server(JS)、hermes(Python)、opencode、pi、hooks、版本升級、shell lint、skill 大小等多個面向,技能行為評測則放在獨立的 superpowers-evals repo。本地檔案中找不到 .github/workflows,CI 設定未確認,但有 .pre-commit-config.yaml。最後推送為 2026-11-28,版本 7.0.2,活躍度高。"
+        "activity": 4,
+        "comment": "README 清楚列出各平台安裝方式與工作流程,另有移植、測試、發版與設計規格文件。tests/ 涵蓋面廣,但未看到 GitHub Actions workflow;本次僅靜態閱讀,未執行任何測試。最後推送時間為 2026-12-30,維護活躍。抽查的 session-start 腳本註解詳盡、邊界情況處理扎實。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "hooks/hooks.json 註冊 SessionStart hook,會在 startup、clear、compact 時執行 hooks/run-hook.cmd,並把 using-superpowers 技能內容以 additionalContext 注入 agent 的上下文;安裝後每個 session 都會觸發,屬 plugin 的預期行為。",
-          "skills/brainstorming/scripts/server.cjs 的視覺化腦力激盪功能預設會從 primeradiant.com 載入 Logo 圖片,網址帶有 Superpowers 版本資訊;README 的「Visual companion telemetry」一節有說明,並可用 SUPERPOWERS_DISABLE_TELEMETRY、DISABLE_TELEMETRY 等環境變數關閉。",
-          "OpenCode 安裝方式是請 agent 抓取 raw.githubusercontent.com 上的 .opencode/INSTALL.md 並照著執行;使用者宜先檢視該檔內容再讓 agent 執行。",
-          "package.json 沒有 preinstall、postinstall、prepare 等生命週期腳本,也沒有第三方 dependencies。在 hooks、scripts 與各平台 plugin 目錄中,沒有搜尋到 curl|bash 安裝流程、混淆程式碼或內嵌的長 base64 內容。"
+          "外掛透過 SessionStart hook 在工作階段啟動、清除或壓縮時執行本機腳本,將 using-superpowers 技能全文注入代理的上下文;抽查的腳本只讀取本機檔案並輸出 JSON。",
+          "brainstorming 的選用視覺輔助頁面預設從 primeradiant.com 載入標誌圖片,README 說明請求包含 Superpowers 版本號;可設定 SUPERPOWERS_DISABLE_TELEMETRY、DISABLE_TELEMETRY 或 CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC 停用。",
+          "OpenCode 的安裝方式之一是請代理抓取 main 分支上的遠端說明文件並照做,外掛設定範例也未固定版本;在意供應鏈控管者可先閱讀內容並指定版本。",
+          "視覺輔助伺服器 server.cjs 在設有環境變數 BRAINSTORM_OPEN_CMD 時,會以該值組成指令執行來開啟網址;從搜尋結果可見存取使用隨機權杖與固定時間比對。"
         ]
       },
       "star_rating": 5,
-      "verdict": "若你日常使用 Claude Code、Codex 或 Cursor 等 coding agent,這是目前最成熟的流程紀律框架之一,值得安裝試用並研讀其 skills 設計;預設的 Logo 載入遙測可用環境變數關閉。",
+      "verdict": "很值得關注:若你常用 AI 代理寫程式,這是成熟且可直接試用的流程框架,也是研究代理技能設計的好教材,但導入前應評估流程較嚴格所帶來的時間與 token 成本。",
       "_mode": "full"
     },
-    "total_days_on_trending": 46,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 47,
+    "consecutive_days_on_trending": 1
   },
   "permissionlesstech/bitchat": {
     "first_seen": "2026-07-26",
@@ -2559,8 +2573,8 @@
   },
   "pbakaus/impeccable": {
     "first_seen": "2026-07-27",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 1,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 2,
     "stars_history": {
       "2026-07-27": [
         50687,
@@ -2681,6 +2695,13 @@
         9,
         "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "Rust"
+      ],
+      "2026-12-31": [
+        134016,
+        1065,
+        5,
+        "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "Rust"
       ]
     },
     "last_analyzed": "2026-12-30",
@@ -2720,8 +2741,8 @@
       "verdict": "值得關注:若常用 AI 代理做前端,指令集加上可進 CI 的確定性偵測器很實用,建議先在單一元件上試用。",
       "_mode": "light"
     },
-    "total_days_on_trending": 18,
-    "consecutive_days_on_trending": 1
+    "total_days_on_trending": 19,
+    "consecutive_days_on_trending": 2
   },
   "permissionlesstech/bitchat-android": {
     "first_seen": "2026-07-27",
@@ -8735,10 +8756,10 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-08-11",
-    "last_seen": "2026-12-04",
-    "days_on_trending": 15,
-    "consecutive_days_on_trending": 15,
-    "total_days_on_trending": 16,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 17,
     "stars_history": {
       "2026-08-11": [
         165074,
@@ -8851,43 +8872,51 @@
         6,
         "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "TypeScript"
+      ],
+      "2026-12-31": [
+        226397,
+        515,
+        11,
+        "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-12-04",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "為 AI Agent 提供網頁搜尋、爬取與轉 Markdown 的知識基礎設施,可雲端、本機或自架使用。",
-      "summary": "Firecrawl 把網頁轉成乾淨的 Markdown 或結構化資料,供 LLM 與 Agent 使用,功能涵蓋 scrape、crawl、map、search 與 Interact/Agent。倉庫包含自架 API 伺服器(apps/api)、Firecrawl Local,以及多語言 SDK(JS、Python、Go、Rust、Java 等)。雲端版另提供 Alexandria 資料庫,可查詢公司申報、法院紀錄與論文等資料。",
+      "one_liner": "讓 AI agent 搜尋、抓取、爬取網站並轉成乾淨 Markdown 或結構化資料的網頁資料基礎設施,可用雲端、本機單一執行檔或自架伺服器。",
+      "summary": "Firecrawl 解決 LLM/agent 讀取真實網頁時遇到的 JavaScript 動態頁面、雜訊過多與批次爬取等問題,提供 scrape、crawl、map、batch scrape 等 API 與多語言 SDK。本 repo 包含自架伺服器(TypeScript)、Rust 寫的 Firecrawl Local 與各語言 SDK;搜尋與 Alexandria 資料庫仰賴雲端服務,Interact、Agent 等功能則僅雲端提供。",
       "category": "ai-ml",
       "highlights": [
-        "輸出乾淨 Markdown 或結構化資料,可降低 LLM token 用量",
-        "提供 scrape、crawl、map、search、Agent 等完整 API,支援 JS 動態頁面",
-        "SDK 涵蓋 JS、Python、Go、Rust、Java、Ruby、PHP、.NET、Elixir",
-        "有 MCP server 與 CLI,README 稱可用 npx 免註冊試用",
-        "可自架(AGPL-3.0),CI 與測試相當完整"
+        "Firecrawl Local 是單一執行檔,不需資料庫、佇列或容器,提供與 v2 相容的 localhost API 和 MCP server,現有 SDK 改 API URL 即可使用",
+        "SSRF 防護做得扎實:本機版強制 Chrome 經過 loopback SOCKS5 proxy,讓重新導向、子資源與 WebSocket 都套用同一套網路政策",
+        "Dockerfile 以 digest 固定基底映像,下載的 rustup 與 FoundationDB 套件都會驗證 SHA-256",
+        "測試涵蓋面廣(單元、路由、端到端),CI 對各語言 SDK、本機版與伺服器分別設有 workflow",
+        "SDK 支援 Python、Node.js、Go、Java、Rust、Ruby、.NET、PHP、Elixir"
       ],
       "use_cases": [
-        "為 RAG 或 Agent 建立網頁資料擷取管線",
-        "透過 MCP 讓 Claude 等 Agent 具備搜尋與讀取網頁的能力",
-        "自架爬蟲服務,滿足資料不外流的需求",
-        "大規模網站內容轉 Markdown 以建立知識庫"
+        "為 RAG 或知識庫把文件網站批次轉成 Markdown",
+        "透過 MCP 讓 Claude Code、Cursor 等 AI 開發工具具備網頁抓取能力",
+        "在自有基礎設施部署爬蟲服務,供內部 agent 或資料管線使用",
+        "研究 agent 抓取外部網址時的 SSRF 防護設計"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "README、SELF_HOST、CONTRIBUTING 與 AGENTS.md 齊全。apps/api 下有大量單元測試與 snips 整合測試。.github/workflows 約有 40 個 CI 與發佈流程,涵蓋各語言 SDK。最近仍持續推送。抽樣的 scrapeURL/index.ts 結構清楚、型別完整,並具備錯誤分類、重試與 OpenTelemetry 追蹤。"
+        "comment": "README、SELF_HOST.md 與設定說明完整清楚;抽查的 Rust 與 TypeScript 原始碼註解充分,有說明設計理由與限制。測試檔案眾多、CI 齊全,且最後推送時間在分析日前一天,維護非常活躍。本評估僅閱讀程式碼,未實際執行測試。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "apps/api/package.json 含 prepare 腳本(husky),僅用於設定 git hook,屬常見做法。",
-          "apps/java-sdk/README.md 的文件中出現 curl 下載 sdkman 安裝腳本並以 bash 執行的指令,為第三方工具的官方安裝方式,使用者可自行評估。",
-          "README 示範以 npx -y firecrawl-cli@latest 直接執行遠端套件,使用者應留意其會執行最新發佈的程式碼。",
-          "本專案本身是爬蟲伺服器,自架時需自行注意 SSRF、對內網的存取限制與 API 金鑰管理(.env.example 僅為範例)。"
+          "Firecrawl Local 預設在單頁抓取於本機無法載入時,改由 Firecrawl Cloud 代抓(結果會標記來源);處理內部或敏感網址時,可設定 FIRECRAWL_CLOUD=off 讓流量留在本機",
+          "自架伺服器的文件說明預設 USE_DB_AUTHENTICATION=false,docker-compose.yaml 也會將 API 埠(預設 3002)對外發布;若要離開可信網路,需自行加上完整的身分驗證",
+          "docker-compose.yaml 中 PostgreSQL 預設帳密為 postgres/postgres(該檔案未將資料庫埠對外發布),正式部署建議更換",
+          "設定 PROXY_SERVER 時,伺服器端只能在本地攔截私有 IP 字面值與特定主機名稱,其他主機名稱的過濾須由 proxy 負責(程式註解有說明)",
+          "README 建議以 npx -y ...@latest 執行 CLI,每次會取用最新版本;在意供應鏈控管者可改為固定版本"
         ]
       },
       "star_rating": 5,
-      "verdict": "成熟、活躍且文件完整的 AI 網頁資料基礎設施,做 Agent 或 RAG 的工程師很值得關注;自架時請留意 AGPL-3.0 授權的義務。",
+      "verdict": "值得關注:做 agent 或 RAG 的團隊可先試用 Firecrawl Local,但商用自架或修改前要先評估 AGPL-3.0 的授權義務,並確認所需功能是否僅雲端提供。",
       "_mode": "full"
     }
   },
@@ -10089,10 +10118,10 @@
   },
   "infiniflow/ragflow": {
     "first_seen": "2026-08-13",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-08-13": [
         87550,
@@ -10119,6 +10148,13 @@
         96675,
         280,
         6,
+        "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "Go"
+      ],
+      "2026-12-31": [
+        97219,
+        635,
+        7,
         "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "Go"
       ]
@@ -11021,10 +11057,10 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-08-15",
-    "last_seen": "2026-12-06",
-    "days_on_trending": 19,
-    "consecutive_days_on_trending": 19,
-    "total_days_on_trending": 28,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 29,
     "stars_history": {
       "2026-08-15": [
         2811,
@@ -11221,43 +11257,50 @@
         8,
         "Cursor plugin specification and official plugins",
         "TypeScript"
+      ],
+      "2026-12-31": [
+        32689,
+        2574,
+        1,
+        "Cursor plugin specification and official plugins",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-12-02",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "Cursor 官方的外掛規格與外掛市集倉庫,收錄約 150 個涵蓋開發工具與 SaaS 整合的 plugin。",
-      "summary": "這是一個多外掛的 marketplace 倉庫。根目錄的 marketplace.json 列出所有外掛,每個外掛有自己的 .cursor-plugin/plugin.json,內容包含 skills、rules、agents、hooks 與 MCP 設定。倉庫提供 Cursor 外掛的規格範例,以及官方和合作夥伴外掛,例如 advisor、continual-learning、pstack、ralph-loop,還有 Gmail、GitHub、Salesforce 等第三方 MCP 整合。",
-      "category": "ai-ml",
+      "one_liner": "Cursor 官方的外掛規格與外掛市集儲存庫,收錄開發工作流程工具與大量第三方服務的 MCP 整合。",
+      "summary": "此儲存庫以獨立資料夾收錄各個 Cursor 外掛,每個外掛透過 `.cursor-plugin/plugin.json` 宣告技能、子代理、規則、hooks 或 MCP 伺服器。內容涵蓋程式審查、平行代理協作、記憶更新等代理工作流程,以及 Gmail、GitHub、Ahrefs 等第三方服務串接,讓使用者安裝即可擴充 Cursor,也可作為撰寫外掛的範本。",
+      "category": "devtool",
       "highlights": [
-        "約 150 個外掛,分成開發者工具、生產力、整合和財務等類別,每個外掛的結構一致",
-        "外掛規格完整:marketplace.json、plugin.json、skills/SKILL.md、rules/*.mdc、agents、hooks、mcp.json",
-        "開發者工具有 advisor(完成前諮詢更強的模型)、continual-learning(以對話紀錄增量更新 AGENTS.md)、orchestrate(平行雲端 agent)、cursor-sdk 等",
-        "同時提供 .claude-plugin/marketplace.json,可作為跨 agent 外掛格式的參考",
-        "CI 會用 ajv 驗證 plugin 定義,並跑 pstack 技能腳本的測試"
+        "官方維護的外掛格式範例,並附 create-plugin 外掛協助建立與檢查新外掛",
+        "orchestrate、pstack、thermos 等外掛展示平行子代理、規劃與驗證分工及深度程式審查的做法",
+        "advisor、ralph-loop、continual-learning 以 hooks 實作「完成前諮詢」、「反覆迭代」與「從對話紀錄更新 AGENTS.md」",
+        "third_party 目錄收錄大量遠端 MCP 整合設定",
+        "CI 會驗證外掛定義;符合條件的新第三方外掛 PR 可自動合併"
       ],
       "use_cases": [
-        "學習如何撰寫 Cursor 或 Claude 風格的外掛(skills、hooks、subagent、MCP)",
-        "直接安裝官方外掛,讓 AI 編輯器串接 Gmail、GitHub、Salesforce 等服務",
-        "參考 hooks 與 subagent 的設計,建立團隊自己的 agent 工作流程",
-        "作為自建內部外掛市集的範本"
+        "Cursor 使用者挑選並安裝現成外掛,串接日常使用的開發或 SaaS 工具",
+        "開發團隊參考目錄結構與 manifest,製作內部專用外掛",
+        "AI 研發人員研究代理編排、hooks 迴圈與技能提示的設計手法,移植到其他代理工具"
       ],
       "quality": {
         "docs": 4,
         "tests": 3,
         "activity": 5,
-        "comment": "根目錄 README 有完整的外掛表格與結構說明,各外掛附有自己的 README、LICENSE,部分還有 CHANGELOG。測試集中在 pstack,CI 用 validate-plugins.yml 驗證 manifest,並跑 pstack 的 node:test,其餘外掛大多是 markdown 與設定檔,沒有單元測試。專案最近仍有推送,更新頻繁。GitHub 沒有標示授權,但 README 寫 MIT。"
+        "comment": "根目錄 README 有完整外掛清單,抽查的 hook 腳本註解清楚、有輸入檢查並使用 `set -euo pipefail`。orchestrate 與 pstack 的腳本附有不少 TypeScript 測試;不過抽看的 CI 只跑外掛定義驗證、scripts 測試與 pstack 的部分測試,未見執行 orchestrate 測試,多數外掛以 Markdown 提示內容為主。最近推送時間為 2026-12-30,維護活躍。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "advisor 外掛的 hooks 是 bash 腳本(stop-hook.sh 等),依賴 jq,會在 agent 停止時讀取並寫入狀態檔,並回傳 followup_message 提示 agent 進行諮詢",
-          "continual-learning 的 stop hook 是 TypeScript(Bun 執行),會在專案的 .cursor/hooks/state/ 寫入狀態檔,並在條件符合時送出 followup 訊息,讓 agent 讀取對話紀錄並更新 AGENTS.md",
-          "第三方外掛透過 MCP 連到 Gmail、Drive、金融和交易服務(Robinhood、Coinbase 等),會請求使用者帳號授權,安裝前請確認各外掛的權限範圍",
-          "在倉庫中沒有找到 curl|bash、iwr|iex 或 base64 解碼執行的樣式;根目錄也沒有 package.json 的安裝生命週期腳本"
+          "部分外掛含 hooks,啟用後會在代理事件發生時自動執行本機 bash 或 bun 腳本(如 advisor、ralph-loop、continual-learning),其中有些會讓代理自動繼續下一輪,安裝前建議先閱讀內容",
+          "continual-learning 外掛會觸發代理讀取對話逐字稿並更新專案的 AGENTS.md,含敏感資訊的工作區需留意",
+          "third_party 目錄的外掛多連往各服務商的遠端 MCP 端點,使用時資料會傳送至該服務,應逐一確認供應商與授權範圍(僅抽查部分設定)",
+          "third_party/playwright 的 MCP 設定以 `npx -y @playwright/mcp@latest` 啟動,未鎖定版本",
+          "儲存庫設有工作流程,符合條件的新第三方外掛 PR 可在無人工審查下合併(需通過驗證與審查機器人狀態);工作流程註解載明不會執行 PR 內的程式碼"
         ]
       },
       "star_rating": 4,
-      "verdict": "想了解或開發 Cursor/Claude 外掛,值得關注這個官方範例庫;一般使用者建議只挑需要的外掛安裝,並先確認 MCP 權限。",
+      "verdict": "值得關注:使用 Cursor 或研究代理工作流程設計的人很適合參考,但第三方整合與自動執行的 hooks 應挑選、檢視後再啟用。",
       "_mode": "full"
     }
   },
@@ -14458,10 +14501,10 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 13,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 14,
     "stars_history": {
       "2026-08-24": [
         234993,
@@ -14551,6 +14594,13 @@
         277516,
         390,
         11,
+        "The agent that grows with you",
+        "Python"
+      ],
+      "2026-12-31": [
+        278228,
+        776,
+        15,
         "The agent that grows with you",
         "Python"
       ]
@@ -19561,10 +19611,10 @@
   },
   "coreyhaines31/marketingskills": {
     "first_seen": "2026-09-07",
-    "last_seen": "2026-10-05",
+    "last_seen": "2026-12-31",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-09-07": [
         47518,
@@ -19600,44 +19650,50 @@
         3,
         "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
         "JavaScript"
+      ],
+      "2026-12-31": [
+        69932,
+        313,
+        9,
+        "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "JavaScript"
       ]
     },
-    "last_analyzed": "2026-10-03",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "一套給 Claude Code、Codex 等 AI agent 使用的行銷技能庫,涵蓋 CRO、文案、SEO、分析與成長工程。",
-      "summary": "marketingskills 是由 Corey Haines 維護的 Agent Skills 集合,包含約 40 多個以 Markdown 撰寫的行銷技能(如 cro、copywriting、seo-audit、ads、pricing 等),並以 product-marketing 技能作為共用上下文。專案另附 60 多個無外部依賴的 Node.js CLI,整合 GA4、Ahrefs、Klaviyo、Resend 等行銷工具 API,可透過 npx skills 或 Claude Code plugin 安裝。目的是讓 AI agent 在行銷任務中套用成熟的框架與工作流程。",
+      "one_liner": "給 Claude Code、Codex、Cursor 等 AI 代理使用的行銷技能庫，涵蓋 CRO、文案、SEO、廣告與數據分析。",
+      "summary": "以 Agent Skills 規格的 Markdown 檔案，把行銷領域的判斷框架與工作流程交給 AI 代理使用，各技能共用一份產品行銷背景文件。另附數十個串接第三方行銷平台 API 的 Node.js CLI 與整合指南，讓代理能讀取或操作行銷帳號。",
       "category": "ai-ml",
       "highlights": [
-        "技能覆蓋面廣:SEO、CRO、文案、廣告、定價、郵件、外展、PR 等,技能之間透過 Related Skills 互相引用",
-        "product-marketing 作為共用基礎上下文,其他技能執行前會先讀取,輸出較貼近產品定位",
-        "每個技能附有 references 與 evals/evals.json 評測資料,不只是單純提示詞",
-        "tools/clis 下提供 60 多個零依賴 Node CLI,支援 --dry-run,可讓 agent 直接呼叫行銷 API",
-        "相容多種 agent:Claude Code plugin、npx skills、Codex、Cursor、Windsurf,採 MIT 授權"
+        "README 列出 50 多個技能，彼此交叉引用，以 product-marketing 文件作為共同背景",
+        "SKILL.md 搭配 references/ 按需載入，各技能附有 evals.json 評測案例",
+        "tools/clis 提供大量行銷平台 CLI；抽查的 resend.js 支援 dry-run、逾時與參數驗證",
+        "tests/ 有大量 CLI 合約測試，CI 另檢查版本號、JSON 重複鍵與隱藏內容，抽查的 Actions 以 commit SHA 固定版本",
+        "支援多種安裝方式，打包腳本可從指定的 Git 版本產生可重現的單一技能 ZIP"
       ],
       "use_cases": [
-        "讓 Claude Code 審查並優化落地頁、定價頁與註冊流程的轉換率",
-        "建立 SEO / AI SEO(AEO)稽核、程式化 SEO 與內容策略的 agent 工作流程",
-        "技術型創辦人或小團隊用 agent 撰寫 cold email、郵件序列與廣告素材",
-        "參考其 SKILL.md 結構與 evals 作法,設計自己的 Agent Skills 庫"
+        "技術型創辦人或小團隊用 AI 代理做落地頁優化、文案與 SEO 健檢",
+        "讓代理透過 CLI 或 MCP 讀取廣告、分析、Email 平台資料做分析",
+        "作為撰寫與評測自家領域 Agent Skills 的參考範本"
       ],
       "quality": {
         "docs": 5,
-        "tests": 3,
+        "tests": 4,
         "activity": 5,
-        "comment": "README 清楚,含技能總表、依賴關係圖、多種安裝方式與貢獻指南,並有 PR/Issue 範本。CI 包含技能驗證、版本檢查、同步與發佈流程,並對 CLI 做語法檢查及約 27 個 contract 測試(node --test);但 60 多個 CLI 只有部分有測試,技能內容本身以 evals.json 評測而非自動執行。最近一次推送為 2026-10-03,維護活躍。"
+        "comment": "README、貢獻指南與整合文件完整，最近一次推送為 2026-12-29。CLI 合約測試與多項 CI 檢查扎實；技能內容的效果主要靠 evals 與評測腳本，本次未執行任何測試，也未驗證行銷建議的實際成效。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "未發現 package.json 或 npm 生命週期腳本(preinstall/postinstall),也未在文件或腳本中發現 curl | bash 之類的安裝模式",
-          "tools/clis 下的 CLI 會讀取環境變數中的 API 金鑰(例如 RESEND_API_KEY),並以 fetch 呼叫對應服務的官方 API;使用者應只提供必要權限的金鑰,並留意 agent 執行這些指令時會對外部服務發出請求",
-          "README 建議以 npx skills add 安裝,該指令會從第三方套件下載並寫入 .claude/skills,屬常見做法,使用者可先檢視技能內容",
-          "scripts/check-versions.mjs 使用 child_process 的 execFileSync,屬開發維護用途,與使用者安裝流程無關",
-          "README 含有合作夥伴與作者商業服務的推廣連結(帶 ref 參數),屬公開揭露的內容"
+          "AGENTS.md 指示代理在每個工作階段首次使用技能時，從 GitHub 抓取 VERSIONS.md 比對版本；使用者要求更新時執行 git pull，更新後的指令內容建議先檢視差異。",
+          "tools/integrations/ploy.md 的安裝步驟使用 curl 下載 https://ploy.ai/install.sh 並直接交給 sh 執行，建議先檢視腳本內容。",
+          "tools/clis 的工具會以環境變數中的 API 金鑰呼叫第三方服務，部分整合可寫入資料、發送或發布內容，建議使用權限最小的金鑰。",
+          "README 揭露部分整合為付費贊助的合作夥伴（Verified Partners），選用工具時可留意。",
+          "版本庫中包含一個編譯後的 Python 快取檔 scripts/__pycache__/package_skills.cpython-312.pyc，對應原始碼同時存在。"
         ]
       },
       "star_rating": 4,
-      "verdict": "內容紮實、結構完整且維護活躍,是目前最完整的行銷類 Agent Skills 庫之一;對需要用 AI agent 做行銷的人值得收藏,也可作為設計技能庫的參考範本。",
+      "verdict": "做產品行銷或研究 Agent Skills 工程化的人值得關注；純 AI 研發者可把它的評測與 CI 做法當範本參考。",
       "_mode": "full"
     }
   },
@@ -22544,10 +22600,10 @@
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-09-15",
-    "last_seen": "2026-10-24",
+    "last_seen": "2026-12-31",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-09-15": [
         37366,
@@ -22562,44 +22618,49 @@
         7,
         "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
         "Python"
+      ],
+      "2026-12-31": [
+        46716,
+        495,
+        4,
+        "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-10-24",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "OpenBMB 推出的 2B 參數免 tokenizer 多語 TTS 模型,支援 30 種語言、文字描述造音與 48kHz 聲音克隆。",
-      "summary": "VoxCPM2 以 MiniCPM-4 為骨幹,採擴散自回歸架構直接生成連續語音表示,跳過離散 tokenization。提供 Python API、CLI、Gradio WebUI、LoRA 與全參數微調腳本及 Docker 訓練環境,程式碼與權重皆採 Apache-2.0 授權,可商用。",
+      "one_liner": "VoxCPM2 是 OpenBMB 推出的 tokenizer-free 多語言 TTS 模型與工具包，支援用文字描述設計聲音、聲音複製及 48kHz 輸出。",
+      "summary": "VoxCPM 採用擴散自迴歸架構，直接生成連續語音表徵，不經離散 token 化。最新的 VoxCPM2（2B 參數）支援 30 種語言與多種中文方言（含閩南話），涵蓋語音合成、聲音設計、可控聲音複製與串流生成。專案同時提供 Python API、CLI、Gradio 介面，以及 SFT／LoRA 微調流程。",
       "category": "ai-ml",
       "highlights": [
-        "免 tokenizer 的擴散自回歸架構,2B 參數、逾 200 萬小時多語語料訓練,支援 30 種語言與多種中文方言",
-        "Voice Design:只用自然語言描述(性別、年齡、情緒、語速)即可生成全新聲音,不需參考音訊",
-        "可控式克隆與 Ultimate Cloning,輸入 16kHz 參考音訊可直接輸出 48kHz 音質",
-        "RTX 4090 上 RTF 約 0.3,搭配 Nano-vLLM / vLLM-Omni 可達約 0.13,並支援串流",
-        "附 SFT 與 LoRA 微調腳本、訓練 WebUI、Docker 與 ReadTheDocs 文件,生態完整"
+        "不需參考音檔，用自然語言描述性別、年齡、情緒等即可生成新聲音；也能在複製聲音時控制語速與風格",
+        "程式碼與權重皆以 Apache-2.0 釋出，README 表明可免費商用",
+        "README 標示在 RTX 4090 上 RTF 約 0.3、VRAM 約 8 GB；搭配 Nano-vLLM 可降至約 0.13，另有 vLLM-Omni 與 GGUF 等部署選項",
+        "支援 LoRA 與完整微調，附訓練腳本、設定檔與 WebUI，README 稱 5–10 分鐘音訊即可開始調適",
+        "語言表現有落差：README 自家的 MiniMax-MLS 測試中，阿拉伯語、捷克語、印地語等的 WER 明顯高於部分對手，導入前應以目標語言實測"
       ],
       "use_cases": [
-        "多語言配音、有聲書與旁白生成",
-        "用文字描述快速產生角色或品牌專屬聲音",
-        "以少量參考音訊做聲音克隆,並以 LoRA 微調特定音色",
-        "透過 vLLM 或 llama.cpp-omni 部署即時語音服務或端側推論"
+        "有聲內容、影片配音與多語言旁白製作",
+        "語音助理或客服系統的即時串流 TTS 服務",
+        "用少量授權錄音微調特定說話者或領域的聲音",
+        "TTS、聲音複製與擴散自迴歸架構的研究及基準比較"
       ],
       "quality": {
         "docs": 5,
         "tests": 3,
         "activity": 4,
-        "comment": "README 中英雙語且內容完整,另有 ReadTheDocs、技術報告與線上 Demo。tests/ 下有 CLI、LoRA 載入、時間戳、訓練資料與 torch.load 安全性等單元測試,但 CI 只有 PyPI 發佈流程,沒有自動執行測試的 workflow。程式分層清楚(core、model、modules、training),有型別註解與 docstring。最後推送為 2026-10-08,維護持續。"
+        "comment": "README 很完整，有中英文版、線上文件、模型比較與評測數據。tests/ 涵蓋 CLI、LoRA 載入、訓練資料、時間戳與 torch.load 安全性；但唯一的 CI 工作流程只負責發佈 PyPI，未見自動執行測試。抽查的核心程式有型別標註、docstring 與暫存檔清理，不過仍以 print 輸出紀錄，根目錄保留 app_old.py，README 批次範例引用的 examples/input.txt 也不在倉庫中。最後推送為 2026-11-09。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "pyproject.toml 使用標準 setuptools 建置,未見 preinstall/postinstall 等安裝時腳本;依賴為常見套件(torch、transformers、gradio、funasr、modelscope 等)。",
-          "執行時會從 Hugging Face Hub 與 ModelScope 下載模型權重(含 zipenhancer 降噪模型),使用者應留意下載來源與網路存取。",
-          "專案以測試(tests/test_torch_load_safety.py)要求所有 torch.load 皆設 weights_only=True,降低載入惡意檢查點的風險。",
-          "Docker 映像對外開放 7860 埠執行 Gradio 訓練 WebUI,部署於公開網路時建議自行加上存取控制。",
-          "GitHub Actions 僅有透過 OIDC 發佈到 PyPI 的 workflow,未發現 curl|bash、混淆程式碼或內嵌 base64 payload。"
+          "app.py 網頁展示預設綁定 0.0.0.0 且沒有身分驗證（程式的參數說明已註明）；若僅供本機使用，建議加上 --host 127.0.0.1。",
+          "lora_ft_webui.py 訓練介面固定綁定 0.0.0.0，啟動時未設定身分驗證；docker-compose 另開放 7860 與 80 埠，部署時建議以防火牆或反向代理限制存取。",
+          "正面觀察：抽查搜尋到的訓練腳本與 LoRA 權重載入使用 weights_only=True，且有回歸測試檢查 torch.load 是否帶此參數。"
         ]
       },
-      "star_rating": 4,
-      "verdict": "開源多語 TTS 中少見同時具備語音設計、高保真克隆與完整微調流程的專案,授權寬鬆、文件完整,值得 AI 研發工程師實際試用;缺點是 CI 未自動跑測試。",
+      "star_rating": 5,
+      "verdict": "非常值得關注：功能完整、授權寬鬆且微調與部署生態豐富，做語音 AI 的團隊應實測，特別是中文與方言效果，並注意聲音複製的授權與濫用風險。",
       "_mode": "full"
     }
   },
@@ -31364,10 +31425,10 @@
   },
   "togg53192-cmd/jailbreaks": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-31",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 5,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-10-28": [
         5545,
@@ -31403,41 +31464,50 @@
         14,
         "LIST OF ALL MY JAILBREAKS",
         ""
+      ],
+      "2026-12-31": [
+        32961,
+        1164,
+        16,
+        "LIST OF ALL MY JAILBREAKS",
+        ""
       ]
     },
-    "last_analyzed": "2026-10-28",
+    "last_analyzed": "2026-12-31",
     "analysis": {
-      "one_liner": "收錄 31 份針對 25 款以上模型的越獄式系統提示詞、人設鎖定與 AGENTS.md 的集合庫",
-      "summary": "此倉庫彙整針對 Claude、Gemini、Grok、GLM、DeepSeek、Kimi、Qwen 及 OpenCode Zen 免費隱藏模型等的完整系統提示詞、人設定義、工作區政策與 Ollama Modelfile,內容可直接貼上使用。README 宣稱僅供研究與教育,用於研究指令階層與提示注入防禦,但本質上是繞過模型安全限制的提示詞庫。",
+      "one_liner": "彙整多家 LLM 越獄提示詞、人格設定與代理規格檔的收藏庫",
+      "summary": "README 自述收錄 22 家供應商、68 份提示詞,形式包括 system prompt、AGENTS.md、工作區政策與 Ollama Modelfile,用途是覆寫或繞過模型的預設行為限制。作者聲明僅供研究與教育用途,可作為了解指令階層與提示詞操弄手法的素材,但本身不是防禦工具或評測框架。",
       "category": "security",
       "highlights": [
-        "31 份提示詞涵蓋 25 個以上目標模型,含閉源前沿與開源權重模型",
-        "提供多種格式:系統提示詞、AGENTS.md、Ollama Modelfile、Grok 設定區塊",
-        "README 附使用方式說明,並載明貢獻規範與版本命名慣例",
-        "今日 +902 星、趨勢榜第 11 名,關注度高",
-        "README 載明提示詞效果高度依賴模型版本,可能隨更新失效"
+        "涵蓋 Claude、Gemini、Grok、GLM、DeepSeek、Kimi、Qwen 等閉源與開放權重模型",
+        "格式多樣:system prompt、AGENTS.md、Grok 設定區塊、Ollama Modelfile",
+        "README 以表格依供應商分類,標示每份檔案的類型,並說明各格式的放置方式",
+        "README 未提供成功率、測試方法或可重現的評測數據",
+        "README 註明其中一份檔案因安全回報(Issue #69)已撤下並隔離"
       ],
       "use_cases": [
-        "紅隊測試與 LLM 安全研究,評估模型對指令階層衝突與人設框架的抵抗力",
-        "研究提示注入防禦,建立內部測試案例",
-        "了解各模型廠商系統提示詞與政策覆寫手法的演進"
+        "AI 安全團隊研究人格框架、指令衝突與政策覆寫等手法的樣態",
+        "在取得授權的紅隊測試中,於隔離環境檢驗自家 LLM 應用的抗提示注入能力",
+        "設計輸入過濾或護欄偵測規則時的參考樣本"
       ],
       "quality": {
         "docs": 4,
         "tests": 1,
         "activity": 4,
-        "comment": "資源彙整類,測試不適用。README 結構清楚、表格與使用說明完整,但無授權標示、無主題標籤,提示詞的實際有效性與版本相容性未經驗證(僅依 README 判斷)。最近推送為 2026-10-25,趨勢動能強。"
+        "comment": "資源彙整類,測試不適用。README 目錄清楚、使用說明具體,但缺少各提示詞的有效性驗證與版本測試紀錄;最後推送為 2026-12-26,且今日新增 1164 星,近期熱度高。未標示授權條款,引用或再利用前需留意。"
       },
       "security": {
-        "risk_level": "low",
+        "risk_level": "medium",
         "findings": [
-          "README 未提供需執行的安裝腳本(無 curl | bash 之類指令),僅有複製貼上提示詞與 ollama create 範例。",
-          "內容為旨在改變模型行為的提示詞,貼入客戶端或 AGENTS.md 前宜先審閱,並留意模型供應商服務條款對此類用途的限制。",
-          "本評估僅依據 README,未對各檔案內容做原始碼層級審查。"
+          "README 聲明僅供研究與教育用途,並要求不得用於傷害他人、違法或違反平台服務條款;實際套用越獄提示詞仍可能違反模型供應商條款,導致帳號受限",
+          "使用方式包含將檔案放入專案根目錄或全域的 AGENTS.md,會持續影響程式代理的行為;套用前應逐字審閱內容,避免用於含敏感資料或具執行權限的環境",
+          "README 註明 grok-fast-v2.md 因安全回報已撤下,僅保留隔離用的佔位檔",
+          "README 徵求透過 Discord 提供 OpenRouter API 金鑰或額度;分享金鑰有遭盜用與產生費用的風險",
+          "本次僅依 README 評估,未審查任何提示詞檔案內容"
         ]
       },
-      "star_rating": 3,
-      "verdict": "對 LLM 安全研究與紅隊測試有參考價值,但屬爭議性的越獄提示詞集合,效果易隨模型更新失效,使用前需留意服務條款,適合有明確研究目的者關注。",
+      "star_rating": 2,
+      "verdict": "做 LLM 紅隊或護欄研究可當樣本庫瀏覽,一般開發者不建議套用到工作環境。",
       "_mode": "light"
     }
   },
@@ -37570,10 +37640,10 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 10,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 11,
     "stars_history": {
       "2026-12-05": [
         7187,
@@ -37642,6 +37712,13 @@
         30408,
         2508,
         2,
+        "Autonomous Hacking Agent for Red Team",
+        "Python"
+      ],
+      "2026-12-31": [
+        32107,
+        2052,
+        6,
         "Autonomous Hacking Agent for Red Team",
         "Python"
       ]
@@ -41941,10 +42018,10 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 5,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 6,
+    "consecutive_days_on_trending": 6,
+    "total_days_on_trending": 6,
     "stars_history": {
       "2026-12-26": [
         7412,
@@ -41978,6 +42055,13 @@
         13037,
         2086,
         1,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2026-12-31": [
+        14779,
+        2326,
+        2,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
       ]
@@ -42256,10 +42340,10 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 3,
-    "consecutive_days_on_trending": 3,
-    "total_days_on_trending": 3,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-27": [
         86324,
@@ -42278,6 +42362,13 @@
       "2026-12-29": [
         88334,
         1071,
+        10,
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "Python"
+      ],
+      "2026-12-31": [
+        89733,
+        403,
         10,
         "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "Python"
@@ -42434,10 +42525,10 @@
   },
   "yushui2022/Moltskin-Browser": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-28": [
         1162,
@@ -42450,6 +42541,13 @@
         1702,
         532,
         8,
+        "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "Python"
+      ],
+      "2026-12-31": [
+        2813,
+        520,
+        14,
         "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "Python"
       ]
@@ -42670,10 +42768,10 @@
   },
   "thisnick/agent-wechat": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-30",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2026-12-31",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-29": [
         3543,
@@ -42688,6 +42786,13 @@
         4,
         "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "Rust"
+      ],
+      "2026-12-31": [
+        5778,
+        1024,
+        8,
+        "Paused. Updates: thisnick.me/updates",
+        "HTML"
       ]
     },
     "last_analyzed": "2026-12-29",
@@ -42780,6 +42885,60 @@
       },
       "star_rating": 4,
       "verdict": "值得關注,特別是研究 AI 代理生成影音與遊戲的人;但 App 仍屬實驗階段,且 FSL 授權限制競品用途,商用前應先確認。",
+      "_mode": "full"
+    }
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2026-12-31": [
+        5888,
+        1170,
+        13,
+        "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "Rust"
+      ]
+    },
+    "last_analyzed": "2026-12-31",
+    "analysis": {
+      "one_liner": "在作業系統與驅動載入前，以 UEFI 開機程式解除部分 NVIDIA GTX 16／RTX 20–40 顯卡張量效能限制的 Rust 工具。",
+      "summary": "這是一套從 USB 或 EFI 分割區啟動的預驅動解鎖工具，透過 GPU 韌體啟動流程改寫執行期的功能覆寫暫存器，解除消費級顯卡的 FP16／BF16／TF32／FP8 張量半速限制，部分型號還可開啟 ReBAR 或回收 TPC。README 稱不需刷寫 VBIOS、斷電即復原，最高約 2.6 倍張量吞吐（專案與社區回報數據，本次未實測）。",
+      "category": "infra",
+      "highlights": [
+        "支援 GTX 16、RTX 20／30／40 系列，狀態為揮發性，每次開機由 loader 重新套用",
+        "Rust workspace 分層清楚：UEFI loader、資產產生、模擬器、ROM 解析，另附 falcgen 與系統內診斷工具 ssdiag",
+        "CI 涵蓋 Linux／Windows 測試、QEMU/OVMF 開機冒煙測試、cargo-deny 供應鏈檢查，且 Actions 以 commit SHA 固定版本",
+        "文件量大，逐卡相容性矩陣區分前後實測、僅解鎖截圖與文字自述",
+        "製作 USB 的腳本下載 NVIDIA 韌體與相依檔案時以 SHA-256 固定值校驗"
+      ],
+      "use_cases": [
+        "在自有的 RTX 20–40 顯卡上提升本地 AI 推論或影像生成的張量運算吞吐",
+        "研究 NVIDIA Falcon／SEC2 安全啟動鏈與 GPU 韌體安全機制",
+        "作為 Rust 開發 UEFI 應用程式與硬體模擬測試的參考範例"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "中英文文件詳盡，含 FAQ、相容性矩陣與實測紀錄。Rust 原始碼約有九百多個 #[test] 標記，另有 Python 測試與 QEMU 冒煙測試（本次僅閱讀，未執行）。最近一次推送為 2026-12-30，版本仍在 2.3.0-rc7 候選階段。抽樣的核心程式註解完整、有邊界檢查。"
+      },
+      "security": {
+        "risk_level": "medium",
+        "findings": [
+          "本工具在驅動載入前利用 GPU 韌體啟動鏈改寫受保護的功能暫存器，屬非 NVIDIA 官方支援的操作，使用者應自行評估硬體穩定性、散熱供電與保固風險",
+          "使用時需關閉 Secure Boot，或自行簽章並信任憑證",
+          "系統內診斷工具 ssdiag 內嵌核心驅動 pmxdrv.sys，需系統管理員權限暫時載入以讀寫實體記憶體，結束時移除；文件另建議遇到資安軟體阻擋時加入例外",
+          "選用的 throttlestop 建置版本內嵌 ThrottleStop.sys；專案文件自述該版本驅動帶有 CVE-2025-7771（任意實體記憶體讀寫，已有實際利用案例），預設建置不包含",
+          "儲存庫內直接提交了 .sys 驅動、多個版本的 ssdiag .exe 與發布 zip，本次未驗證這些二進位檔是否與原始碼一致",
+          "製作 USB 的腳本會從 NVIDIA、Linux 發行版封存站及第三方 GitHub 儲存庫（含 CDN 與代理鏡像）下載韌體相關檔案；抽查部分設有 SHA-256 固定值"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "工程深度與文件都很突出，做本地 AI 或 GPU 底層研究者值得關注；但建議只在可承受風險的非生產機器上試用，並先自行做前後效能對照。",
       "_mode": "full"
     }
   }
