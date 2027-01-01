@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "analyzed": 5,
+    "cached": 6,
+    "deferred": 0,
+    "top_name": "bytedance/deer-flow",
+    "top_rating": 5
+  },
+  {
     "date": "2026-12-31",
     "analyzed": 7,
     "cached": 9,

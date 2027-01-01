@@ -843,8 +843,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-31",
-    "days_on_trending": 2,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 3,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1126,6 +1126,13 @@
         3,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2027-01-01": [
+        363609,
+        1489,
+        2,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-30",
@@ -1164,8 +1171,8 @@
       "verdict": "很值得關注:內容精煉、容易取用和改寫,即使不整套安裝,也很適合當作設計代理技能的範本。",
       "_mode": "full"
     },
-    "total_days_on_trending": 41,
-    "consecutive_days_on_trending": 2
+    "total_days_on_trending": 42,
+    "consecutive_days_on_trending": 3
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -5406,10 +5413,10 @@
   },
   "bytedance/deer-flow": {
     "first_seen": "2026-08-02",
-    "last_seen": "2026-09-08",
+    "last_seen": "2027-01-01",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-08-02": [
         78769,
@@ -5424,41 +5431,53 @@
         10,
         "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "Python"
+      ],
+      "2027-01-01": [
+        88285,
+        376,
+        9,
+        "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-09-08",
+    "last_analyzed": "2027-01-01",
     "analysis": {
-      "one_liner": "ByteDance 開源的長時程「超級代理人」框架,能自主研究、寫程式、操作沙箱並產出成果,是深度研究框架 DeerFlow 的 2.0 全面重寫版。",
-      "summary": "DeerFlow 2.0 是一套可自我延伸技能(skills)、支援子代理人(sub-agents)、記憶體與沙箱執行的 Agent Harness,目標是處理從幾分鐘到數小時不等的複雜任務,例如深度研究、程式撰寫、資料分析與內容產出。它整合 LangGraph 作為執行引擎,搭配 FastAPI Gateway、Next.js 前端、多種 IM 通道(Telegram、Slack、飛書等)與 MCP 工具生態,形成一套完整可自架的多代理人平台。",
+      "one_liner": "ByteDance 開源、以 LangGraph 與 LangChain 打造的長時任務 SuperAgent harness,整合子代理、沙箱、記憶與技能系統。",
+      "summary": "DeerFlow 2.0 是從零重寫的 agent 執行框架,提供檔案系統、沙箱指令執行、長期記憶、技能與子代理,讓 LLM 能處理耗時數分鐘到數小時的研究、寫程式與內容產出任務。它支援相容 OpenAI API 的模型,附 Web UI、TUI 與 Slack、飛書、Telegram 等訊息通道,可直接部署使用,也能透過擴充套件改造。",
       "category": "ai-ml",
       "highlights": [
-        "架構完整:FastAPI Gateway + LangGraph + Next.js 前端 + Docker/K8s 沙箱,支援本機、Docker、Kubernetes 三種執行模式",
-        "可擴充技能與子代理人系統,並整合 MCP 伺服器、多種 LLM Provider(含 Codex CLI、Claude Code OAuth)",
-        "文件與工程規範極為詳盡:README 超過 1600 行,另有 CLAUDE.md、AGENTS.md、CONTRIBUTING.md、SECURITY.md 等治理文件一應俱全",
-        "測試覆蓋非常紮實:backend/tests 內有數百個測試檔,CI 以 4 shard 平行跑並整合 Postgres/Redis,另有專門的 blocking-io 靜態掃描機制",
-        "官方主動揭露部署風險:明確說明此代理人具備系統指令執行等高權限能力,並提供詳細的網路隔離與存取控制建議"
+        "涵蓋子代理、沙箱、長期記憶、技能、MCP、排程任務與多種 IM 通道,功能完整度高",
+        "工程化扎實:backend/tests 下有上千個測試檔,並有 25 個 GitHub Actions workflow,包含 blocking I/O、E2E、benchmark 與 Windows 相關檢查",
+        "抽樣的指令稽核 middleware 註解詳盡,有考慮正規表示式回溯效能,也寫明啟發式判斷的已知缺口",
+        "文件豐富:README 有七種語言版本,另有設定、部署、安全與架構指南",
+        "預設只綁定 127.0.0.1,安全文件清楚說明高權限風險與對外部署的防護建議"
       ],
       "use_cases": [
-        "需要長時間、多步驟自主研究並產出報告/文章的知識工作流程",
-        "打造具備程式碼執行、檔案讀寫能力的內部 AI 助理或客服機器人(可接 Telegram/Slack/飛書等 IM)",
-        "希望在自架環境中串接多種 LLM(含本機 vLLM、Claude Code、Codex CLI)並用技能/MCP 擴充能力的團隊",
-        "需要沙箱化程式碼執行與資料視覺化(如 CSV 分析、網頁生成)的自動化任務"
+        "團隊內部自架深度研究與報告產出助理",
+        "需要沙箱執行程式碼、拆解多步驟長任務的 agent 應用原型與產品開發",
+        "研究 agent harness 設計,例如 context 管理、子代理調度、記憶與護欄機制",
+        "透過 Slack、飛書等通訊軟體觸發的自動化工作流程"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件、治理與工程流程成熟度極高,測試套件龐大且 CI 覆蓋多種整合情境(DB、Redis、阻塞 IO 掃描、E2E),原始碼具備詳細的邊界情況說明與清楚的模組化設計,屬於企業級專案水準。"
+        "comment": "文件、測試與 CI 都很完整,最後推送日期為 2026-12-31,維護活躍。抽樣程式碼品質良好,但專案規模大(近 5,000 個檔案),導入與維運需要一定的學習成本;本次僅做靜態抽樣,未實際執行測試。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "專案本身具備系統指令執行、檔案讀寫等高權限能力,官方 README 已主動且明確警示:預設設計為僅限本機信任環境(127.0.0.1)使用,若部署到公網、LAN 或多端可存取環境卻未做好存取控制,可能被未授權掃描或第三方濫用執行高風險操作",
-          "README 明確指出「Gateway 管理員權限等同於主機端程式碼執行」,因為管理員可註冊 stdio MCP 伺服器(npx/uvx 等啟動器本質上會抓取並執行外部套件),即便有指令白名單機制,官方仍將其定位為深度防禦而非安全邊界,建議使用者謹慎授予 Gateway 管理權限"
+          "本專案具備執行系統指令與讀寫檔案的能力,官方文件指出 Gateway 管理員帳號等同主機上的程式碼執行權限;對外部署前應詳讀安全指南",
+          "README 說明執行期的工具核准機制預設為關閉,使用者需自行設定啟用",
+          "選用的 docker-compose.dood.yaml 會將主機的 Docker socket 掛載進容器,啟用前應評估權限範圍",
+          "README 建議可讓 coding agent 依照遠端網址上的 Install.md 進行安裝,執行前宜先檢視該文件內容",
+          "make install 除安裝相依套件外,也會安裝 pre-commit 並以 --overwrite 覆寫 git hook",
+          "backend/pyproject.toml 排除 orjson,改用 meteorjson 替代套件(註解稱為 Trail of Bits 的暫時分支,用於處理 CVE);此資訊本次未能向外部查證,導入前可自行確認",
+          "在 package.json 中未發現 preinstall、postinstall 或 prepare 腳本"
         ]
       },
       "star_rating": 5,
-      "verdict": "文件、測試與工程治理都達到少見的高水準,是目前最完整、最透明的開源 Agent Harness 之一,值得 AI 研發工程師深入研究與參考其架構設計。",
+      "verdict": "值得關注:是功能與工程成熟度都很高的開源 agent harness,適合 AI 研發人員研究或導入,但請先在本機隔離環境試用。",
       "_mode": "full"
     }
   },
@@ -8756,10 +8775,10 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-08-11",
-    "last_seen": "2026-12-31",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 17,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 18,
     "stars_history": {
       "2026-08-11": [
         165074,
@@ -8877,6 +8896,13 @@
         226397,
         515,
         11,
+        "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "TypeScript"
+      ],
+      "2027-01-01": [
+        227378,
+        1189,
+        6,
         "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "TypeScript"
       ]
@@ -39617,10 +39643,10 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-14": [
         53404,
@@ -39635,44 +39661,52 @@
         9,
         "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "TypeScript"
+      ],
+      "2027-01-01": [
+        56006,
+        207,
+        3,
+        "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "TypeScript"
       ]
     },
-    "last_analyzed": "2026-12-14",
+    "last_analyzed": "2027-01-01",
     "analysis": {
-      "one_liner": "開源的自主 AI 滲透測試工具,結合原始碼分析與瀏覽器自動化,對 Web 應用與 API 執行真實攻擊並產出附 PoC 的報告。",
-      "summary": "Shannon 由 Keygraph 開發,屬於白箱 AI pentester。它先分析原始碼找出攻擊路徑,再在執行中的應用上實際利用漏洞,只把有可行 PoC 的漏洞寫進報告(「No exploit, no report」)。它透過 npx 與 Docker 在本機執行,模型供應商可自帶金鑰(Anthropic、OpenAI、Bedrock 等),並支援 SARIF 輸出與 CI/CD 整合。",
+      "one_liner": "Shannon 是結合原始碼分析與實際攻擊驗證的 AI 滲透測試代理,主打「沒有成功利用就不列入報告」。",
+      "summary": "Keygraph 開發的開源工具(AGPL-3.0),先分析 Web 應用與 API 的原始碼找出攻擊路徑,再用瀏覽器自動化與命令列工具對執行中的目標實際嘗試利用。它要解決的是滲透測試頻率遠跟不上出版節奏、傳統掃描器誤報多的問題,透過 npx CLI 搭配 Docker worker 與 Temporal 在本機執行,需自備 LLM 供應商憑證。",
       "category": "security",
       "highlights": [
-        "只回報有實際利用證明的漏洞,可降低誤報",
-        "結合原始碼白箱分析與瀏覽器及命令列工具的實際利用",
-        "不綁定模型供應商、自帶金鑰(BYOK),Keygraph 不代理模型流量",
-        "支援 SARIF 輸出與 GitHub Actions 等 CI/CD 整合",
-        "使用 Temporal 編排工作流程,Docker 隔離 worker,另有 Git worktree 掃描與執行限制設定"
+        "白箱分析結合動態利用,README 表明只回報有可重現 PoC 的弱點,可輸出 PDF、Markdown、JSON 與 SARIF",
+        "支援 Anthropic、OpenAI、xAI、AWS Bedrock、相容 API 閘道,以及 Ollama、vLLM、LM Studio 等本地模型",
+        "工程化程度高:Temporal 流程編排、可續跑的 workspace,目標原始碼以唯讀方式掛載進 worker 容器",
+        "發佈流程將抽查到的 GitHub Actions 固定到 commit SHA,映像檔含 provenance 與 cosign 簽章;.npmrc 停用安裝腳本並設定套件最短發佈天數",
+        "提供 GitHub Actions 與 GitLab CI/CD 整合,可依已成功利用的弱點嚴重度阻擋發版"
       ],
       "use_cases": [
-        "在 staging 環境對每次發版自動做利用驗證式的滲透測試",
-        "為內部應用與 API 補上人力滲透測試覆蓋不到的長尾系統",
-        "在 DevSecOps 流程中產出 SARIF 供安全平台匯入",
-        "研究 AI agent 在攻擊性資安上的架構與實作"
+        "發版前對自有的 staging 或測試環境做自動化滲透測試",
+        "在 CI/CD 加入以「實際利用成功」為準的安全門檻",
+        "資安團隊用來補足內部系統與 API 的測試覆蓋,再由人工深入複核",
+        "研究多代理 LLM 系統在資安領域的流程設計與權限控管"
       ],
       "quality": {
         "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 完整,另附 docs、llms.txt、基準測試報告與第三方授權聲明,並有 release、rollback 與文件檢查等 CI 工作流程。測試只看到 CLI 的 exp-php2shell 模組有單元測試,核心 agent 的測試覆蓋看起來有限。倉庫 monorepo 結構清楚,TypeScript 型別與註解品質良好。"
+        "comment": "文件完整(README、docs、llms.txt),抽查的 CLI 程式碼結構清楚、註解會說明設計取捨,指令以參數陣列呼叫。測試偏弱:只找到 4 個測試檔,全部屬於實驗性的 php2shell 探測模組,CI 中也沒有看到執行測試的步驟。最後推送時間為 2026-12-30,維護活躍。另 README 要求 Node.js 22+,CLI 的 package.json 則標示 >=18,兩者不一致。"
       },
       "security": {
-        "risk_level": "low",
+        "risk_level": "medium",
         "findings": [
-          "此工具設計上會對目標應用執行真實攻擊(含實驗性的 PHP 探測,會刻意送出使 PHP worker 崩潰的請求),README 明確警告只能用於自有或已取得書面授權的環境,且不可用於正式環境",
-          "執行時需要 Docker 與各 AI 供應商的 API 金鑰,金鑰透過 .env 或設定精靈管理,使用者應妥善保管",
-          "apps/cli/package.json 未見 preinstall 或 postinstall 等生命週期腳本;依賴為常見套件(@temporalio/client、@clack/prompts、dotenv 等)",
-          "README 建議以 `npx @keygraph/shannon@latest` 直接執行,會取得最新版套件,使用者可視需求固定版本",
-          "授權為 AGPL-3.0,商用或修改後提供網路服務時需留意相關義務"
+          "本工具會對目標實際執行攻擊,README 明確警告僅能用於自有或取得書面授權的環境,且不要對正式環境執行",
+          "worker 容器以 --security-opt seccomp=unconfined 啟動(程式註解說明是為了 Chromium 沙箱),容器內所有行程都不受 seccomp 過濾",
+          "CLI 預設會讀取主機的 /etc/hosts 並將自訂項目轉入 worker 容器,回送位址會指向主機;可用 SHANNON_FORWARD_HOSTS 關閉",
+          "CLI 內含實驗性選項 --exp-php2shell,會送出特製請求使目標的一個 PHP worker 行程當掉;執行前有警告與確認提示,加上 -y 會略過確認",
+          "Dockerfile 建置時從 GitHub 下載 Typst 執行檔,程式中未看到 checksum 驗證;基底映像使用 latest 標籤",
+          "原始碼與測試過程內容會送往你設定的模型端點;處理機密程式碼前應確認供應商的資料政策,或改用本地端點"
         ]
       },
       "star_rating": 4,
-      "verdict": "值得關注的開源 AI 滲透測試工具,以利用驗證為核心且架構完整;使用時務必限定在已授權的測試環境。",
+      "verdict": "值得關注,是 AI 自動化滲透測試中完成度高的開源實作,但請只在隔離且獲授權的環境使用,並留意測試覆蓋偏少與 AGPL-3.0 授權條件。",
       "_mode": "full"
     }
   },
@@ -42018,10 +42052,10 @@
   },
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-31",
-    "days_on_trending": 6,
-    "consecutive_days_on_trending": 6,
-    "total_days_on_trending": 6,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 7,
+    "consecutive_days_on_trending": 7,
+    "total_days_on_trending": 7,
     "stars_history": {
       "2026-12-26": [
         7412,
@@ -42062,6 +42096,13 @@
         14779,
         2326,
         2,
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "Python"
+      ],
+      "2027-01-01": [
+        15953,
+        1260,
+        1,
         "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "Python"
       ]
@@ -42340,10 +42381,10 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-31",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 4,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-12-27": [
         86324,
@@ -42370,6 +42411,13 @@
         89733,
         403,
         10,
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "Python"
+      ],
+      "2027-01-01": [
+        90589,
+        968,
+        4,
         "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "Python"
       ]
@@ -42836,16 +42884,23 @@
   },
   "shinyobjectz/raea": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-30": [
         7800,
         295,
         5,
         "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "TypeScript"
+      ],
+      "2027-01-01": [
+        9578,
+        318,
+        7,
+        "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "TypeScript"
       ]
     },
@@ -42890,15 +42945,22 @@
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2027-01-01",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2026-12-31": [
         5888,
         1170,
         13,
+        "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "Rust"
+      ],
+      "2027-01-01": [
+        7788,
+        1774,
+        10,
         "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "Rust"
       ]
@@ -42940,6 +43002,161 @@
       "star_rating": 4,
       "verdict": "工程深度與文件都很突出，做本地 AI 或 GPU 底層研究者值得關注；但建議只在可承受風險的非生產機器上試用，並先自行做前後效能對照。",
       "_mode": "full"
+    }
+  },
+  "soxoj/maigret": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-01": [
+        42942,
+        152,
+        5,
+        "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2027-01-01",
+    "analysis": {
+      "one_liner": "Maigret 是一套只靠使用者名稱,就能跨大量網站查找帳號並彙整公開資料的 Python OSINT 工具。",
+      "summary": "Maigret 依使用者名稱到各網站檢查帳號是否存在,擷取個人頁面資訊,並以找到的新 ID 遞迴搜尋,省去人工逐站查找的工夫。README 稱支援 30,000 個以上網站,預設只掃流量排名前 500 個;可當 CLI、網頁介面或 Python 函式庫使用,並提供多種報表格式與選用的 AI 摘要。",
+      "category": "security",
+      "highlights": [
+        "支援遞迴搜尋、依標籤(類別、國家)篩選、使用者名稱變體產生,以及以 --confidence 標示結果可信度",
+        "報表格式齊全:HTML、PDF、XMind、CSV、JSON、互動式圖譜與 Neo4j Cypher,也有內建網頁介面",
+        "支援一般代理、Tor、I2P,並可選擇串接 FlareSolverr 處理 Cloudflare 驗證(官方標示為實驗功能)",
+        "站點資料庫每 24 小時可自動更新,下載後驗證 SHA-256 與資料結構,離線時退回內建版本",
+        "測試檔案數量多,CI 涵蓋 Python 3.10 至 3.14,並另外驗證不含 PDF 套件的最小安裝"
+      ],
+      "use_cases": [
+        "經授權的滲透測試或紅隊演練前期偵察,盤點目標的公開帳號足跡",
+        "資安研究、調查或事件應變中,追查某個帳號名稱在各平台的使用情形",
+        "檢視自己或組織成員的帳號名稱重複使用與公開曝露程度",
+        "以函式庫形式整合進自有的 OSINT 流程或 AI agent,讀取 NDJSON 結果做後續分析"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "文件完整,有 README(英、中、法)、Read the Docs、疑難排解與貢獻指南。測試涵蓋面廣,CI 設有 60% 覆蓋率下限並搭配 CodeQL。抽看的程式碼註解清楚說明設計取捨,錯誤處理細心;不過 checking.py 超過兩千行,維護上偏龐大。最後推送日期很新。以上僅為靜態閱讀,未實際執行測試。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "掃描用的 HTTP 連線停用了 TLS 憑證驗證(maigret/checking.py,程式註解說明是為了處理憑證過期或無效的網站;maigret/submit.py 亦有相同設定),在不受信任的網路上,回應內容可能遭竄改",
+          "Dockerfile 將 FLASK_HOST 設為 0.0.0.0;網頁介面未設定 MAIGRET_WEB_PASSWORD 時僅顯示警告,仍會啟動。部署時建議設定密碼,或只將連接埠發布到 127.0.0.1",
+          "預設會定期從 GitHub main 分支下載站點資料庫;SHA-256 值來自同一來源的中繼資料,可檢查下載完整性,但不等同於獨立簽章驗證",
+          "使用 --ai 時,搜尋結果彙整出的個資會送往 OpenAI 相容的 API 端點(預設為 api.openai.com),處理他人資料前應確認符合法規與內部政策",
+          "查詢本身會向大量第三方網站送出請求,且彙整他人個資可能涉及個資法或 GDPR,應僅用於合法且經授權的情境"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "做資安偵察或 OSINT 很值得收藏,工程品質扎實;使用時需留意個資法規、誤判查證與網頁介面的對外暴露設定。",
+      "_mode": "full"
+    }
+  },
+  "hatchet-dev/hatchet": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-01": [
+        8764,
+        35,
+        8,
+        "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2027-01-01",
+    "analysis": {
+      "one_liner": "以 Postgres 為持久化層的編排引擎,處理背景任務、AI agent 與持久化工作流程,支援 Python、TypeScript、Go、Ruby",
+      "summary": "Hatchet 是以 Go 撰寫的任務佇列與工作流程編排平台,提供重試、排程、DAG、持久化任務、限流、公平排程與即時監控介面。它想解決傳統任務佇列(Celery、BullMQ)缺少持久化狀態與可觀測性的問題,可自架,也可使用官方 Hatchet Cloud。",
+      "category": "infra",
+      "highlights": [
+        "任務執行與可觀測性都以 Postgres 作為持久化層,自架時的元件相對單純",
+        "同時涵蓋任務佇列、DAG 編排與持久化執行,內建多租戶、限流、併發策略與 OpenTelemetry",
+        "排程器核心由單一 run-loop goroutine 擁有可變狀態,以訊息傳遞取代鎖,註解清楚說明設計取捨",
+        "測試涵蓋廣,包含單元、整合、e2e、基準測試,CI 另有多語言 SDK 測試與 govulncheck",
+        "README 坦承持久化帶來額外負擔:壓測達每秒 1 萬筆任務,吞吐量上限低於 Redis 或 RabbitMQ 方案"
+      ],
+      "use_cases": [
+        "AI agent 或 LLM 流程需要長時間執行、暫停等待事件,並在失敗後接續",
+        "以多語言 worker 處理高量背景任務,需要重試、優先權與第三方 API 限流",
+        "想用可自架的方案取代 Celery、BullMQ,或評估 Temporal 的替代品",
+        "多團隊或多租戶共用一套非同步任務平台,需要公平排程與監控"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚並附與同類工具的比較,另有完整文件站;抽樣的排程器程式碼結構嚴謹、註解扎實。Go 端測試檔數量多,CI 工作流程完整,抽看的 test.yml 將第三方 action 固定到 commit SHA。最近一次推送為 2026-12-31,維護活躍。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 與文件建議以 curl | bash 執行遠端安裝腳本;repo 內的 hack/install/install.sh 會從 GitHub Releases 下載執行檔並比對 SHA-256,checksums.txt 與執行檔來自同一發行版本,腳本中未見簽章驗證;安裝目錄不可寫入時會使用 sudo",
+          "設定檔 pkg/config/database/config.go 中,初始管理員密碼有公開的預設值,自架部署時應以 ADMIN_PASSWORD 覆寫",
+          "發行用 CI(oss-release.yaml)以管線方式執行 anchore 的 quill 與 syft 安裝腳本,來源指向其 main 分支,未固定版本"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:做 AI agent 或長時間工作流程後端的團隊,可將它列入 Temporal、Celery 的替代評估清單,上線前記得更換預設管理員密碼。",
+      "_mode": "full"
+    }
+  },
+  "OpenBMB/MiniCPM-o": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-01": [
+        28047,
+        213,
+        11,
+        "See, listen, and speak while thinking and acting.",
+        "Python"
+      ]
+    },
+    "last_analyzed": "2027-01-01",
+    "analysis": {
+      "one_liner": "OpenBMB 推出的原生全雙工全模態代理模型 MiniCPM-o 5.5(35B-A3B MoE),能邊看、邊聽、邊說,同時推理與呼叫工具。",
+      "summary": "本專案是 MiniCPM-o 與 MiniCPM-V 系列多模態模型的官方倉庫,最新的 MiniCPM-o 5.5 以時分多工方式,把即時影音、語音、推理與工具呼叫交錯在同一時間軸上,解決語音助理執行任務時無法持續互動的問題。倉庫提供權重連結、量化版本、多種推論框架的部署指南與 API 文件。",
+      "category": "ai-ml",
+      "highlights": [
+        "原生全雙工工具呼叫:工具執行期間仍持續觀看與對話,可即時回應使用者插話或意圖變更",
+        "官方宣稱在 100B 以下全模態模型中達 SOTA(Omni-StreamingEval 76.6、FDB v1.5 86.4),數據尚待第三方驗證",
+        "官方數據顯示端側最佳化後記憶體由 42.4 GiB 降至 7.58 GiB,P95 決策延遲降至 0.88 秒,可在 M4 iPad 上即時執行",
+        "支援 vLLM、SGLang-Omni、llama.cpp 等框架,提供 GGUF、AWQ、GPTQ 量化權重,並涵蓋昇騰、Intel、AMD 等硬體",
+        "同系列 MiniCPM-V 4.7 有 35B-A3B 與 1B 兩種版本,主打手機端推論"
+      ],
+      "use_cases": [
+        "開發可即時打斷、邊看邊聊的語音與視訊助理",
+        "在 Apple Silicon、行動裝置或國產晶片上做端側多模態推論研究與部署",
+        "搭配 CPM-o Desktop 與背景代理,做即時對話中派發電腦操作或長時任務的原型(模型本身尚未支援端到端 CUA)"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,快速上手表格完整涵蓋權重、推論框架與端側部署,並提供中英文版本;評測細節多以圖片呈現,不利檢索與比對。最近推送為 2026-12-31,剛發布新版且仍在熱度上升期。測試項目僅依 README 評估,未檢視原始碼。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 主要以外部文件連結說明安裝與部署,本身未見 curl | bash 之類的安裝指令;本次僅檢視 README,未做原始碼層級審查,實際部署前建議先查閱各部署指南與所需執行的程式碼。"
+        ]
+      },
+      "star_rating": 5,
+      "verdict": "非常值得關注:全雙工加工具呼叫的開源全模態模型對即時互動與端側 AI 研發很有參考價值,但效能宣稱應以自家場景實測驗證。",
+      "_mode": "light"
     }
   }
 }
