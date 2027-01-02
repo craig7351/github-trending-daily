@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "analyzed": 8,
+    "cached": 7,
+    "deferred": 0,
+    "top_name": "LadybirdBrowser/ladybird",
+    "top_rating": 5
+  },
+  {
     "date": "2027-01-01",
     "analyzed": 5,
     "cached": 6,

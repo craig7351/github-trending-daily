@@ -843,8 +843,8 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-07-25",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 3,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 4,
     "stars_history": {
       "2026-07-25": [
         186743,
@@ -1133,6 +1133,13 @@
         2,
         "Skills for Real Engineers. Straight from my .agents directory.",
         "Shell"
+      ],
+      "2027-01-02": [
+        364834,
+        1051,
+        2,
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Shell"
       ]
     },
     "last_analyzed": "2026-12-30",
@@ -1171,8 +1178,8 @@
       "verdict": "很值得關注:內容精煉、容易取用和改寫,即使不整套安裝,也很適合當作設計代理技能的範本。",
       "_mode": "full"
     },
-    "total_days_on_trending": 42,
-    "consecutive_days_on_trending": 3
+    "total_days_on_trending": 43,
+    "consecutive_days_on_trending": 4
   },
   "Lordog/dive-into-llms": {
     "first_seen": "2026-07-25",
@@ -3531,7 +3538,7 @@
   },
   "huggingface/speech-to-speech": {
     "first_seen": "2026-07-29",
-    "last_seen": "2026-08-02",
+    "last_seen": "2027-01-02",
     "days_on_trending": 1,
     "stars_history": {
       "2026-07-29": [
@@ -3555,41 +3562,53 @@
         8,
         "Build local voice agents with open-source models",
         "Python"
+      ],
+      "2027-01-02": [
+        14759,
+        195,
+        12,
+        "Build voice agents with open-source models",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-07-29",
+    "last_analyzed": "2027-01-02",
     "analysis": {
+      "one_liner": "Hugging Face 推出的開源語音代理管線,可在本機串接 VAD、語音辨識、LLM 與語音合成,並提供 OpenAI Realtime 相容介面。",
+      "summary": "這是一套低延遲的語音對語音系統,預設組合為 Silero VAD、Parakeet TDT、Qwen3.5-4B 與 Qwen3-TTS,每一段都能替換。它讓開發者不必依賴雲端 API 就能自架語音助理,原本使用 OpenAI Realtime API 的應用可改指向自己的伺服器。",
       "category": "ai-ml",
-      "one_liner": "Hugging Face 出品的模組化語音代理管線,VAD→STT→LLM→TTS 全流程開源,並相容 OpenAI Realtime API。",
-      "summary": "這是一個低延遲、全模組化的語音對話(speech-to-speech)管線,將語音活動偵測、語音辨識、語言模型與語音合成串接成四階段執行緒管線,並對外提供與 OpenAI Realtime 相容的 WebSocket API。每個階段都可透過 CLI 參數替換後端(本地 Transformers/MLX 模型或雲端 OpenAI 相容 API),目標是讓開發者用開源模型打造完全本地化的語音助理,目前已作為 Reachy Mini 機器人的正式對話後端在生產環境運行。",
       "highlights": [
-        "支援多種可插拔後端:STT(Parakeet TDT、Whisper 系列、Paraformer)、LLM(transformers、mlx-lm、OpenAI 相容 API)、TTS(Qwen3-TTS、Kokoro、Pocket TTS、ChatTTS、MMS)",
-        "完整實作 OpenAI Realtime API 協議,可直接接上任何相容用戶端,並支援即時字幕、工具呼叫、打斷處理",
-        "CI 相當扎實:ruff lint/format、mypy 型別檢查、pytest 單元測試、套件建置檢查(twine)、以及跨平台(Linux/macOS ARM)安裝煙霧測試",
-        "已實際落地生產(Reachy Mini 機器人),並提供 Docker/Docker Compose 一鍵部署與 llama.cpp 本地 LLM 整合範例",
-        "程式碼品質高:核心模組(如 VAD iterator、speculative turn tracker)具備清楚的執行緒安全設計與型別註記"
+        "支援 WebSocket 與 WebRTC 的 OpenAI Realtime 協定,README 表示 OpenAI Agents SDK 已在兩種傳輸上測試",
+        "STT、LLM、TTS 皆有多種後端可換,並支援 Apple Silicon(MLX)與 NVIDIA GPU",
+        "測試涵蓋面廣,CI 包含 ruff、mypy、Python 3.11–3.14 測試矩陣、瀏覽器端整合測試與安裝冒煙測試",
+        "README 指出此管線已作為數千台 Reachy Mini 機器人的對話後端",
+        "附瀏覽器示範、LiveKit 與 Open WebUI 整合範例,以及評測與效能測試腳本"
       ],
       "use_cases": [
-        "打造完全本地、離線可用的語音助理或聊天機器人原型",
-        "為機器人/IoT 裝置(如 Reachy Mini)提供語音對話後端",
-        "研究或比較不同 STT/TTS 開源模型在真實對話管線中的延遲與品質表現",
-        "需要 OpenAI Realtime API 相容介面,但想自架後端以節省成本或確保資料隱私的團隊"
+        "在本機或內網建置資料不外流的語音助理",
+        "為機器人、虛擬角色或嵌入式裝置提供即時語音對話後端(可選用嘴型 viseme 輸出)",
+        "將既有的 OpenAI Realtime API 應用改接自架模型,以控制成本與資料",
+        "比較不同 STT/TTS/LLM 組合的延遲與效果"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件非常完整(README 涵蓋安裝、各後端、CLI 參數、Docker、多語言支援),測試涵蓋 realtime service、websocket router、各 STT/TTS handler、VAD 等模組,CI pipeline 包含 lint/型別/測試/打包/跨平台安裝驗證,是少見的高水準開源專案等級。近期仍在持續開發(昨日剛 push),issue 討論(如 vLLM tool-call 相容性)也顯示活躍維護。"
+        "comment": "README 與 docs 說明詳盡,平台限制也寫得清楚;測試檔案眾多,CI 設定嚴謹,GitHub Actions 以 commit SHA 固定版本並採最小權限。最近一次推送為 2026-12-26,維護活躍。抽看的程式碼結構清楚、註解到位,部分模組檔案偏大。"
       },
       "security": {
-        "risk_level": "none",
-        "findings": []
+        "risk_level": "low",
+        "findings": [
+          "預設的 Silero VAD 透過 torch.hub.load 載入 snakers4/silero-vad 的 master 分支,並設定 trust_repo=True、skip_validation=True;首次執行會下載並執行未固定版本的外部程式碼(vad_handler.py)",
+          "Transformers LLM 後端載入模型時固定使用 trust_remote_code=True,指定第三方模型時可能執行該模型庫附帶的程式碼,建議只使用可信任的模型",
+          "serve 指令預設只綁定 127.0.0.1,但 docker-compose.yml 會讓 8765 與 llama.cpp 的 8080 埠對外開放;抽查未見伺服器端身分驗證,對外部署時應自行加上閘道或防火牆",
+          "選用的 LLM proxy 功能預設關閉,其參數說明明確指出本身不做身分驗證,僅適合在受信任網路中啟用"
+        ]
       },
       "star_rating": 5,
-      "verdict": "工程品質與文件完整度都是頂尖水準,對想做本地語音代理的 AI 工程師來說非常值得立即關注與嘗試。",
+      "verdict": "很值得關注:想自架低延遲語音代理的團隊可優先評估,對外部署前請先處理存取控制與模型、依賴的版本固定。",
       "_mode": "full"
     },
-    "total_days_on_trending": 4,
+    "total_days_on_trending": 5,
     "consecutive_days_on_trending": 1
   },
   "virgiliojr94/book-to-skill": {
@@ -7815,10 +7834,10 @@
   },
   "LadybirdBrowser/ladybird": {
     "first_seen": "2026-08-09",
-    "last_seen": "2026-08-11",
+    "last_seen": "2027-01-02",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 2,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-08-09": [
         65082,
@@ -7833,38 +7852,48 @@
         7,
         "Truly independent web browser",
         "C++"
+      ],
+      "2027-01-02": [
+        73623,
+        161,
+        10,
+        "Truly independent web browser",
+        "Rust"
       ]
     },
-    "last_analyzed": "2026-08-09",
+    "last_analyzed": "2027-01-02",
     "analysis": {
-      "category": "infra",
-      "one_liner": "從零打造、不依賴 Chromium/WebKit/Gecko 的獨立網頁瀏覽器引擎。",
-      "summary": "Ladybird 是一個從零開始實作的網頁瀏覽器,採用多程序架構(UI 主程序、多個 WebContent 渲染程序、獨立的 ImageDecoder 與 RequestServer 程序),目標是打造完整、可用的現代瀏覽器。專案繼承自 SerenityOS 的多項核心函式庫,包括 LibWeb、LibJS、LibWasm 等,目前處於 pre-alpha 階段,僅適合開發者使用。",
+      "one_liner": "Ladybird:不依附既有瀏覽器引擎、以網頁標準打造全新引擎的獨立網頁瀏覽器。",
+      "summary": "Ladybird 是採用全新引擎的獨立瀏覽器,目標是做出完整、可供現代網路日常使用的瀏覽器。它採多行程架構,不同網站在各自沙箱化的渲染行程中執行;目前仍屬 alpha 階段,部分網站無法運作,偶爾也會當掉。",
+      "category": "app",
       "highlights": [
-        "採用多程序沙箱架構,圖片解碼與網路連線皆獨立於渲染程序之外以提升安全性",
-        "自研核心元件齊全,包含 LibJS(JS 引擎)、LibWasm(WebAssembly)、LibCrypto/LibTLS 等,不依賴現有瀏覽器引擎",
-        "支援 Linux、macOS、Windows(WSL2)等多平台建置",
-        "社群活躍,有 Discord 討論群組與明確的貢獻/議題回報規範",
-        "今日 GitHub trending 第 9 名,總星數 6.5 萬且單日增加 48 顆星,關注度持續上升"
+        "使用基於網頁標準的全新引擎,定位為真正獨立的瀏覽器",
+        "多行程架構:不同網站分屬獨立的沙箱渲染行程,影像解碼與網路連線也按網站分離到行程外處理",
+        "核心元件多承襲自 SerenityOS,包含 LibWeb(渲染)、LibJS(JavaScript)、LibWasm(WebAssembly)等",
+        "提供 Linux、macOS、Windows 的 alpha 版下載,也可自行從原始碼建置",
+        "採 BSD-2-Clause 授權"
       ],
       "use_cases": [
-        "對瀏覽器引擎、渲染管線或 JS/Wasm 引擎實作感興趣的研發人員參考學習",
-        "研究多程序沙箱架構設計的工程實踐案例",
-        "關注獨立於 Chromium/WebKit 生態之外的瀏覽器技術發展",
-        "有意參與開源瀏覽器引擎開發的貢獻者"
+        "研究瀏覽器引擎、JavaScript 引擎與網頁標準的實作方式",
+        "參考多行程與沙箱隔離的架構設計",
+        "嘗鮮測試 alpha 版,回報網站相容性問題或當機",
+        "參與開源瀏覽器開發貢獻"
       ],
       "quality": {
-        "docs": 3,
+        "docs": 4,
         "tests": 2,
         "activity": 5,
-        "comment": "README 說明簡潔,清楚描述架構與元件組成,並附建置文件與貢獻指南連結,但屬於高層次概覽、缺乏更深入的技術細節;測試品質僅能就 README 描述評估,無法看到實際程式碼與測試覆蓋狀況。專案更新頻繁(最後推送於今日),且正登上 trending 榜,活躍度高。"
+        "comment": "README 簡潔清楚,說明了成熟度、架構、元件與參與方式,建置等細節則連到其他文件。本次僅依 README 評估,未檢視程式碼,無法判斷測試狀況。最近推送時間為 2027-01-02,且登上今日 trending,活躍度高。"
       },
       "security": {
-        "risk_level": "none",
-        "findings": []
+        "risk_level": "low",
+        "findings": [
+          "README 標明目前為 alpha 軟體,部分網站無法運作且可能當機,建議先不要作為處理重要資料的主要瀏覽器。",
+          "安裝方式為從官方網站下載 alpha 版或依文件自行建置,README 中未見 curl | bash 類指令。本次未進行原始碼層級審查。"
+        ]
       },
-      "star_rating": 4,
-      "verdict": "雖仍是 pre-alpha 階段不適合一般使用,但作為少數真正獨立、自研的瀏覽器引擎專案,技術含量與社群動能兼具,值得工程師持續關注。",
+      "star_rating": 5,
+      "verdict": "非常值得關注:從引擎層打造獨立瀏覽器的大型開源專案,適合追蹤與研究,但 alpha 階段還不宜當主力瀏覽器。",
       "_mode": "light"
     }
   },
@@ -8775,10 +8804,10 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-08-11",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 18,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 19,
     "stars_history": {
       "2026-08-11": [
         165074,
@@ -8903,6 +8932,13 @@
         227378,
         1189,
         6,
+        "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "TypeScript"
+      ],
+      "2027-01-02": [
+        228351,
+        909,
+        3,
         "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "TypeScript"
       ]
@@ -10669,10 +10705,10 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-10",
-    "days_on_trending": 5,
-    "consecutive_days_on_trending": 5,
-    "total_days_on_trending": 9,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 10,
     "stars_history": {
       "2026-08-14": [
         71060,
@@ -10736,43 +10772,50 @@
         3,
         "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "Python"
+      ],
+      "2027-01-02": [
+        86608,
+        200,
+        11,
+        "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-12-06",
+    "last_analyzed": "2027-01-02",
     "analysis": {
-      "one_liner": "Unsloth 是首款能在桌面端本地執行與訓練 LLM 及擴散模型的 App,同時提供 Web UI 與程式庫版本。",
-      "summary": "Unsloth 提供桌面應用(Desktop)、Web UI(Studio)與程式碼庫(Core)三種使用方式,讓使用者在本機執行、微調與匯出 LLM、擴散、TTS、嵌入等模型,支援 GGUF、MLX、NVFP4、FP8 等格式。README 宣稱微調速度快 2 倍、VRAM 少 70%,並支援 LoRA、QLoRA、GRPO、DPO 等訓練方式。另提供 OpenAI 相容 API,以及 `unsloth start` 指令把 Claude Code、Codex 等 agent 接上本地模型。",
+      "one_liner": "可在本機執行並微調 LLM 與擴散模型的工具,提供桌面 App、Web UI 與程式碼函式庫三種用法。",
+      "summary": "Unsloth 是開源(Apache-2.0)的本機模型推論與訓練平台,支援 GGUF、MLX、LoRA/QLoRA、強化學習等,主打訓練速度快 2 倍、VRAM 用量省 70%(官方宣稱)。它也提供 OpenAI 相容 API,並能一行指令將 Claude Code、Codex 等代理接到本機模型,解決本地部署與微調門檻高、硬體資源不足的問題。",
       "category": "ai-ml",
       "highlights": [
-        "桌面 App 支援 Windows、macOS、Linux,硬體涵蓋 NVIDIA、AMD、Intel GPU、CPU 與 Vulkan,也支援多 GPU",
-        "微調號稱 2 倍速、省 70% VRAM,涵蓋 LoRA、QLoRA、全參數微調、預訓練、GRPO、DPO、FP8",
-        "`unsloth start claude/codex/vscode/opencode` 一行指令讓 coding agent 使用本地模型",
-        "內建 OpenAI 相容 API、MCP、工具呼叫、RAG、網路搜尋,並可匯出 GGUF、NVFP4、FP8",
-        "支援 LAN 與 Cloudflare HTTPS 遠端存取,另有沙箱限制檔案存取,提供 Docker、Homebrew、winget 等多種安裝方式"
+        "涵蓋微調到部署:支援 LoRA、QLoRA、完整微調、預訓練、GRPO、DPO,可匯出 GGUF、NVFP4、FP8 等格式",
+        "硬體與平台支援廣:Windows、Linux、WSL、macOS,支援 NVIDIA、AMD、Intel GPU、CPU、Vulkan 與多 GPU",
+        "Unsloth Start 可一行指令把 Claude Code、Codex、OpenCode 等代理接到本機模型,並有 --lean 模式適用小 context 模型",
+        "內建工具呼叫、MCP、RAG、網頁搜尋、沙箱,以及可從 PDF、CSV、DOCX 建立資料集的 Data Recipes",
+        "提供桌面 App、Web UI、Docker、Homebrew、winget 等多種安裝方式"
       ],
       "use_cases": [
-        "在個人電腦或工作站上本地微調小型 LLM,降低 VRAM 需求與成本",
-        "用本地模型取代雲端 API,搭配 Claude Code、Codex 等 agent 做開發",
-        "建立資料集並訓練、匯出 GGUF 模型,部署到 llama.cpp 類環境",
-        "在內網或遠端以 OpenAI 相容 API 提供團隊使用的私有模型服務"
+        "在單張消費級顯卡上微調企業或領域專用的 LLM、TTS、Embedding 模型",
+        "資料不可外流的環境下架設本機推論服務,透過 OpenAI 相容 API 串接既有應用",
+        "用本機模型驅動 coding agent,降低雲端 API 費用",
+        "快速試跑與比較新釋出的開源模型與擴散模型"
       ],
       "quality": {
-        "docs": 4,
+        "docs": 5,
         "tests": 2,
         "activity": 5,
-        "comment": "README 結構清楚,安裝方式、功能與遠端存取設定都有說明,並連結完整官方文件。本次僅依 README 評估,無法檢視程式碼與測試,故測試分數為保守估計。專案累積 8 萬以上星標,今日仍在推送且登上 trending,維護活躍。"
+        "comment": "README 結構完整,安裝、功能、遠端部署與安全注意事項都有說明,並連到詳細文件。最近推送時間為 2027-01-02,且登上今日 trending,維護活躍。本評估僅依 README,未檢視原始碼,無法判斷測試狀況。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 提供 `curl ... | sh` 與 `irm ... | iex` 一行式安裝指令,執行前建議先檢視腳本內容;README 本身也建議在受管電腦上改用 winget。",
-          "README 說明伺服器端工具預設開啟,對外開放(--secure、LAN、非 loopback 主機)時應設定強密碼,或以 `--disable-tools` 關閉工具功能。",
-          "功能包含讓本地模型操作桌面、執行命令與讀寫檔案,README 提供沙箱選項以限制檔案存取。",
-          "本次僅審閱 README,未進行原始碼層級的安全檢查。"
+          "README 提供 `curl -fsSL ... | sh` 與 `irm ... | iex` 的安裝方式,建議先下載檢視腳本,或改用 winget、Homebrew、GitHub Releases",
+          "README 的 Docker GPU 設定步驟會下載腳本後以 sudo 執行,執行前宜先檢查內容",
+          "README 註明伺服器端工具預設開啟;對外或區網開放時應妥善保管密碼,或加上 `--disable-tools`",
+          "本次僅依 README 評估,未做原始碼層級的審查"
         ]
       },
       "star_rating": 5,
-      "verdict": "本地 LLM 執行與微調的代表性專案,功能完整且持續活躍,從事 AI 研發值得優先關注與試用。",
+      "verdict": "非常值得關注,是本機微調與推論的重要工具,AI 研發工程師建議實際試用,效能數字請以自己的硬體實測為準。",
       "_mode": "light"
     }
   },
@@ -12427,10 +12470,10 @@
   },
   "AlexsJones/llmfit": {
     "first_seen": "2026-08-18",
-    "last_seen": "2026-12-15",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 4,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 5,
     "stars_history": {
       "2026-08-18": [
         32278,
@@ -12459,42 +12502,50 @@
         8,
         "Hundreds of models & providers. One command to find what runs on your hardware.",
         "Rust"
+      ],
+      "2027-01-02": [
+        42476,
+        45,
+        5,
+        "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "Rust"
       ]
     },
-    "last_analyzed": "2026-12-14",
+    "last_analyzed": "2027-01-02",
     "analysis": {
-      "one_liner": "用一個指令偵測你的硬體(CPU/RAM/GPU/VRAM),並推薦跑得動的本地 LLM 模型與量化版本的 Rust 工具。",
-      "summary": "llmfit 是以 Rust 撰寫的終端機工具,會自動偵測 CPU、記憶體、GPU 與統一記憶體架構,依品質、速度、適配度與 context 長度為數百個模型評分,告訴你哪些模型真的能在本機順跑。提供 TUI、CLI、REST API 與網頁儀表板,並支援 Ollama、llama.cpp、MLX、LM Studio 等本地執行環境。近期新增叢集規劃(Kubernetes/Ray)與社群實測 benchmark 回饋機制。",
-      "category": "ai-ml",
+      "one_liner": "一個指令偵測你的 CPU、RAM、GPU,告訴你哪些開源 LLM 跑得動、大概能跑多快的 Rust 工具。",
+      "summary": "llmfit 會偵測本機硬體,從品質、速度、適配度與 context 長度等面向為數百個模型與量化版本評分,解決「這台機器到底能跑哪個模型」的選型問題。除了 TUI 與 CLI,也提供 Web 儀表板、REST API、GPU 叢集部署規劃(Kubernetes、Ray 或手寫設定檔)以及實測效能回報功能。",
+      "category": "cli",
       "highlights": [
-        "自動偵測 NVIDIA/AMD/Intel/Apple Silicon 硬體,估算記憶體占用與 tokens/s",
-        "涵蓋 GGUF、AWQ、GPTQ、EXL2 等量化格式與 MoE 架構,支援多 GPU",
-        "叢集模式:針對 Kubernetes/Ray 計算最大可服務模型與 TP/PP 配置",
-        "可從 TUI 直接實測 benchmark 並以 PR 貢獻,實測數據取代估算值",
-        "多種安裝管道(WinGet、Scoop、Homebrew、cargo、Docker),並提供 JSON/REST 介面便於整合"
+        "支援 NVIDIA、AMD、Intel、Apple Silicon 偵測,並可模擬其他硬體規格,做為採購前評估",
+        "叢集模式可依目前空閒的 GPU 規劃 vLLM 模型的副本配置與多模型共置,並估算可同時服務的連線數",
+        "社群實測數據在編譯時內嵌進執行檔,相同硬體的使用者可看到實測值,取代單純估算",
+        "串接 Ollama、llama.cpp、MLX、LM Studio、Docker Model Runner 等本地執行環境",
+        "Rust 核心、TUI、Web、桌面版與 Python 封裝分層清楚,CI 涵蓋 Linux、macOS、Windows 三平台"
       ],
       "use_cases": [
-        "購買或升級 GPU 前評估能跑哪些開源 LLM",
-        "在本機部署 Ollama/llama.cpp 前挑選合適模型與量化",
-        "規劃 GPU 叢集上的 vLLM 模型部署",
-        "將硬體適配判斷整合進自動化部署流程或儀表板"
+        "下載模型前,先確認自己的工作站或筆電適合哪個模型與量化格式",
+        "團隊 GPU 叢集上線 vLLM 服務前,先估算模型配置與容量",
+        "採購硬體前,模擬不同 VRAM 與 GPU 組合能承載的模型",
+        "透過 JSON 輸出或 REST API,整合到自動化部署流程或內部儀表板"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件完整(多語言 README、docs 目錄、API 與 JSON 契約說明),核心 crate 內有 1500 餘個單元測試,CI、release-please、Docker、每週模型更新等工作流齊備,且近期仍頻繁推送,維護狀況非常活躍。"
+        "comment": "文件完整,有多語 README 與叢集、效能測試、JSON 格式等專題指南。抽樣的原始碼註解詳盡,會交代設計理由;全庫約有近 1,900 個 Rust 測試標記,CI 另含 clippy、rustfmt、Web 與 Python 檢查,最近推送時間為 2027-01-01。可留意的是部分 TUI 與主程式檔案長達數千至上萬行,README 的容器章節也有重複段落。速度與記憶體數字多屬啟發式估算,重要決策仍應以實測驗證。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "README 提供 `curl -fsSL https://llmfit.axjns.dev/install.sh | sh` 的快速安裝方式,屬於常見的管道執行模式,使用者可先檢視腳本再執行。",
-          "install.sh 會從 GitHub Releases 下載預編譯二進位檔並解壓縮;若存在 .sha256 檔會驗證校驗碼,缺少時僅警告並略過驗證;安裝到 /usr/local/bin 時可能呼叫 sudo。",
-          "專案另有 build.rs 與多個 GitHub Actions 工作流(含定期更新模型資料、社群 benchmark),屬一般 Rust 專案建置流程,抽樣檢視中未見混淆程式碼或可疑內嵌載荷。"
+          "README 提供 `curl -fsSL https://llmfit.axjns.dev/install.sh | sh` 安裝方式,會直接執行下載的腳本;建議先檢視內容,或改用 WinGet、Homebrew、Scoop 等套件管理器",
+          "儲存庫內的 install.sh 會下載 GitHub Release 執行檔並比對 SHA-256,但校驗檔與執行檔來自同一來源;若抓不到校驗檔或系統缺少比對工具,會顯示警告後繼續安裝。安裝到 /usr/local/bin 時可能要求 sudo",
+          "`serve` 預設只綁定 127.0.0.1,下載模型的 API 限本機呼叫;路由中未看到身分驗證機制,若改綁 0.0.0.0(如 README 的 Docker 範例),硬體與模型清單等端點會對可連線者開放",
+          "效能分享功能會透過 GitHub 裝置授權流程,以公開 PR 上傳 CPU、GPU、RAM 等硬體資訊與測試結果;授權 token 會快取在本機設定目錄,分享前宜確認內容(程式提供 dry run 選項)"
         ]
       },
       "star_rating": 4,
-      "verdict": "實用、成熟且維護活躍的本地 LLM 硬體適配工具,對需要在自有硬體上跑模型的工程師非常值得收藏試用。",
+      "verdict": "值得關注:做本地推論或內部 GPU 服務選型的 AI 研發人員可直接拿來做第一輪篩選,但效能數字仍需實測確認。",
       "_mode": "full"
     }
   },
@@ -35927,10 +35978,10 @@
   },
   "NVIDIA/SkillEvaluator": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-19",
+    "last_seen": "2027-01-02",
     "days_on_trending": 1,
     "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-11-16": [
         1685,
@@ -35952,44 +36003,50 @@
         5,
         "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
         "Python"
+      ],
+      "2027-01-02": [
+        5881,
+        177,
+        14,
+        "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "Python"
       ]
     },
-    "last_analyzed": "2026-11-16",
+    "last_analyzed": "2027-01-02",
     "analysis": {
-      "one_liner": "NVIDIA 推出的 AI Agent Skill 多層評估框架,涵蓋品質閘門、語意重複偵測、合成評測資料集與真實 Agent 前後對照評測。",
-      "summary": "SkillEvaluator 是符合 Agent Skills 規範的評估 CLI(PyPI 套件 skillevaluator),分三層:Tier 1 靜態驗證與安全掃描(可免 API key、確定性評分)、Tier 2 語意去重與跨 skill 相似度、Tier 3 透過 Harbor 沙箱做「有/無 skill」的 live Agent 評測。可單機執行、用 `skillevaluator ci init` 接進 GitHub/GitLab CI,或當作 skill 裝進 Claude Code/Codex。",
-      "category": "devtool",
+      "one_liner": "NVIDIA 推出的 AI agent skill 與 plugin 評測框架,從靜態檢查、安全掃描、重複偵測到實際跑 agent 量測「加了 skill 有沒有變好」。",
+      "summary": "SkillEvaluator 是一套 Python CLI,分三層評估 agent skill:第一層做品質、schema、安全與各 harness 相容性檢查,第二層偵測語意重疊,第三層在沙箱中比較有無 skill 的 agent 實測表現。它解決 skill 寫完後難以客觀判斷是否安全、能否被載入、是否真的有幫助的問題,並附 GitHub 與 GitLab 的現成 CI 範本。",
+      "category": "ai-ml",
       "highlights": [
-        "三層管線設計清楚:靜態品質/安全 → 語意重複 → 真實 Agent 前後對照,各層可獨立執行並可設定是否擋 gate",
-        "Tier 1 免 API key、免 Docker 即可得到確定性品質分數(範例 86.2/100),上手門檻低",
-        "整合 SkillSpector、Gitleaks、Bandit 等掃描器,並提供 GitHub/GitLab CI 範本與 PR 留言報告",
-        "支援 NVIDIA Build、Anthropic、OpenAI、Bedrock 等多種 LLM 供應商,附 arXiv 論文與 NVIDIA 官方文件",
-        "測試檔案數量龐大(約 470 多個)、14 個 CI workflow,含 DCO、gitleaks 與供應鏈驗證設定"
+        "三層評估各自獨立:靜態驗證、語意去重、有無 skill 的實測對照(Skill Lift)",
+        "harness-check 不需 API key,即可檢查 skill 能否被 Claude Code、Codex、OpenCode、Copilot CLI 等載入",
+        "整合 SkillSpector、Gitleaks、Bandit,以及選用的 Semgrep,並能偵測不可見 Unicode 字元夾帶",
+        "基礎安裝只含 Tier 1,LLM 客戶端與 Harbor 放在 extras;可用免費額度的 NVIDIA Build 金鑰做原型測試",
+        "附 GitHub Actions 與 GitLab CI 範本,也有論文與詳細文件"
       ],
       "use_cases": [
-        "在 Skill 儲存庫的 PR 上自動做品質與安全檢查",
-        "量化某個 skill 是否真的提升 Claude Code/Codex 的任務成功率",
-        "清理企業內部 skill 目錄中重複或重疊的指引",
-        "替 skill 自動產生合成評測資料集並建立基準報告"
+        "團隊維護內部 skill 庫,在 PR 合併前自動做品質與安全閘門",
+        "發布 skill 或 plugin 前,確認各家 agent 能否正確載入",
+        "用對照實驗量化 skill 改版對 agent 任務成功率的影響",
+        "盤點 skill 目錄中內容重複或功能重疊的項目"
       ],
       "quality": {
         "docs": 5,
         "tests": 5,
         "activity": 5,
-        "comment": "文件完整(README、docs 站、CHANGELOG、GOVERNANCE、SECURITY、RELEASING、論文與部落格),測試約 470 多個檔案,涵蓋 CLI、嵌入、報告、CI 與 golden 測試。CI 有 14 個 workflow,最近推送為 2026-11-16,版本 0.9.0 持續迭代。程式碼有 SPDX 標頭與型別註記,並對報告做憑證遮蔽與來源驗證,工程品質高。"
+        "comment": "文件完整,tests/ 下有約 686 個 Python 檔,並有大量 CI 工作流程,最近推送就在今天。抽查的程式碼嚴謹,例如下載大小上限、SHA256 驗證與原子寫入。部分模組非常龐大(checks.py 超過一萬一千行),想讀原始碼或貢獻的門檻偏高。官方標示支援等級為 Experimental,無 SLA。"
       },
       "security": {
         "risk_level": "low",
         "findings": [
-          "pyproject.toml 未發現 setup.py 或安裝時執行的 lifecycle script,建置後端為 setuptools。",
-          "README 說明 Tier 1 在掃描器缺少時會下載「已固定版本並驗證」的 SkillSpector 與 Gitleaks 發行版,使用者需知悉會有網路下載行為。",
-          "Tier 3 會啟動 Docker 沙箱與 Agent 並呼叫外部 LLM 服務;rubric-eval 會把 skill 文件送到所選模型,需自行管理 API key 與費用。",
-          "倉庫內 ci/bundles 含預先打包的 zip 與 SHA256SUMS、verification-receipt,屬於 CI 導入包,使用前可自行比對雜湊。",
-          "未發現 curl|bash、混淆程式碼或內嵌長 base64 payload;相關關鍵字僅出現在測試資料(安全掃描規則的測試案例)中。"
+          "執行掃描時可能從 GitHub Releases 下載 SkillSpector wheel 等外部工具;抽查的 scanner_install.py 有固定版本、大小上限與 SHA256 驗證",
+          "Tier 3 會實際執行 agent 與待測 skill,預設使用 Docker;`--env-mode local` 改用本機已安裝的 agent CLI 加上 OS 層沙箱,文件說明 macOS 的隔離較弱,建議只用於可信任的 skill",
+          "LLM 檢查、Tier 2 與 Tier 3 會把內容送到所選的模型供應商,處理內部 skill 前應確認資料政策,也可能產生費用",
+          "安裝文件中有以 `curl ... | sh` 安裝第三方工具 uv 的指令"
         ]
       },
       "star_rating": 4,
-      "verdict": "想系統化評估 Agent Skill 品質與實際成效的團隊值得關注;文件、測試與 CI 都相當成熟,Tier 1 可免費快速試用。",
+      "verdict": "值得關注:有在開發或管理 agent skill 的團隊,建議先從免金鑰的 Tier 1 與 harness-check 試用,再評估是否導入實測層。",
       "_mode": "full"
     }
   },
@@ -39643,10 +39700,10 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 3,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 4,
     "stars_history": {
       "2026-12-14": [
         53404,
@@ -39666,6 +39723,13 @@
         56006,
         207,
         3,
+        "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "TypeScript"
+      ],
+      "2027-01-02": [
+        56467,
+        444,
+        7,
         "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "TypeScript"
       ]
@@ -42945,10 +43009,10 @@
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 2,
-    "consecutive_days_on_trending": 2,
-    "total_days_on_trending": 2,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 3,
+    "consecutive_days_on_trending": 3,
+    "total_days_on_trending": 3,
     "stars_history": {
       "2026-12-31": [
         5888,
@@ -42961,6 +43025,13 @@
         7788,
         1774,
         10,
+        "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "Rust"
+      ],
+      "2027-01-02": [
+        9608,
+        1564,
+        1,
         "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "Rust"
       ]
@@ -43006,15 +43077,22 @@
   },
   "soxoj/maigret": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2027-01-01": [
         42942,
         152,
         5,
+        "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "Python"
+      ],
+      "2027-01-02": [
+        43763,
+        684,
+        8,
         "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "Python"
       ]
@@ -43060,15 +43138,22 @@
   },
   "hatchet-dev/hatchet": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2027-01-01": [
         8764,
         35,
         8,
+        "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "Go"
+      ],
+      "2027-01-02": [
+        9138,
+        309,
+        13,
         "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "Go"
       ]
@@ -43112,15 +43197,22 @@
   },
   "OpenBMB/MiniCPM-o": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "days_on_trending": 1,
-    "consecutive_days_on_trending": 1,
-    "total_days_on_trending": 1,
+    "last_seen": "2027-01-02",
+    "days_on_trending": 2,
+    "consecutive_days_on_trending": 2,
+    "total_days_on_trending": 2,
     "stars_history": {
       "2027-01-01": [
         28047,
         213,
         11,
+        "See, listen, and speak while thinking and acting.",
+        "Python"
+      ],
+      "2027-01-02": [
+        28376,
+        362,
+        6,
         "See, listen, and speak while thinking and acting.",
         "Python"
       ]
@@ -43156,6 +43248,162 @@
       },
       "star_rating": 5,
       "verdict": "非常值得關注:全雙工加工具呼叫的開源全模態模型對即時互動與端側 AI 研發很有參考價值,但效能宣稱應以自家場景實測驗證。",
+      "_mode": "light"
+    }
+  },
+  "t8y2/motty": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-02": [
+        6908,
+        124,
+        4,
+        "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2027-01-02",
+    "analysis": {
+      "one_liner": "以 Go 原生開發、不含 webview 的 SSH 用戶端，整合 SFTP、連接埠轉發、VNC/RDP、AI 助理與 MCP，也能用 Docker 在瀏覽器執行。",
+      "summary": "Motty 把終端機、檔案傳輸、通道轉發、遠端桌面和 AI 助理放在同一個視窗，省去在多套工具之間切換。它建構在自家生態的 Viva UI 框架上，提供 macOS、Windows、Linux 桌面版，以及適合 NAS 或無頭伺服器的 Docker 瀏覽器版。",
+      "category": "app",
+      "highlights": [
+        "原生繪製（Metal、Direct3D、Vulkan），沒有 Electron 或內嵌瀏覽器",
+        "內建 MCP 伺服器與無視窗的 mcp-serve 模式，外部 AI agent 可操作授權的主機；HTTP 版預設關閉、僅綁定 loopback 並需 bearer token",
+        "AI Agent 模式有指令風險分級與人工核准關卡，終端內容送給模型前會遮蔽機密資訊",
+        "密碼與金鑰通行碼存入 AES-256-GCM 保險庫，支援從 OpenSSH、PuTTY、MobaXterm 等多種工具匯入主機",
+        "測試量大：internal/ 目錄下就有 1,100 多個測試檔，CI 涵蓋 Linux 與 Windows"
+      ],
+      "use_cases": [
+        "管理多台開發機、GPU 伺服器或 homelab 主機，同時處理終端、檔案與通道",
+        "讓 Claude Code 等 AI agent 透過 MCP 在受控的授權範圍內操作遠端主機",
+        "在 NAS 或跳板機上以 Docker 架設網頁版 SSH 工作台"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 詳盡，也清楚交代限制與安全邊界，並有四種語言版本。測試檔數量多，CI 固定相依框架的 commit；抽查的保險庫與 RDP 憑證處理程式碼註解清楚。最後推送就在昨天。本次未實際建置或執行測試。從原始碼建置需另外把 Viva 框架 clone 到同層目錄。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "儲存庫內含 Windows 二進位檔（conpty.dll、OpenConsole.exe）。NOTICE.md 註明是未修改的 Microsoft ConPTY 套件並列出 SHA-256，本次未自行核對雜湊值。",
+          "third_party/ 內含本地修改或替換的相依套件（如 golang.org/x/crypto、utls），使用者需留意它們與上游安全修補的同步情形。",
+          "RDP 與 SPICE 連線設定了 InsecureSkipVerify，程式註解表示另以憑證釘選或自訂回呼驗證；抽查的 RDP 程式碼確實有呼叫驗證函式。",
+          "桌面版預設會向 dl.motty.page 檢查更新，可在設定中關閉。",
+          "系統沒有機密儲存區時（以及可攜版），保險庫金鑰會以檔案形式放在資料夾旁；README 指出能複製該資料夾的人即可讀取保險庫。",
+          "AI 助理的指令核准機制依 README 說明是安全控管而非沙箱；重要主機不宜完全放手給 agent 執行。"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注，尤其是想讓 AI agent 透過 MCP 安全操作遠端主機的人；正式環境導入前，建議先用非關鍵主機試用核准機制與憑證儲存方式。",
+      "_mode": "full"
+    }
+  },
+  "google/osv-scanner": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-02": [
+        12633,
+        144,
+        9,
+        "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+        "Go"
+      ]
+    },
+    "last_analyzed": "2027-01-02",
+    "analysis": {
+      "one_liner": "Google 以 Go 開發的開源相依套件弱點掃描器,使用 OSV.dev 弱點資料庫,支援原始碼目錄、lockfile 與容器映像。",
+      "summary": "OSV-Scanner 是 OSV 資料庫官方支援的 CLI 前端,底層使用 OSV-Scalibr 盤點專案與容器中的相依套件,再比對已知弱點。它也提供呼叫分析(判斷有弱點的函式是否實際被呼叫,以減少誤報)、授權掃描、離線掃描,以及實驗性的修補建議功能。",
+      "category": "security",
+      "highlights": [
+        "支援 C/C++、Go、Java、JavaScript、Python、Rust 等多種語言與套件管理器,也能偵測 vendored 的 C/C++ 程式碼",
+        "容器映像掃描可分層分析,涵蓋 Alpine、Debian、Ubuntu 的系統套件,以及 Go、Java、Node、Python 套件",
+        "呼叫分析可區分弱點函式是否實際被呼叫;依文件,Go 預設啟用,Rust 需以旗標開啟",
+        "支援離線資料庫掃描,適合封閉網路或不想送出套件資訊的環境",
+        "實驗性的 fix 指令可針對 npm 與 Maven 依嚴重度、相依深度等條件建議升級版本"
+      ],
+      "use_cases": [
+        "在 CI/CD 中自動檢查 PR 或主分支的相依套件弱點",
+        "部署前掃描容器映像,找出基底映像與應用套件的已知弱點",
+        "盤點 AI/Python 研發專案的相依套件弱點與授權是否符合允許清單",
+        "在隔離網路中以離線資料庫進行資安稽核"
+      ],
+      "quality": {
+        "docs": 5,
+        "tests": 5,
+        "activity": 5,
+        "comment": "README 清楚列出功能、對外連線服務與傳送的資料,另有完整的 docs 目錄。測試檔案分布廣,包含快照測試與 HTTP/gRPC 錄放,CI 在 Ubuntu、macOS、Windows 三平台執行;工作流程中的第三方 Action 以 commit SHA 固定,另設有 CodeQL、Scorecard、zizmor 等檢查。抽查的核心程式碼結構清楚、註解充足,仍留有少數 TODO;README 仍寫著「V2 beta」,可能尚未更新。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "依官方文件,Rust 呼叫分析在編譯時會執行相依套件的 build.rs 建置腳本,掃描不受信任的專案時不宜啟用,或應在沙箱中執行",
+          "README 明確提醒:實驗性的 fix 指令用於不受信任的專案時,可能觸發套件管理器執行腳本,或連到專案指定的外部套件庫",
+          "依 README,線上模式會將套件名稱、版本、生態系與檔案雜湊送至 OSV.dev 等外部服務;有保密需求者可評估使用離線模式"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "值得關注:成熟、維護活躍的相依套件弱點掃描工具,很適合直接納入研發團隊的 CI 流程,但掃描不受信任的程式碼時要留意會執行建置腳本的功能。",
+      "_mode": "full"
+    }
+  },
+  "DavidHDev/react-bits": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "days_on_trending": 1,
+    "consecutive_days_on_trending": 1,
+    "total_days_on_trending": 1,
+    "stars_history": {
+      "2027-01-02": [
+        56706,
+        397,
+        15,
+        "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "JavaScript"
+      ]
+    },
+    "last_analyzed": "2027-01-02",
+    "analysis": {
+      "one_liner": "提供 220+ 個免費動畫與互動 React 元件及背景特效的開源元件庫,可用 shadcn CLI 安裝,也能讓 AI agent 代為加入。",
+      "summary": "React Bits 收錄文字動畫、游標特效、卡片、導覽、微互動與背景著色器等元件,讓開發者不必從零刻動畫,就能做出有記憶點的網頁。每個元件提供 JS/TS 與 CSS/Tailwind 四種版本及可調參數的即時展示,另有付費的 Pro 版本。",
+      "category": "library",
+      "highlights": [
+        "README 宣稱有 220+ 個免費元件,其中背景類 67 個、元件類 48 個、動畫類 39 個",
+        "每個元件都有 JS/TS 搭配 CSS/Tailwind 共四種版本,並附可調參數的線上展示",
+        "支援 shadcn CLI 與 jsrepo 安裝,也可透過 shadcn MCP server 讓 Claude Code、Cursor、Codex 等工具搜尋並加入元件",
+        "附五個瀏覽器創作工具,涵蓋背景調校、產品展示圖、Logo 設計、影像特效與音效",
+        "授權為 MIT + Commons Clause,附加了商業限制條款,並非一般的 MIT 授權"
+      ],
+      "use_cases": [
+        "為產品官網或行銷 Landing Page 快速加入動畫背景與文字特效",
+        "讓 AI coding agent 透過 MCP 挑選並安裝元件,加速前端原型開發",
+        "製作產品發表用的展示圖、影片或 Demo 素材"
+      ],
+      "quality": {
+        "docs": 4,
+        "tests": 2,
+        "activity": 5,
+        "comment": "README 結構清楚,涵蓋分類、安裝方式、agent 整合與授權說明,詳細用法需到官網查閱。測試狀況僅依 README 評估,未檢視原始碼,文中也未提及測試。最後推送為 2027-01-01,單日增加 397 顆星,活躍度高。"
+      },
+      "security": {
+        "risk_level": "low",
+        "findings": [
+          "README 的安裝方式是以 npx 執行 shadcn@latest 或 jsrepo@latest,從遠端 registry 取得元件原始碼寫入專案,建議提交前先檢視新增的檔案與相依套件",
+          "本次僅依 README 評估,未做原始碼層級的安全審查"
+        ]
+      },
+      "star_rating": 4,
+      "verdict": "做 React 前端或 Demo 展示很值得收藏,商業使用前請先確認 Commons Clause 的限制。",
       "_mode": "light"
     }
   }
